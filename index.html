@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:,">
+  <title>許震宇 Ashton Hsu | 主任系統分析師・製造業 IT／MES 主管</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700;900&family=Noto+Sans+JP:wght@400;700&family=Sarabun:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/resume.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans TC', 'Noto Sans JP', 'Sarabun', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#1c1917',
+              card: 'rgba(41, 37, 36, 0.85)',
+              primary: '#dc2626',
+              accent: '#d97706'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <script>
+    document.documentElement.classList.add('js');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('reduce-motion');
+    } else {
+      document.documentElement.classList.add('motion-pending');
+    }
+  </script>
+  <noscript>
+    <style>
+      .pre-anim, .reveal, .exp-card, .timeline-node { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+<body class="antialiased min-h-screen selection:bg-brand-primary selection:text-white">
+
+  <div class="ambient print-hidden" aria-hidden="true">
+    <div class="ambient-glow ambient-glow-a"></div>
+    <div class="ambient-glow ambient-glow-b"></div>
+  </div>
+
+  <div id="cursor-glow" class="cursor-glow print-hidden" aria-hidden="true"></div>
+  <canvas id="cursor-trail-canvas" class="cursor-trail-canvas print-hidden" aria-hidden="true"></canvas>
+
+
+
+  <!-- 導覽列 -->
+  <nav id="site-nav" class="site-nav pre-anim fixed w-full z-50 glass-panel border-b-0 print-hidden overflow-hidden">
+    <div class="tribal-band"></div>
+    <div class="max-w-7xl mx-auto px-4 md:px-5 py-3.5 flex justify-between items-center flex-wrap gap-3 mt-1">
+      <div class="font-bold text-xl tracking-wider text-white">ASHTON<span class="text-brand-primary">.HSU</span></div>
+      <div class="nav-links flex flex-wrap justify-center md:justify-start gap-x-4 gap-y-2 text-sm font-medium text-stone-300 w-full md:w-auto order-3 md:order-none">
+        <a href="#about" class="hover:text-brand-accent transition" data-i18n="nav_about">關於我</a>
+        <a href="#skills" class="hover:text-brand-accent transition" data-i18n="nav_skills">核心戰力</a>
+        <a href="#projects" class="hover:text-brand-accent transition" data-i18n="nav_projects">代表專案</a>
+        <a href="#experience" class="hover:text-brand-accent transition" data-i18n="nav_exp">實戰經歷</a>
+      </div>
+      <div class="flex items-center flex-wrap justify-end gap-2">
+        <div class="flex flex-wrap space-x-1 bg-stone-900/85 p-1 rounded-md border border-stone-700">
+          <button onclick="setLang('zh')" class="lang-btn active" id="btn-zh">繁</button>
+          <button onclick="setLang('en')" class="lang-btn" id="btn-en">EN</button>
+          <button onclick="setLang('jp')" class="lang-btn" id="btn-jp">JP</button>
+          <button onclick="setLang('th')" class="lang-btn" id="btn-th">TH</button>
+          <button onclick="setLang('es')" class="lang-btn" id="btn-es">ES</button>
+        </div>
+        <button onclick="window.print()" class="px-3 py-1.5 bg-stone-800 text-stone-200 border border-stone-600 hover:border-brand-accent hover:text-white rounded text-xs hidden sm:inline-flex items-center gap-1.5 transition">
+          <i class="fa-solid fa-print"></i><span data-i18n="nav_print">列印 / PDF</span>
+        </button>
+        <a href="mailto:larun70@gmail.com" class="px-3.5 py-1.5 bg-brand-primary/15 text-red-300 border border-brand-primary/40 hover:bg-brand-primary hover:text-white rounded text-xs hidden sm:inline-flex items-center gap-1.5 transition">
+          <i class="fa-solid fa-envelope"></i><span data-i18n="nav_contact">聯繫我</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="site-main pb-20 px-5 md:px-6">
+    <div id="page-root" class="relative z-10 max-w-7xl mx-auto space-y-8">
+
+      <!-- Hero -->
+      <header class="hero-panel pre-anim glass-panel rounded-xl p-7 md:p-11 relative">
+        <div class="tribal-band"></div>
+        <div class="absolute -right-20 -top-20 w-64 h-64 bg-brand-primary/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="flex flex-col md:flex-row gap-7 items-center md:items-start relative z-10 mt-1">
+          <div class="w-32 h-32 md:w-36 md:h-36 rounded-lg bg-gradient-to-br from-stone-800 to-stone-900 border-2 border-brand-primary/50 shadow-xl flex items-center justify-center flex-shrink-0 relative overflow-hidden">
+            <div class="absolute inset-0 border border-brand-accent/30 m-1 rounded-sm diamond-shape opacity-30 z-20 pointer-events-none"></div>
+            <img src="個人照.png" alt="Ashton Hsu" class="w-full h-full object-cover relative z-10" onerror="this.onerror=null; this.classList.add('hidden'); document.getElementById('fallback-icon').classList.remove('hidden');">
+            <i id="fallback-icon" class="fa-solid fa-user-tie text-5xl text-stone-400 relative z-10 hidden"></i>
+          </div>
+          <div class="flex-1 text-center md:text-left">
+            <h1 class="text-3xl md:text-5xl font-black mb-2 tracking-tight text-white" data-i18n="hero_name">許震宇 <span class="text-2xl font-normal text-stone-400">Chen-Yu (Ashton) Hsu</span></h1>
+            <h2 class="text-lg md:text-2xl font-semibold gradient-text mb-4" data-i18n="hero_title">主任系統分析師 | 製造業 IT・MES 主管 · 跨國 ERP/MES/SFC 整合</h2>
+            <p class="text-base text-stone-300 italic mb-5 border-l-4 border-brand-primary pl-4 py-1 text-left inline-block md:block" data-i18n="hero_quote">「我不追求最華麗的技術，而是讓技術真正落地。<br><span class='text-sm text-stone-400'>Make technology work where it matters most.</span>」</p>
+            <div class="flex flex-wrap gap-3 justify-center md:justify-start text-xs md:text-sm text-stone-300">
+              <!-- 已依原版設計移除電話號碼以保護隱私 -->
+              <a href="mailto:larun70@gmail.com" class="flex items-center bg-stone-800/70 hover:bg-stone-700/80 px-3 py-1.5 rounded-md border border-stone-700 transition"><i class="fa-solid fa-envelope text-brand-accent mr-2"></i>larun70@gmail.com</a>
+              <span class="flex items-center bg-stone-800/70 px-3 py-1.5 rounded-md border border-stone-700"><i class="fa-solid fa-location-dot text-brand-accent mr-2"></i><span data-i18n="hero_loc">新北市, 台灣</span></span>
+              <a href="https://www.linkedin.com/in/震宇-許-54085377" target="_blank" rel="noopener" class="flex items-center bg-stone-800/70 hover:bg-stone-700/80 px-3 py-1.5 rounded-md border border-stone-700 transition"><i class="fa-brands fa-linkedin text-brand-accent mr-2"></i>LinkedIn</a>
+              <a href="https://github.com/LarunHsuChenYu" target="_blank" rel="noopener" class="flex items-center bg-stone-800/70 hover:bg-stone-700/80 px-3 py-1.5 rounded-md border border-stone-700 transition"><i class="fa-brands fa-github text-brand-accent mr-2"></i>GitHub</a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- KPI Snapshot -->
+      <section id="kpi-grid" class="kpi-grid pre-anim grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="kpi-card glass-panel rounded-lg p-4 text-center"><div class="kpi-num text-2xl font-black text-white" data-i18n="kpi_1_num">10+ 年</div><div class="text-xs text-stone-400 mt-1" data-i18n="kpi_1_lbl">工廠系統與軟體整合資歷</div></div>
+        <div class="kpi-card glass-panel rounded-lg p-4 text-center"><div class="kpi-num text-2xl font-black text-brand-accent" data-i18n="kpi_2_num">6+ 年</div><div class="text-xs text-stone-400 mt-1" data-i18n="kpi_2_lbl">帶領 4–12 人跨國團隊</div></div>
+        <div class="kpi-card glass-panel rounded-lg p-4 text-center"><div class="kpi-num text-2xl font-black text-white" data-i18n="kpi_3_num">5 國足跡</div><div class="text-xs text-stone-400 mt-1" data-i18n="kpi_3_lbl">台・泰・越・美・墨實戰</div></div>
+        <div class="kpi-card glass-panel rounded-lg p-4 text-center"><div class="kpi-num text-2xl font-black text-red-400" data-i18n="kpi_4_num">97%+ / -60%</div><div class="text-xs text-stone-400 mt-1" data-i18n="kpi_4_lbl">直通率與 MTTR 改善實績</div></div>
+      </section>
+
+      <!-- Main Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-7">
+        <!-- Sidebar -->
+        <div class="space-y-7 lg:col-span-1">
+          <section id="about" class="reveal glass-panel rounded-xl p-7">
+            <div class="tribal-band"></div>
+            <h3 class="text-lg font-bold mb-5 flex items-center text-white border-b border-stone-700 pb-3 mt-1">
+              <i class="fa-solid fa-code text-brand-primary mr-2.5"></i><span data-i18n="about_title">專業簡介</span>
+            </h3>
+            <div data-i18n="about_desc">
+          <ul class="space-y-2.5 text-stone-300 text-sm leading-relaxed list-none">
+            <li class="flex gap-2.5"><span class="text-brand-primary font-bold mt-0.5">▪</span><span><strong>製造系統架構：</strong>超過 10 年工廠資訊系統實戰，專精 <strong class="text-brand-primary">C#、ASP.NET / .NET 8·10、SQL Server</strong>，整合 Oracle、MySQL 與 MES / SFC / ERP / WMS。</span></li>
+            <li class="flex gap-2.5"><span class="text-brand-primary font-bold mt-0.5">▪</span><span><strong>跨國團隊領導：</strong>累計逾 6 年管理 <strong class="text-white">4–12 人</strong> IT、MES、EQ 與測試工程團隊，足跡涵蓋台灣、泰國、越南、美國與墨西哥。</span></li>
+            <li class="flex gap-2.5"><span class="text-brand-primary font-bold mt-0.5">▪</span><span><strong>端到端交付：</strong>現任帆宣集團子公司宜眾資訊主任系統分析師，獨立涵蓋需求訪談、SA/SD 規格、開發、資料核對至正式上線。</span></li>
+            <li class="flex gap-2.5"><span class="text-brand-primary font-bold mt-0.5">▪</span><span><strong>在地橋樑優勢：</strong>母語中文、商務英語、工作級泰語（曾長期派駐泰國春武里／是拉差），擅長銜接總部與海外廠區營運。</span></li>
+          </ul>
+        </div>
+          </section>
+
+          <section class="reveal glass-panel rounded-xl p-7">
+            <div class="tribal-band"></div>
+            <h3 class="text-lg font-bold mb-5 flex items-center text-white border-b border-stone-700 pb-3 mt-1">
+              <div class="w-2 h-2 diamond-shape bg-brand-accent mr-3"></div><span data-i18n="lang_title">語言能力</span>
+            </h3>
+            <ul class="space-y-2.5 text-sm text-stone-300">
+              <li class="flex justify-between items-center"><span data-i18n="lang_zh">中文 (Mandarin)</span><span class="text-red-300 text-xs border border-brand-primary/40 px-2 py-0.5 rounded-sm bg-brand-primary/10" data-i18n="lang_lvl_native">母語 Native</span></li>
+              <li class="flex justify-between items-center"><span data-i18n="lang_en">英文 (English)</span><span class="bg-stone-800 border border-stone-600 px-2 py-0.5 rounded-sm text-xs text-stone-200" data-i18n="lang_lvl_biz">商務 Business</span></li>
+              <li class="flex justify-between items-center"><span data-i18n="lang_th">泰文 (Thai)</span><span class="bg-stone-800 border border-stone-600 px-2 py-0.5 rounded-sm text-xs text-stone-200" data-i18n="lang_lvl_work">工作 Working</span></li>
+              <li class="flex justify-between items-center"><span data-i18n="lang_es">西班牙文 (Spanish)</span><span class="bg-stone-800/80 border border-stone-700 px-2 py-0.5 rounded-sm text-xs text-stone-400" data-i18n="lang_lvl_basic">基礎 Basic (A2)</span></li>
+              <li class="flex justify-between items-center"><span data-i18n="lang_jp">日文 (Japanese)</span><span class="bg-stone-800/80 border border-stone-700 px-2 py-0.5 rounded-sm text-xs text-stone-400" data-i18n="lang_lvl_conv">日常基礎</span></li>
+              <li class="flex justify-between items-center"><span data-i18n="lang_ru">俄文 (Russian)</span><span class="bg-stone-800/80 border border-stone-700 px-2 py-0.5 rounded-sm text-xs text-stone-400" data-i18n="lang_lvl_beg">初學進修中</span></li>
+            </ul>
+          </section>
+
+          <section class="reveal glass-panel rounded-xl p-7">
+            <div class="tribal-band"></div>
+            <h3 class="text-lg font-bold mb-5 flex items-center text-white border-b border-stone-700 pb-3 mt-1">
+              <div class="w-2 h-2 diamond-shape bg-brand-accent mr-3"></div><span data-i18n="edu_title">教育背景</span>
+            </h3>
+            <div class="space-y-4 text-sm" data-i18n="edu_desc">
+          <div class='relative pl-4 border-l-2 border-brand-primary/30'>
+            <div class='absolute -left-[5px] top-1.5 w-2 h-2 diamond-shape bg-brand-primary'></div>
+            <h4 class='font-bold text-white'>電機工程碩士（肄業）</h4>
+            <p class='text-stone-400'>大同大學 · 台北, 台灣（2009 – 2012）</p>
+          </div>
+          <div class='relative pl-4 border-l-2 border-brand-primary/30'>
+            <div class='absolute -left-[5px] top-1.5 w-2 h-2 diamond-shape bg-brand-primary'></div>
+            <h4 class='font-bold text-white'>機械工程學士（畢業）</h4>
+            <p class='text-stone-400'>中國文化大學 · 台北, 台灣（2000 – 2005）</p>
+            <p class='text-xs text-stone-500 mt-1'>專攻 PLC 與 Visual Basic，奠定機電整合基礎</p>
+          </div>
+        </div>
+          </section>
+
+          <section class="reveal glass-panel rounded-xl p-7">
+            <div class="tribal-band"></div>
+            <h3 class="text-lg font-bold mb-5 flex items-center text-white border-b border-stone-700 pb-3 mt-1">
+              <i class="fa-solid fa-certificate text-brand-accent mr-2.5"></i><span data-i18n="cert_title">證照與培訓</span>
+            </h3>
+            <div data-i18n="cert_desc">
+          <ul class='space-y-3 text-sm text-stone-300'>
+            <li class='border-l-2 border-brand-accent/60 pl-3'>
+              <div class='font-bold text-white'>AI and Security Risk</div>
+              <div class='text-xs text-stone-400'>元智大學 Yuan Ze University · 2026</div>
+            </li>
+            <li class='border-l-2 border-brand-accent/60 pl-3'>
+              <div class='font-bold text-white'>Gemini Certified Educator</div>
+              <div class='text-xs text-stone-400'>Google for Education</div>
+            </li>
+          </ul>
+        </div>
+          </section>
+        </div>
+
+        <!-- Right Content -->
+        <div class="space-y-7 lg:col-span-2">
+          <section id="skills" class="reveal glass-panel rounded-xl p-7">
+            <div class="tribal-band"></div>
+            <h3 class="text-lg font-bold mb-5 flex items-center text-white border-b border-stone-700 pb-3 mt-1">
+              <i class="fa-solid fa-microchip text-brand-primary mr-2.5"></i><span data-i18n="skills_title">核心戰力</span>
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" data-i18n="skills_desc">
+          <div class='skill-card bg-stone-900/60 p-4 rounded-lg border border-stone-700/80 hover:border-brand-primary/50 transition'>
+            <h4 class='text-white font-medium mb-3 flex items-center'><i class='fa-solid fa-code text-brand-primary mr-2'></i> 軟體與 API 整合</h4>
+            <div class='flex flex-wrap gap-2 text-xs'>
+              <span class='tag'>C# / .NET 8 · 10</span>
+              <span class='tag'>ASP.NET / WinForms</span>
+              <span class='tag'>RESTful WebAPI / JWT</span>
+              <span class='tag'>SQL Server / Oracle</span>
+              <span class='tag'>Idempotency / HTTP 202</span>
+            </div>
+          </div>
+          <div class='skill-card bg-stone-900/60 p-4 rounded-lg border border-stone-700/80 hover:border-brand-accent/50 transition'>
+            <h4 class='text-white font-medium mb-3 flex items-center'><i class='fa-solid fa-industry text-brand-accent mr-2'></i> 製造系統與 BI</h4>
+            <div class='flex flex-wrap gap-2 text-xs'>
+              <span class='tag'>MES / SFC / WMS</span>
+              <span class='tag'>SAP RFC/BAPI (MM/PP/SD/FI)</span>
+              <span class='tag'>TIPTOP ERP</span>
+              <span class='tag'>Qlik Cloud / Crystal Reports</span>
+              <span class='tag'>SMT / AOI / FPY·UPH</span>
+            </div>
+          </div>
+          <div class='skill-card bg-stone-900/60 p-4 rounded-lg border border-stone-700/80 hover:border-yellow-600/50 transition'>
+            <h4 class='text-white font-medium mb-3 flex items-center'><i class='fa-solid fa-users-gear text-yellow-500 mr-2'></i> 專案與團隊治理</h4>
+            <div class='flex flex-wrap gap-2 text-xs'>
+              <span class='tag'>跨國帶隊 4–12 人</span>
+              <span class='tag'>SA/SD 規格分析</span>
+              <span class='tag'>ARCI 責任分工</span>
+              <span class='tag'>供應商與 AGV 評估</span>
+              <span class='tag'>SOP 與在地培訓</span>
+            </div>
+          </div>
+          <div class='skill-card bg-stone-900/60 p-4 rounded-lg border border-stone-700/80 hover:border-red-500/50 transition'>
+            <h4 class='text-white font-medium mb-3 flex items-center'><i class='fa-solid fa-server text-red-400 mr-2'></i> 基礎架構與資安</h4>
+            <div class='flex flex-wrap gap-2 text-xs'>
+              <span class='tag'>IDC 機房升級 / EPMS</span>
+              <span class='tag'>防火牆與集中防毒</span>
+              <span class='tag'>RBAC 權限控管</span>
+              <span class='tag'>ISO / IPO 稽核支援</span>
+              <span class='tag'>Windows Server / IIS</span>
+            </div>
+          </div>
+        </div>
+          </section>
+
+          <section id="projects" class="reveal">
+            <h3 class="text-lg font-bold mb-5 flex items-center text-white pl-3 border-l-4 border-brand-primary">
+              <span data-i18n="proj_title">代表性關鍵專案</span>
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5" data-i18n="proj_desc">
+          <div class='project-card glass-panel p-6 rounded-xl hover:border-brand-primary/50 transition duration-300 flex flex-col'>
+            <div class='w-11 h-11 bg-stone-800 text-brand-primary border border-brand-primary/30 rounded-lg flex items-center justify-center mb-4 diamond-shape'><i class='fa-solid fa-server text-lg' style='transform: rotate(-45deg);'></i></div>
+            <h4 class='text-white font-bold mb-2'>IDC 機房基礎架構升級</h4>
+            <p class='text-stone-400 text-sm mb-3'>恩泰實業（泰國）：改造電源與冷卻配置、導入 EPMS 監控與集中防毒，消除過熱與停機風險。</p>
+            <div class='mt-auto border-t border-stone-700/50 pt-3 space-y-1 text-xs font-bold'>
+              <div class='text-red-400'><i class='fa-solid fa-arrow-trend-down mr-1.5'></i>MTTR 下降 60% · 事故風險 ↓40%</div>
+              <div class='text-brand-accent'><i class='fa-solid fa-shield-halved mr-1.5'></i>迴避約 200 萬泰銖潛在損失</div>
+            </div>
+          </div>
+          <div class='project-card glass-panel p-6 rounded-xl hover:border-brand-accent/50 transition duration-300 flex flex-col'>
+            <div class='w-11 h-11 bg-stone-800 text-brand-accent border border-brand-accent/30 rounded-lg flex items-center justify-center mb-4 diamond-shape'><i class='fa-solid fa-network-wired text-lg' style='transform: rotate(-45deg);'></i></div>
+            <h4 class='text-white font-bold mb-2'>MES–SAP 跨系統 API 整合</h4>
+            <p class='text-stone-400 text-sm mb-3'>貝爾威勒／恩泰：設計 WebAPI V2.6（JWT、RFC/BAPI、HTTP 202 非同步、5 分鐘冪等）與中泰 SAP↔TIPTOP 拋轉。</p>
+            <div class='mt-auto border-t border-stone-700/50 pt-3 space-y-1 text-xs font-bold'>
+              <div class='text-brand-accent'><i class='fa-solid fa-circle-check mr-1.5'></i>資料一致性 ↑40% · 人工 ↓30%</div>
+              <div class='text-stone-300'><i class='fa-solid fa-code-branch mr-1.5'></i>結案 79 項 SAP 需求（ISO/IPO 稽核）</div>
+            </div>
+          </div>
+          <div class='project-card glass-panel p-6 rounded-xl hover:border-yellow-600/50 transition duration-300 flex flex-col'>
+            <div class='w-11 h-11 bg-stone-800 text-yellow-500 border border-yellow-600/30 rounded-lg flex items-center justify-center mb-4 diamond-shape'><i class='fa-solid fa-file-invoice text-lg' style='transform: rotate(-45deg);'></i></div>
+            <h4 class='text-white font-bold mb-2'>IT WorkPlant 與數位無紙化</h4>
+            <p class='text-stone-400 text-sm mb-3'>自研服務台（LINE API 通知）、Oracle 戰情室、4 廠區會議室預約、電腦驗收工具與船運單轉換程式。</p>
+            <div class='mt-auto border-t border-stone-700/50 pt-3 space-y-1 text-xs font-bold'>
+              <div class='text-yellow-500'><i class='fa-solid fa-bolt mr-1.5'></i>IT 處理 ↓40% · 行政 ↓50% · 紙本 ↓80%</div>
+              <div class='text-stone-300'><i class='fa-solid fa-stopwatch mr-1.5'></i>船運錯誤 ↓60% · 新機交付 ↓30%</div>
+            </div>
+          </div>
+          <div class='project-card glass-panel p-6 rounded-xl hover:border-red-500/50 transition duration-300 flex flex-col'>
+            <div class='w-11 h-11 bg-stone-800 text-red-400 border border-red-500/30 rounded-lg flex items-center justify-center mb-4 diamond-shape'><i class='fa-solid fa-robot text-lg' style='transform: rotate(-45deg);'></i></div>
+            <h4 class='text-white font-bold mb-2'>Delta 3D Robot 與產線自動化</h4>
+            <p class='text-stone-400 text-sm mb-3'>自研 Delta 機器人運動學控制與 OpenGL 3D 模擬回放；協助 MM 產線反光標籤識別與 AGV 方案評估。</p>
+            <div class='mt-auto border-t border-stone-700/50 pt-3 flex flex-wrap gap-1.5 text-xs'>
+              <span class='tag'>C# / OpenGL</span>
+              <span class='tag'>Kinematics</span>
+              <span class='tag text-brand-accent border-brand-accent/40'>識別率 &gt;95%</span>
+            </div>
+          </div>
+        </div>
+          </section>
+        </div>
+      </div>
+
+      <!-- Full-width Experience Timeline -->
+      <section id="experience" class="reveal mt-14 w-full">
+        <h3 class="text-2xl font-bold mb-7 flex items-center text-white border-b-2 border-brand-primary pb-3.5">
+          <div class="w-3 h-3 diamond-shape bg-brand-primary mr-4"></div>
+          <span data-i18n="exp_title">實戰經歷 (Professional Experience)</span>
+        </h3>
+        <div class="relative md:pl-6 space-y-5">
+          <div id="timeline-line" class="timeline-line absolute left-[1px] top-6 bottom-6 w-0.5 bg-brand-primary/25 hidden md:block"></div>
+          <div id="exp-list" class="space-y-5">
+        <div class="exp-card glass-panel p-6 md:p-7 rounded-xl flex flex-col md:flex-row gap-5 md:gap-8 hover:border-red-500/50 transition duration-300 relative">
+          <div class="tribal-band"></div>
+          <div class="timeline-node hidden md:block absolute left-[-6px] top-9 w-3.5 h-3.5 diamond-shape bg-red-600 border-2 border-stone-900 z-10"></div>
+          <div class="md:w-1/3 flex flex-col border-b md:border-b-0 md:border-r border-stone-700/80 pb-4 md:pb-0 md:pr-6 shrink-0">
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="text-red-400 font-bold text-sm tracking-wide">2026/06 – Present</span>
+              <span class="text-[11px] bg-stone-800 border border-stone-600/80 text-stone-200 px-2 py-0.5 rounded-sm">端到端 SA/SD & 開發</span>
+            </div>
+            <h4 class="text-lg font-black text-white mb-1.5 leading-snug">主任系統分析師 (Senior Systems Analyst)</h4>
+            <p class="text-stone-400 text-xs md:text-sm flex items-start gap-2"><i class="fa-regular fa-building mt-0.5 shrink-0"></i><span>宜眾資訊股份有限公司（帆宣集團 6196 子公司）· 台北, 台灣</span></p>
+          </div>
+          <div class="md:w-2/3">
+            <ul class="list-disc list-outside ml-4 text-stone-300 space-y-2 text-sm leading-relaxed"><li><strong>全週期交付：</strong>主導使用者需求訪談、SA/SD 規格撰寫、C# / SQL Server 程式修改至正式上線。</li><li><strong>Dealer KPI 平台：</strong>建置主檔管理、每月 Excel 目標與實績匯入及分權審核／解鎖機制；串接 Qlik Cloud 僅讀取已審核數據。</li><li><strong>客戶 MES 維運：</strong>支援工單、製程途程、批號、IPQC/FQC、治具與倉儲模組；改寫月品質彙整報表並於上線前完成舊版筆數核對。</li></ul>
+          </div>
+        </div>
+
+        <div class="exp-card glass-panel p-6 md:p-7 rounded-xl flex flex-col md:flex-row gap-5 md:gap-8 hover:border-amber-500/50 transition duration-300 relative">
+          
+          <div class="timeline-node hidden md:block absolute left-[-6px] top-9 w-3.5 h-3.5 diamond-shape bg-amber-600 border-2 border-stone-900 z-10"></div>
+          <div class="md:w-1/3 flex flex-col border-b md:border-b-0 md:border-r border-stone-700/80 pb-4 md:pb-0 md:pr-6 shrink-0">
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="text-amber-400 font-bold text-sm tracking-wide">2025/11 – 2026/05</span>
+              <span class="text-[11px] bg-stone-800 border border-stone-600/80 text-stone-200 px-2 py-0.5 rounded-sm">跨廠區專案統籌</span>
+            </div>
+            <h4 class="text-lg font-black text-white mb-1.5 leading-snug">專案課長 (Project Section Manager, MIS)</h4>
+            <p class="text-stone-400 text-xs md:text-sm flex items-start gap-2"><i class="fa-regular fa-building mt-0.5 shrink-0"></i><span>貝爾威勒電子股份有限公司 · 桃園, 台灣</span></p>
+          </div>
+          <div class="md:w-2/3">
+            <ul class="list-disc list-outside ml-4 text-stone-300 space-y-2 text-sm leading-relaxed"><li><strong>MES–SAP WebAPI V2.6：</strong>設計 JWT 認證、JSON 轉 SAP RFC/BAPI、HTTP 202 非同步任務、入站確認、工單 BOM、同步收發料與 5 分鐘冪等性鍵值機制。</li><li><strong>致茂 MES 與自動化：</strong>主導跨系統串接介面與 PDA／網路佈建；調優 MM 產線 Robot 反光標籤識別（成功率 &gt;95%）並完成 AGV 供應商 SWOT 評估。</li><li><strong>營運與量化成果：</strong>結案 79 項 SAP 需求（MM/PP/SD/FI 及越南廠權限，配合 ISO/IPO 稽核）；半年專案完成 71/91 項（78%）；4 廠區會議室系統提升行政效率 40%，平鎮 PC 驗收工具縮短新機交付 30%。</li><li><strong>EIP 與維運：</strong>管理 8 據點 438 項 IT 資產、建置 .NET 8 電子發票主機監控（每 5 秒）及巡檢表電子化。</li></ul>
+          </div>
+        </div>
+
+        <div class="exp-card glass-panel p-6 md:p-7 rounded-xl flex flex-col md:flex-row gap-5 md:gap-8 hover:border-red-500/50 transition duration-300 relative">
+          
+          <div class="timeline-node hidden md:block absolute left-[-6px] top-9 w-3.5 h-3.5 diamond-shape bg-red-600 border-2 border-stone-900 z-10"></div>
+          <div class="md:w-1/3 flex flex-col border-b md:border-b-0 md:border-r border-stone-700/80 pb-4 md:pb-0 md:pr-6 shrink-0">
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="text-red-400 font-bold text-sm tracking-wide">2024/07 – 2025/10</span>
+              <span class="text-[11px] bg-stone-800 border border-stone-600/80 text-stone-200 px-2 py-0.5 rounded-sm">管理 5–8 人</span>
+            </div>
+            <h4 class="text-lg font-black text-white mb-1.5 leading-snug">資訊處經理／架構整合主管 (IT Manager)</h4>
+            <p class="text-stone-400 text-xs md:text-sm flex items-start gap-2"><i class="fa-regular fa-building mt-0.5 shrink-0"></i><span>恩泰實業（泰國）有限公司 · 春武里, 泰國</span></p>
+          </div>
+          <div class="md:w-2/3">
+            <ul class="list-disc list-outside ml-4 text-stone-300 space-y-2 text-sm leading-relaxed"><li><strong>雙重領導角色：</strong>帶領 5–8 人泰國 IT 團隊並導入 ARCI 分工；上半年推動 16 項專案（交付 10 項、平均進度 79%、KPI 78/100）。</li><li><strong>ERP/SAP 跨國整合：</strong>打通中國 SAP 與泰國 TIPTOP ERP 拋轉，資料一致性 ↑40%、人工時間 ↓30%；完成 MES 前期廠商評估與預算規劃。</li><li><strong>自研數位平台：</strong>打造 IT WorkPlant（含 LINE API 通知）與 Oracle 戰情室，IT 處理時間 ↓40%、問題可視化 ↑70%、行政 ↓50%、紙本 ↓80%；船運單自動轉換錯誤 ↓60%、效率 ↑40%。</li><li><strong>機房與資安升級：</strong>建置集團共用防火牆策略、集中防毒與 EPMS 機房監控，事故風險 ↓40%、異常反應 ↓30%、MTTR ↓60%，迴避約 200 萬泰銖潛在損失。</li></ul>
+          </div>
+        </div>
+
+        <div class="exp-card glass-panel p-6 md:p-7 rounded-xl flex flex-col md:flex-row gap-5 md:gap-8 hover:border-red-500/50 transition duration-300 relative">
+          
+          <div class="timeline-node hidden md:block absolute left-[-6px] top-9 w-3.5 h-3.5 diamond-shape bg-red-600 border-2 border-stone-900 z-10"></div>
+          <div class="md:w-1/3 flex flex-col border-b md:border-b-0 md:border-r border-stone-700/80 pb-4 md:pb-0 md:pr-6 shrink-0">
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="text-red-400 font-bold text-sm tracking-wide">2021/04 – 2024/06</span>
+              <span class="text-[11px] bg-stone-800 border border-stone-600/80 text-stone-200 px-2 py-0.5 rounded-sm">管理 9–12 人</span>
+            </div>
+            <h4 class="text-lg font-black text-white mb-1.5 leading-snug">產品測試工程副理 (Product Test Engineering Manager)</h4>
+            <p class="text-stone-400 text-xs md:text-sm flex items-start gap-2"><i class="fa-regular fa-building mt-0.5 shrink-0"></i><span>迪芬妮聲學科技（泰國）· 春武里, 泰國</span></p>
+          </div>
+          <div class="md:w-2/3">
+            <ul class="list-disc list-outside ml-4 text-stone-300 space-y-2 text-sm leading-relaxed"><li><strong>EQ 與產能：</strong>帶領 9–12 人 EQ/SFC/PTE 團隊；導入 Amazon 兩條產線達成 UPH 300、直通率 &gt;97%（遷廠後維持同等表現）。</li><li><strong>SFC 與工具：</strong>建置 BOSE 4 機種 SFC 系統，每月異常停機壓低於 10 小時；推動多國語言化、中國 IT 協作 SFC Web Report 與 PMC 自動排程。</li><li><strong>PTE 移轉與 AOI：</strong>完成 6 條 BOSE 與 3 條 Marshall 產線移轉、SONOS 自動 AOI 導入 SFC 及 NTT 耳機線建置，BOSE 量產速度提升 5%。</li></ul>
+          </div>
+        </div>
+
+        <div class="exp-card glass-panel p-6 md:p-7 rounded-xl flex flex-col md:flex-row gap-5 md:gap-8 hover:border-yellow-500/50 transition duration-300 relative">
+          
+          <div class="timeline-node hidden md:block absolute left-[-6px] top-9 w-3.5 h-3.5 diamond-shape bg-yellow-500 border-2 border-stone-900 z-10"></div>
+          <div class="md:w-1/3 flex flex-col border-b md:border-b-0 md:border-r border-stone-700/80 pb-4 md:pb-0 md:pr-6 shrink-0">
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="text-yellow-400 font-bold text-sm tracking-wide">2020/03 – 2021/04</span>
+              <span class="text-[11px] bg-stone-800 border border-stone-600/80 text-stone-200 px-2 py-0.5 rounded-sm">管理 4 人以下</span>
+            </div>
+            <h4 class="text-lg font-black text-white mb-1.5 leading-snug">MES 工程課長 (MES Section Manager)</h4>
+            <p class="text-stone-400 text-xs md:text-sm flex items-start gap-2"><i class="fa-regular fa-building mt-0.5 shrink-0"></i><span>廣明光電股份有限公司 · 泰國</span></p>
+          </div>
+          <div class="md:w-2/3">
+            <ul class="list-disc list-outside ml-4 text-stone-300 space-y-2 text-sm leading-relaxed"><li><strong>MES 專案與培訓：</strong>帶領 4 人以下團隊負責 SFC/CTO/HRM 開發、流程圖與 SOP 撰寫，並培訓泰國在地工程師。</li><li><strong>門禁與品質：</strong>開發指紋／人臉辨識門禁管控系統；導入 MCQ004 IQC 硬碟韌體管控。</li><li><strong>出貨與 SMT 自動化：</strong>建置 ERP 拋轉 WMS/CTO 出貨系統（棧板拆併與提單）及依工單自動下載 SMT 檔案機制。</li></ul>
+          </div>
+        </div>
+
+        <div class="exp-card glass-panel p-6 md:p-7 rounded-xl flex flex-col md:flex-row gap-5 md:gap-8 hover:border-stone-400/60 transition duration-300 relative">
+          
+          <div class="timeline-node hidden md:block absolute left-[-6px] top-9 w-3.5 h-3.5 diamond-shape bg-stone-500 border-2 border-stone-900 z-10"></div>
+          <div class="md:w-1/3 flex flex-col border-b md:border-b-0 md:border-r border-stone-700/80 pb-4 md:pb-0 md:pr-6 shrink-0">
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="text-stone-300 font-bold text-sm tracking-wide">2019/02 – 2019/12</span>
+              <span class="text-[11px] bg-stone-800 border border-stone-600/80 text-stone-200 px-2 py-0.5 rounded-sm">美國廠駐點</span>
+            </div>
+            <h4 class="text-lg font-black text-white mb-1.5 leading-snug">MES 股長 (MES Chief)</h4>
+            <p class="text-stone-400 text-xs md:text-sm flex items-start gap-2"><i class="fa-regular fa-building mt-0.5 shrink-0"></i><span>Everest Textile USA, LLC（宏遠興業）· NC, 美國</span></p>
+          </div>
+          <div class="md:w-2/3">
+            <ul class="list-disc list-outside ml-4 text-stone-300 space-y-2 text-sm leading-relaxed"><li><strong>系統維運：</strong>以 C# 維護與強化美國廠 MES 系統。</li><li><strong>報表自動化：</strong>開發產線 Crystal Reports 報表及排程自動化人資報表。</li></ul>
+          </div>
+        </div>
+
+        <div class="exp-card glass-panel p-6 md:p-7 rounded-xl flex flex-col md:flex-row gap-5 md:gap-8 hover:border-red-500/50 transition duration-300 relative">
+          
+          <div class="timeline-node hidden md:block absolute left-[-6px] top-9 w-3.5 h-3.5 diamond-shape bg-red-600 border-2 border-stone-900 z-10"></div>
+          <div class="md:w-1/3 flex flex-col border-b md:border-b-0 md:border-r border-stone-700/80 pb-4 md:pb-0 md:pr-6 shrink-0">
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="text-red-400 font-bold text-sm tracking-wide">2018/01 – 2018/12</span>
+              <span class="text-[11px] bg-stone-800 border border-stone-600/80 text-stone-200 px-2 py-0.5 rounded-sm">管理 4 人以下</span>
+            </div>
+            <h4 class="text-lg font-black text-white mb-1.5 leading-snug">自動化開發副理 (Deputy Manager, Automation)</h4>
+            <p class="text-stone-400 text-xs md:text-sm flex items-start gap-2"><i class="fa-regular fa-building mt-0.5 shrink-0"></i><span>越南清祿鞋業有限公司 · 越南</span></p>
+          </div>
+          <div class="md:w-2/3">
+            <ul class="list-disc list-outside ml-4 text-stone-300 space-y-2 text-sm leading-relaxed"><li><strong>整合與自動化：</strong>帶領 4 人以下團隊執行 MES 與設備通訊整合、C# 全端網頁與 SCADA 即時監控開發。</li><li><strong>機器人研發：</strong>建置 Delta 3D Robot 單元，完成運動學控制與 3D 模擬。</li></ul>
+          </div>
+        </div>
+
+        <div class="exp-card glass-panel p-6 md:p-7 rounded-xl flex flex-col md:flex-row gap-5 md:gap-8 hover:border-amber-500/50 transition duration-300 relative">
+          
+          <div class="timeline-node hidden md:block absolute left-[-6px] top-9 w-3.5 h-3.5 diamond-shape bg-amber-600 border-2 border-stone-900 z-10"></div>
+          <div class="md:w-1/3 flex flex-col border-b md:border-b-0 md:border-r border-stone-700/80 pb-4 md:pb-0 md:pr-6 shrink-0">
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="text-amber-400 font-bold text-sm tracking-wide">2014/04 – 2017/07</span>
+              <span class="text-[11px] bg-stone-800 border border-stone-600/80 text-stone-200 px-2 py-0.5 rounded-sm">跨國 NPI 建線</span>
+            </div>
+            <h4 class="text-lg font-black text-white mb-1.5 leading-snug">生產測試／設備工程師 (Production Test Engineer)</h4>
+            <p class="text-stone-400 text-xs md:text-sm flex items-start gap-2"><i class="fa-regular fa-building mt-0.5 shrink-0"></i><span>泰金寶電通股份有限公司 · 新北, 台灣（美／泰／墨）</span></p>
+          </div>
+          <div class="md:w-2/3">
+            <ul class="list-disc list-outside ml-4 text-stone-300 space-y-2 text-sm leading-relaxed"><li><strong>跨國建線支援：</strong>派駐美國、泰國與墨西哥執行 STB NPI 導入、測試治具規劃與 MES 自動化測試軟體開發。</li><li><strong>量化良率與產能：</strong>W35 良率由 75% 提升至 95%（含維修手冊）；完成 Technicolor 311/725（各 50K/月）、Samsung 雙機種自動化（各 10K/月）與 LG（3K→6K/月）。</li></ul>
+          </div>
+        </div>
+
+        <div class="exp-card glass-panel p-6 md:p-7 rounded-xl flex flex-col md:flex-row gap-5 md:gap-8 hover:border-stone-400/60 transition duration-300 relative">
+          
+          <div class="timeline-node hidden md:block absolute left-[-6px] top-9 w-3.5 h-3.5 diamond-shape bg-stone-500 border-2 border-stone-900 z-10"></div>
+          <div class="md:w-1/3 flex flex-col border-b md:border-b-0 md:border-r border-stone-700/80 pb-4 md:pb-0 md:pr-6 shrink-0">
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="text-stone-300 font-bold text-sm tracking-wide">2012/07 – 2013/10</span>
+              <span class="text-[11px] bg-stone-800 border border-stone-600/80 text-stone-200 px-2 py-0.5 rounded-sm">測試與演算法</span>
+            </div>
+            <h4 class="text-lg font-black text-white mb-1.5 leading-snug">軟體工程師 (Software Engineer)</h4>
+            <p class="text-stone-400 text-xs md:text-sm flex items-start gap-2"><i class="fa-regular fa-building mt-0.5 shrink-0"></i><span>亞旭電腦股份有限公司 · 新北, 台灣</span></p>
+          </div>
+          <div class="md:w-2/3">
+            <ul class="list-disc list-outside ml-4 text-stone-300 space-y-2 text-sm leading-relaxed"><li><strong>設備測試開發：</strong>使用 C++ Builder 開發產線測試軟體與小型資料庫，並撰寫機器手臂運動控制演算法。</li></ul>
+          </div>
+        </div>
+
+        <div class="exp-card glass-panel p-6 md:p-7 rounded-xl flex flex-col md:flex-row gap-5 md:gap-8 hover:border-stone-500/60 transition duration-300 relative">
+          
+          <div class="timeline-node hidden md:block absolute left-[-6px] top-9 w-3.5 h-3.5 diamond-shape bg-stone-600 border-2 border-stone-900 z-10"></div>
+          <div class="md:w-1/3 flex flex-col border-b md:border-b-0 md:border-r border-stone-700/80 pb-4 md:pb-0 md:pr-6 shrink-0">
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="text-stone-400 font-bold text-sm tracking-wide">2007/06 – 2008/12</span>
+              <span class="text-[11px] bg-stone-800 border border-stone-600/80 text-stone-200 px-2 py-0.5 rounded-sm">跨平台中介</span>
+            </div>
+            <h4 class="text-lg font-black text-white mb-1.5 leading-snug">軟體工程師 (Software Engineer)</h4>
+            <p class="text-stone-400 text-xs md:text-sm flex items-start gap-2"><i class="fa-regular fa-building mt-0.5 shrink-0"></i><span>昕逸科技股份有限公司 · 台北, 台灣</span></p>
+          </div>
+          <div class="md:w-2/3">
+            <ul class="list-disc list-outside ml-4 text-stone-300 space-y-2 text-sm leading-relaxed"><li><strong>導航系統開發：</strong>負責地圖圖資轉檔、衛星導航 UI 及跨平台中介軟體掛載開發。</li></ul>
+          </div>
+        </div></div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="border-t border-stone-800 mt-12 py-7 text-center text-stone-500 text-sm print-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+      <p data-i18n="footer_rights">&copy; 2026 Ashton Hsu (許震宇). All rights reserved.</p>
+      <p class="mt-1.5 text-xs" data-i18n="footer_tag">Crafted with Paiwan pride and pragmatic engineering.</p>
+    </div>
+  </footer>
+
+  
+  <script src="js/i18n-data.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/motion@12.43.0/dist/motion.js"></script>
+  <script src="js/resume.js"></script>
+</body>
+</html>
