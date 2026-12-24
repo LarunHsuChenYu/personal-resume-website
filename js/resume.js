@@ -13,6 +13,10 @@
   const reducedQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
   let reduced = reducedQuery.matches;
   let currentLang = "zh";
+  let projectIndex = 0;
+  let projectGroupIndex = 0;
+  let carouselBound = false;
+  let printProjectMode = false;
   let langBusy = false;
   let pendingLang = null;
   let kpiToken = 0;
@@ -98,9 +102,9 @@
     });
     const expList = document.getElementById("exp-list");
     if (expList && dict.exps) expList.innerHTML = renderExps(dict.exps);
+    currentLang = lang;
     renderProjects(lang);
     decorateDynamicContent();
-    currentLang = lang;
   }
 
   function escapeHtml(value) {
@@ -111,41 +115,209 @@
       .replace(/"/g, "&quot;");
   }
 
-  function renderProjects(lang) {
+  function projectPack(lang) {
+    return (window.RESUME_PROJECTS || {})[lang || currentLang] || {};
+  }
+
+  function projectGroups(lang) {
+    const pack = projectPack(lang);
+    return pack.groups || [];
+  }
+
+  function currentGroup(lang) {
+    const groups = projectGroups(lang);
+    if (!groups.length) return null;
+    projectGroupIndex = ((projectGroupIndex % groups.length) + groups.length) % groups.length;
+    return groups[projectGroupIndex];
+  }
+
+  function projectCount() {
     const grid = document.getElementById("project-grid");
-    const pack = (window.RESUME_PROJECTS || {})[lang];
-    if (!grid || !pack || !pack.items) return;
-    grid.innerHTML = pack.items.map(function (item) {
-      const tone = item.tone || "brand-primary";
-      const points = (item.points || []).map(function (point) {
-        return "<div>" + escapeHtml(point) + "</div>";
-      }).join("");
-      const tags = (item.tags || []).map(function (tag) {
-        return "<span class='tag'>" + escapeHtml(tag) + "</span>";
-      }).join("");
-      const video = item.video
-        ? "<video class='project-video' controls preload='metadata' playsinline><source src='" + escapeHtml(item.video) + "' type='video/mp4'></video>"
-        : "";
-      const links = [];
-      if (item.video) {
-        links.push("<a class='project-link' href='" + escapeHtml(item.video) + "' target='_blank' rel='noopener'>" + escapeHtml(pack.watch) + "</a>");
+    return grid ? grid.querySelectorAll(".project-card").length : 0;
+  }
+
+  function renderProjectCard(item, pack, idx) {
+    const tone = item.tone || "brand-primary";
+    const points = (item.points || []).map(function (point) {
+      return "<div>" + escapeHtml(point) + "</div>";
+    }).join("");
+    const tags = (item.tags || []).map(function (tag) {
+      return "<span class='tag'>" + escapeHtml(tag) + "</span>";
+    }).join("");
+    const video = item.video
+      ? "<video class='project-video' controls preload='metadata' playsinline><source src='" + escapeHtml(item.video) + "' type='video/mp4'></video>"
+      : "";
+    const links = [];
+    if (item.video) {
+      links.push("<a class='project-link' href='" + escapeHtml(item.video) + "' target='_blank' rel='noopener'>" + escapeHtml(pack.watch) + "</a>");
+    }
+    if (item.repo) {
+      links.push("<a class='project-link' href='" + escapeHtml(item.repo) + "' target='_blank' rel='noopener'>" + escapeHtml(pack.repo) + "</a>");
+    }
+    if (item.site) {
+      links.push("<a class='project-link' href='" + escapeHtml(item.site) + "' target='_blank' rel='noopener'>" + escapeHtml(pack.site) + "</a>");
+    }
+    return (
+      "<article class='project-card glass-panel p-6 rounded-xl transition duration-300 flex flex-col' data-project-index='" + idx + "'>" +
+        "<div class='w-11 h-11 bg-stone-800 text-" + escapeHtml(tone) + " border border-stone-600/40 rounded-lg flex items-center justify-center mb-4 diamond-shape'><i class='fa-solid " + escapeHtml(item.icon) + " text-lg' style='transform: rotate(-45deg);'></i></div>" +
+        (item.meta ? "<p class='project-meta'>" + escapeHtml(item.meta) + "</p>" : "") +
+        "<h4 class='text-white font-bold mb-2'>" + escapeHtml(item.title) + "</h4>" +
+        "<p class='text-stone-400 text-sm mb-3'>" + escapeHtml(item.desc) + "</p>" +
+        video +
+        (points ? "<div class='mt-auto border-t border-stone-700/50 pt-3 space-y-1 text-xs font-bold text-stone-200'>" + points + "</div>" : "") +
+        (tags ? "<div class='mt-3 flex flex-wrap gap-1.5 text-xs'>" + tags + "</div>" : "") +
+        (links.length ? "<div class='project-links'>" + links.join("") + "</div>" : "") +
+      "</article>"
+    );
+  }
+
+  function updateProjectStatus(lang) {
+    const pack = projectPack(lang);
+    const status = document.getElementById("project-status");
+    const title = document.getElementById("project-group-title");
+    const groups = projectGroups(lang);
+    const group = currentGroup(lang);
+    const total = projectCount();
+    if (title && group) title.textContent = group.title || "";
+    document.querySelectorAll("#project-group-tabs .project-group-tab").forEach(function (tab, idx) {
+      tab.classList.toggle("is-active", idx === projectGroupIndex);
+      tab.setAttribute("aria-selected", idx === projectGroupIndex ? "true" : "false");
+    });
+    if (!status || !total || !group) return;
+    const cardText = (pack.of || "{n}/{total}").replace("{n}", String(projectIndex + 1)).replace("{total}", String(total));
+    const groupText = (pack.groupOf || "{g}/{gtotal}").replace("{g}", String(projectGroupIndex + 1)).replace("{gtotal}", String(groups.length));
+    status.textContent = groupText + " · " + cardText;
+  }
+
+  function showProject(index, lang) {
+    const grid = document.getElementById("project-grid");
+    const total = projectCount();
+    if (!grid || !total) return;
+    projectIndex = ((index % total) + total) % total;
+    const card = grid.querySelectorAll(".project-card")[projectIndex];
+    if (!card) return;
+    const left = card.offsetLeft - grid.offsetLeft;
+    if (reduced) grid.scrollLeft = left;
+    else grid.scrollTo({ left: left, behavior: "smooth" });
+    updateProjectStatus(lang);
+  }
+
+  function showGroup(index, lang) {
+    const groups = projectGroups(lang);
+    if (!groups.length) return;
+    projectGroupIndex = ((index % groups.length) + groups.length) % groups.length;
+    projectIndex = 0;
+    renderProjects(lang || currentLang, true);
+  }
+
+  function bindCarousel() {
+    const root = document.getElementById("project-carousel");
+    const grid = document.getElementById("project-grid");
+    const prev = document.getElementById("project-prev");
+    const next = document.getElementById("project-next");
+    const groupPrev = document.getElementById("project-group-prev");
+    const groupNext = document.getElementById("project-group-next");
+    if (!root || !grid) return;
+    if (!carouselBound) {
+      if (prev) prev.addEventListener("click", function () { showProject(projectIndex - 1); });
+      if (next) next.addEventListener("click", function () { showProject(projectIndex + 1); });
+      if (groupPrev) groupPrev.addEventListener("click", function () { showGroup(projectGroupIndex - 1); });
+      if (groupNext) groupNext.addEventListener("click", function () { showGroup(projectGroupIndex + 1); });
+      const tabs = document.getElementById("project-group-tabs");
+      if (tabs) {
+        tabs.addEventListener("click", function (event) {
+          const tab = event.target.closest(".project-group-tab");
+          if (!tab) return;
+          showGroup(parseInt(tab.getAttribute("data-group-index"), 10) || 0);
+        });
       }
-      if (item.repo) {
-        links.push("<a class='project-link' href='" + escapeHtml(item.repo) + "' target='_blank' rel='noopener'>" + escapeHtml(pack.repo) + "</a>");
-      }
-      const featured = item.featured ? " project-card-featured sm:col-span-2" : "";
+      root.addEventListener("keydown", function (event) {
+        if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          showProject(projectIndex - 1);
+        } else if (event.key === "ArrowRight") {
+          event.preventDefault();
+          showProject(projectIndex + 1);
+        } else if (event.key === "Home") {
+          event.preventDefault();
+          showProject(0);
+        } else if (event.key === "End") {
+          event.preventDefault();
+          showProject(projectCount() - 1);
+        } else if (event.key === "PageUp") {
+          event.preventDefault();
+          showGroup(projectGroupIndex - 1);
+        } else if (event.key === "PageDown") {
+          event.preventDefault();
+          showGroup(projectGroupIndex + 1);
+        }
+      });
+      grid.addEventListener("scroll", function () {
+        const cards = grid.querySelectorAll(".project-card");
+        if (!cards.length) return;
+        let nearest = 0;
+        let best = Infinity;
+        cards.forEach(function (card, idx) {
+          const dist = Math.abs(card.offsetLeft - grid.offsetLeft - grid.scrollLeft);
+          if (dist < best) {
+            best = dist;
+            nearest = idx;
+          }
+        });
+        if (nearest !== projectIndex) {
+          projectIndex = nearest;
+          updateProjectStatus();
+        }
+      }, { passive: true });
+      carouselBound = true;
+    }
+    showProject(Math.min(projectIndex, Math.max(projectCount() - 1, 0)));
+  }
+
+  function renderPrintProjects(lang) {
+    const host = document.getElementById("project-print-groups");
+    const pack = projectPack(lang);
+    if (!host || !pack.groups) return;
+    host.innerHTML = pack.groups.map(function (group) {
+      const cards = (group.items || []).map(function (item, idx) {
+        return renderProjectCard(item, pack, idx);
+      }).join("");
       return (
-        "<article class='project-card glass-panel p-6 rounded-xl transition duration-300 flex flex-col" + featured + "'>" +
-          "<div class='w-11 h-11 bg-stone-800 text-" + escapeHtml(tone) + " border border-stone-600/40 rounded-lg flex items-center justify-center mb-4 diamond-shape'><i class='fa-solid " + escapeHtml(item.icon) + " text-lg' style='transform: rotate(-45deg);'></i></div>" +
-          "<h4 class='text-white font-bold mb-2'>" + escapeHtml(item.title) + "</h4>" +
-          "<p class='text-stone-400 text-sm mb-3'>" + escapeHtml(item.desc) + "</p>" +
-          video +
-          (points ? "<div class='mt-auto border-t border-stone-700/50 pt-3 space-y-1 text-xs font-bold text-stone-200'>" + points + "</div>" : "") +
-          (tags ? "<div class='mt-3 flex flex-wrap gap-1.5 text-xs'>" + tags + "</div>" : "") +
-          (links.length ? "<div class='project-links'>" + links.join("") + "</div>" : "") +
-        "</article>"
+        "<section class='project-print-group' data-group-id='" + escapeHtml(group.id || "") + "'>" +
+          "<h4 class='project-group-title'>" + escapeHtml(group.title || "") + "</h4>" +
+          cards +
+        "</section>"
       );
     }).join("");
+  }
+
+  function renderProjects(lang, keepScroll) {
+    const grid = document.getElementById("project-grid");
+    const pack = projectPack(lang);
+    const groups = projectGroups(lang);
+    const tabs = document.getElementById("project-group-tabs");
+    const group = currentGroup(lang);
+    if (!grid || !pack || !groups.length || !group) return;
+    if (printProjectMode) {
+      renderPrintProjects(lang);
+      return;
+    }
+    if (tabs) {
+      tabs.innerHTML = groups.map(function (item, idx) {
+        return (
+          "<button type='button' class='project-group-tab" + (idx === projectGroupIndex ? " is-active" : "") + "' role='tab' data-group-index='" + idx + "' aria-selected='" + (idx === projectGroupIndex ? "true" : "false") + "'>" +
+            escapeHtml(item.title || "") +
+          "</button>"
+        );
+      }).join("");
+    }
+    grid.innerHTML = (group.items || []).map(function (item, idx) {
+      return renderProjectCard(item, pack, idx);
+    }).join("");
+    renderPrintProjects(lang);
+    if (!keepScroll) projectIndex = Math.min(projectIndex, Math.max((group.items || []).length - 1, 0));
+    bindCarousel();
+    updateProjectStatus(lang);
   }
 
   function decorateDynamicContent() {
@@ -162,7 +334,7 @@
   }
 
   function fadeTargets() {
-    return document.querySelectorAll("main [data-i18n], #exp-list, #project-grid, footer [data-i18n], .nav-links [data-i18n]");
+    return document.querySelectorAll("main [data-i18n], #exp-list, #project-carousel, footer [data-i18n], .nav-links [data-i18n]");
   }
 
   function finishLangSwitch() {
@@ -428,7 +600,9 @@
       if (el.dataset.final) el.textContent = el.dataset.final;
     });
     glowAnims.forEach(function (anim) { if (anim && anim.stop) anim.stop(); });
-    document.querySelectorAll("#exp-list, #exp-list .exp-card, .reveal, .pre-anim, [data-i18n]").forEach(function (el) {
+    printProjectMode = true;
+    renderPrintProjects(currentLang);
+    document.querySelectorAll("#exp-list, #exp-list .exp-card, #project-grid, #project-grid .project-card, #project-print-groups, #project-print-groups .project-card, .reveal, .pre-anim, [data-i18n]").forEach(function (el) {
       el.style.opacity = "1";
       if (!el.classList.contains("timeline-node") && !el.classList.contains("diamond-shape")) {
         el.style.transform = "none";
@@ -470,6 +644,8 @@
     else if (typeof printQuery.addListener === "function") printQuery.addListener(onPrintChange);
   }
   window.addEventListener("afterprint", function () {
+    printProjectMode = false;
+    renderProjects(currentLang, true);
     document.querySelectorAll(".kpi-num").forEach(function (el) {
       if (el.dataset.final) el.textContent = el.dataset.final;
     });
