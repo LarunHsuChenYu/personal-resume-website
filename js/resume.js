@@ -98,15 +98,61 @@
     });
     const expList = document.getElementById("exp-list");
     if (expList && dict.exps) expList.innerHTML = renderExps(dict.exps);
+    renderProjects(lang);
     decorateDynamicContent();
     currentLang = lang;
+  }
+
+  function escapeHtml(value) {
+    return String(value)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function renderProjects(lang) {
+    const grid = document.getElementById("project-grid");
+    const pack = (window.RESUME_PROJECTS || {})[lang];
+    if (!grid || !pack || !pack.items) return;
+    grid.innerHTML = pack.items.map(function (item) {
+      const tone = item.tone || "brand-primary";
+      const points = (item.points || []).map(function (point) {
+        return "<div>" + escapeHtml(point) + "</div>";
+      }).join("");
+      const tags = (item.tags || []).map(function (tag) {
+        return "<span class='tag'>" + escapeHtml(tag) + "</span>";
+      }).join("");
+      const video = item.video
+        ? "<video class='project-video' controls preload='metadata' playsinline><source src='" + escapeHtml(item.video) + "' type='video/mp4'></video>"
+        : "";
+      const links = [];
+      if (item.video) {
+        links.push("<a class='project-link' href='" + escapeHtml(item.video) + "' target='_blank' rel='noopener'>" + escapeHtml(pack.watch) + "</a>");
+      }
+      if (item.repo) {
+        links.push("<a class='project-link' href='" + escapeHtml(item.repo) + "' target='_blank' rel='noopener'>" + escapeHtml(pack.repo) + "</a>");
+      }
+      const featured = item.featured ? " project-card-featured sm:col-span-2" : "";
+      return (
+        "<article class='project-card glass-panel p-6 rounded-xl transition duration-300 flex flex-col" + featured + "'>" +
+          "<div class='w-11 h-11 bg-stone-800 text-" + escapeHtml(tone) + " border border-stone-600/40 rounded-lg flex items-center justify-center mb-4 diamond-shape'><i class='fa-solid " + escapeHtml(item.icon) + " text-lg' style='transform: rotate(-45deg);'></i></div>" +
+          "<h4 class='text-white font-bold mb-2'>" + escapeHtml(item.title) + "</h4>" +
+          "<p class='text-stone-400 text-sm mb-3'>" + escapeHtml(item.desc) + "</p>" +
+          video +
+          (points ? "<div class='mt-auto border-t border-stone-700/50 pt-3 space-y-1 text-xs font-bold text-stone-200'>" + points + "</div>" : "") +
+          (tags ? "<div class='mt-3 flex flex-wrap gap-1.5 text-xs'>" + tags + "</div>" : "") +
+          (links.length ? "<div class='project-links'>" + links.join("") + "</div>" : "") +
+        "</article>"
+      );
+    }).join("");
   }
 
   function decorateDynamicContent() {
     document.querySelectorAll("#skills [data-i18n='skills_desc'] > div").forEach(function (el) {
       el.classList.add("skill-card");
     });
-    document.querySelectorAll("#projects [data-i18n='proj_desc'] > div").forEach(function (el) {
+    document.querySelectorAll("#project-grid .project-card").forEach(function (el) {
       el.classList.add("project-card");
     });
     document.querySelectorAll(".kpi-num").forEach(function (el) {
@@ -116,7 +162,7 @@
   }
 
   function fadeTargets() {
-    return document.querySelectorAll("main [data-i18n], #exp-list, footer [data-i18n], .nav-links [data-i18n]");
+    return document.querySelectorAll("main [data-i18n], #exp-list, #project-grid, footer [data-i18n], .nav-links [data-i18n]");
   }
 
   function finishLangSwitch() {
@@ -394,6 +440,7 @@
   window.setLang = setLang;
 
   document.addEventListener("DOMContentLoaded", function () {
+    renderProjects("zh");
     decorateDynamicContent();
     if (!motionApi) {
       document.documentElement.classList.add("motion-fallback");

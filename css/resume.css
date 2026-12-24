@@ -220,6 +220,43 @@ html.reduce-motion #cursor-trail-canvas {
   will-change: transform;
 }
 
+.project-video {
+  width: 100%;
+  margin: 0 0 0.85rem;
+  border-radius: 8px;
+  background: #0c0a09;
+  border: 1px solid rgba(120, 113, 108, 0.45);
+}
+
+.project-card-featured .project-video {
+  max-height: 28rem;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+}
+
+.project-link {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #fcd34d;
+  border: 1px solid rgba(217, 119, 6, 0.45);
+  border-radius: 4px;
+  padding: 0.2rem 0.55rem;
+}
+
+.project-link:hover {
+  color: #fff;
+  border-color: rgba(220, 38, 38, 0.7);
+}
+
+.project-card.is-hot {
+  will-change: transform;
+}
+
 .is-hot.glass-panel,
 .project-card.is-hot,
 .exp-card.is-hot,
@@ -343,6 +380,7 @@ html.motion-fallback .timeline-node {
   }
 
   .ambient,
+  .project-video,
   .print-hidden,
   .tribal-band,
   #cursor-glow,

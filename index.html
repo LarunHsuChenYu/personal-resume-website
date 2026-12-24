@@ -303,45 +303,7 @@
             <h3 class="text-lg font-bold mb-5 flex items-center text-white pl-3 border-l-4 border-brand-primary">
               <span data-i18n="proj_title">代表性關鍵專案</span>
             </h3>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5" data-i18n="proj_desc">
-          <div class='project-card glass-panel p-6 rounded-xl hover:border-brand-primary/50 transition duration-300 flex flex-col'>
-            <div class='w-11 h-11 bg-stone-800 text-brand-primary border border-brand-primary/30 rounded-lg flex items-center justify-center mb-4 diamond-shape'><i class='fa-solid fa-server text-lg' style='transform: rotate(-45deg);'></i></div>
-            <h4 class='text-white font-bold mb-2'>IDC 機房基礎架構升級</h4>
-            <p class='text-stone-400 text-sm mb-3'>恩泰實業（泰國）：改造電源與冷卻配置、導入 EPMS 監控與集中防毒，消除過熱與停機風險。</p>
-            <div class='mt-auto border-t border-stone-700/50 pt-3 space-y-1 text-xs font-bold'>
-              <div class='text-red-400'><i class='fa-solid fa-arrow-trend-down mr-1.5'></i>MTTR 下降 60% · 事故風險 ↓40%</div>
-              <div class='text-brand-accent'><i class='fa-solid fa-shield-halved mr-1.5'></i>迴避約 200 萬泰銖潛在損失</div>
-            </div>
-          </div>
-          <div class='project-card glass-panel p-6 rounded-xl hover:border-brand-accent/50 transition duration-300 flex flex-col'>
-            <div class='w-11 h-11 bg-stone-800 text-brand-accent border border-brand-accent/30 rounded-lg flex items-center justify-center mb-4 diamond-shape'><i class='fa-solid fa-network-wired text-lg' style='transform: rotate(-45deg);'></i></div>
-            <h4 class='text-white font-bold mb-2'>MES–SAP 跨系統 API 整合</h4>
-            <p class='text-stone-400 text-sm mb-3'>貝爾威勒／恩泰：設計 WebAPI V2.6（JWT、RFC/BAPI、HTTP 202 非同步、5 分鐘冪等）與中泰 SAP↔TIPTOP 拋轉。</p>
-            <div class='mt-auto border-t border-stone-700/50 pt-3 space-y-1 text-xs font-bold'>
-              <div class='text-brand-accent'><i class='fa-solid fa-circle-check mr-1.5'></i>資料一致性 ↑40% · 人工 ↓30%</div>
-              <div class='text-stone-300'><i class='fa-solid fa-code-branch mr-1.5'></i>結案 79 項 SAP 需求（ISO/IPO 稽核）</div>
-            </div>
-          </div>
-          <div class='project-card glass-panel p-6 rounded-xl hover:border-yellow-600/50 transition duration-300 flex flex-col'>
-            <div class='w-11 h-11 bg-stone-800 text-yellow-500 border border-yellow-600/30 rounded-lg flex items-center justify-center mb-4 diamond-shape'><i class='fa-solid fa-file-invoice text-lg' style='transform: rotate(-45deg);'></i></div>
-            <h4 class='text-white font-bold mb-2'>IT WorkPlant 與數位無紙化</h4>
-            <p class='text-stone-400 text-sm mb-3'>自研服務台（LINE API 通知）、Oracle 戰情室、4 廠區會議室預約、電腦驗收工具與船運單轉換程式。</p>
-            <div class='mt-auto border-t border-stone-700/50 pt-3 space-y-1 text-xs font-bold'>
-              <div class='text-yellow-500'><i class='fa-solid fa-bolt mr-1.5'></i>IT 處理 ↓40% · 行政 ↓50% · 紙本 ↓80%</div>
-              <div class='text-stone-300'><i class='fa-solid fa-stopwatch mr-1.5'></i>船運錯誤 ↓60% · 新機交付 ↓30%</div>
-            </div>
-          </div>
-          <div class='project-card glass-panel p-6 rounded-xl hover:border-red-500/50 transition duration-300 flex flex-col'>
-            <div class='w-11 h-11 bg-stone-800 text-red-400 border border-red-500/30 rounded-lg flex items-center justify-center mb-4 diamond-shape'><i class='fa-solid fa-robot text-lg' style='transform: rotate(-45deg);'></i></div>
-            <h4 class='text-white font-bold mb-2'>Delta 3D Robot 與產線自動化</h4>
-            <p class='text-stone-400 text-sm mb-3'>自研 Delta 機器人運動學控制與 OpenGL 3D 模擬回放；協助 MM 產線反光標籤識別與 AGV 方案評估。</p>
-            <div class='mt-auto border-t border-stone-700/50 pt-3 flex flex-wrap gap-1.5 text-xs'>
-              <span class='tag'>C# / OpenGL</span>
-              <span class='tag'>Kinematics</span>
-              <span class='tag text-brand-accent border-brand-accent/40'>識別率 &gt;95%</span>
-            </div>
-          </div>
-        </div>
+            <div id="project-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-5"></div>
           </section>
         </div>
       </div>
@@ -529,6 +491,7 @@
 
   
   <script src="js/i18n-data.js"></script>
+  <script src="js/projects-data.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/motion@12.43.0/dist/motion.js"></script>
   <script src="js/resume.js"></script>
 </body>
