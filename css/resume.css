@@ -128,6 +128,7 @@ html.reduce-motion #cursor-trail-canvas {
   background: rgba(28, 25, 23, 0.78);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
+  padding-top: 28px;
 }
 
 .tribal-band {
@@ -135,20 +136,23 @@ html.reduce-motion #cursor-trail-canvas {
   top: 0;
   left: 0;
   width: 100%;
-  height: 5px;
-  background: repeating-linear-gradient(
-    45deg,
-    #dc2626,
-    #dc2626 10px,
-    #1c1917 10px,
-    #1c1917 20px,
-    #d97706 20px,
-    #d97706 30px,
-    #1c1917 30px,
-    #1c1917 40px
-  );
-  background-size: 56px 5px;
-  animation: tribal-drift 22s linear infinite;
+  height: 28px;
+  background-color: #0a0908;
+  background-image: url("../media/embroidery-band.svg");
+  background-repeat: repeat-x;
+  background-position: 0 0;
+  background-size: auto 28px;
+  animation: tribal-drift 28s linear infinite;
+}
+
+.hero-panel {
+  padding-top: 3.15rem;
+}
+
+section.glass-panel:has(> .tribal-band),
+#contact.glass-panel,
+.exp-card:has(> .tribal-band) {
+  padding-top: 2.4rem;
 }
 
 @keyframes tribal-drift {
@@ -399,11 +403,11 @@ html.reduce-motion .project-carousel-track {
 }
 
 .site-main {
-  padding-top: 7.5rem;
+  padding-top: 9.25rem;
 }
 
 #about, #skills, #projects, #experience, #contact {
-  scroll-margin-top: 7.5rem;
+  scroll-margin-top: 9.25rem;
 }
 
 .timeline-line {
@@ -428,11 +432,11 @@ html.reduce-motion .project-carousel-track {
 
 @media (max-width: 767px) {
   #about, #skills, #projects, #experience, #contact {
-    scroll-margin-top: 11.5rem;
+    scroll-margin-top: 13.25rem;
   }
 
   .site-main {
-    padding-top: 11.75rem;
+    padding-top: 13.5rem;
   }
 
   .project-group-bar {
