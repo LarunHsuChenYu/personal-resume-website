@@ -157,7 +157,7 @@ section.glass-panel:has(> .tribal-band),
 
 @keyframes tribal-drift {
   from { background-position: 0 0; }
-  to { background-position: 56px 0; }
+  to { background-position: 49.64px 0; }
 }
 
 .gradient-text {
