@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="data:,">
-  <title>許震宇 Ashton Hsu | 主任系統分析師</title>
+  <title>許震宇 Ashton Hsu | 主任工程師</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700;900&family=Noto+Sans+JP:wght@400;700&family=Sarabun:wght@300;400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="css/resume.css">
@@ -57,8 +57,8 @@
   <!-- 導覽列 -->
   <nav id="site-nav" class="site-nav pre-anim fixed w-full z-50 glass-panel border-b-0 print-hidden overflow-hidden">
     <div class="tribal-band"></div>
-    <div class="max-w-7xl mx-auto px-4 md:px-5 py-3.5 flex justify-between items-center flex-wrap gap-3 mt-1">
-      <div class="font-bold text-xl tracking-wider text-white">ASHTON<span class="text-brand-primary">.HSU</span></div>
+    <div class="nav-shell max-w-7xl mx-auto px-3 md:px-5 py-2 md:py-3.5 mt-1">
+      <div class="nav-brand font-bold text-lg md:text-xl tracking-wider text-white">ASHTON<span class="text-brand-primary">.HSU</span></div>
       <div class="nav-links flex flex-wrap justify-center md:justify-start gap-x-4 gap-y-2 text-sm font-medium text-stone-300 w-full md:w-auto order-3 md:order-none">
         <a href="#about" class="hover:text-brand-accent transition" data-i18n="nav_about">關於我</a>
         <a href="#skills" class="hover:text-brand-accent transition" data-i18n="nav_skills">專業技能</a>
@@ -66,8 +66,8 @@
         <a href="#experience" class="hover:text-brand-accent transition" data-i18n="nav_exp">實戰經歷</a>
         <a href="#contact" class="hover:text-brand-accent transition" data-i18n="nav_contact_link">聯絡</a>
       </div>
-      <div class="flex items-center flex-wrap justify-end gap-2">
-        <div class="flex flex-wrap space-x-1 bg-stone-900/85 p-1 rounded-md border border-stone-700">
+      <div class="nav-actions flex items-center flex-wrap justify-end gap-2">
+        <div class="lang-switch flex flex-wrap space-x-1 bg-stone-900/85 p-1 rounded-md border border-stone-700">
           <button type="button" onclick="setLang('zh')" class="lang-btn active" id="btn-zh" aria-label="繁體中文，台灣" title="繁體中文">
             <svg class="lang-flag" viewBox="0 0 36 24" aria-hidden="true" focusable="false">
               <rect width="36" height="24" fill="#FE0000"/>
@@ -129,10 +129,7 @@
             <span>ES</span>
           </button>
         </div>
-        <button onclick="window.print()" class="px-3 py-1.5 bg-stone-800 text-stone-200 border border-stone-600 hover:border-brand-accent hover:text-white rounded text-xs hidden sm:inline-flex items-center gap-1.5 transition">
-          <i class="fa-solid fa-print"></i><span data-i18n="nav_print">列印 / PDF</span>
-        </button>
-        <a href="mailto:larun70@gmail.com" class="px-3.5 py-1.5 bg-brand-primary/15 text-red-300 border border-brand-primary/40 hover:bg-brand-primary hover:text-white rounded text-xs hidden sm:inline-flex items-center gap-1.5 transition">
+        <a href="mailto:larun70@gmail.com" class="nav-contact px-3.5 py-1.5 bg-brand-primary/15 text-red-300 border border-brand-primary/40 hover:bg-brand-primary hover:text-white rounded text-xs inline-flex items-center gap-1.5 transition">
           <i class="fa-solid fa-envelope"></i><span data-i18n="nav_contact">聯繫我</span>
         </a>
       </div>
@@ -154,7 +151,7 @@
           </div>
           <div class="flex-1 text-center md:text-left">
             <h1 class="text-3xl md:text-5xl font-black mb-2 tracking-tight text-white" data-i18n="hero_name">許震宇 <span class="text-2xl font-normal text-stone-400">Chen-Yu (Ashton) Hsu</span></h1>
-            <h2 class="text-lg md:text-2xl font-semibold gradient-text mb-4" data-i18n="hero_title">現任主任系統分析師 · 跨國 ERP/MES/SFC 整合</h2>
+            <h2 class="text-lg md:text-2xl font-semibold gradient-text mb-4" data-i18n="hero_title">現任主任工程師 · 專職程式開發，兼任系統分析</h2>
             <p class="text-base text-stone-300 italic mb-5 border-l-4 border-brand-primary pl-4 py-1 text-left inline-block md:block" data-i18n="hero_quote">「我不追求最華麗的技術，而是讓技術真正落地。<br><span class='text-sm text-stone-400'>Make technology work where it matters most.</span>」</p>
             <div class="flex flex-wrap gap-3 justify-center md:justify-start text-xs md:text-sm text-stone-300">
               <!-- 已依原版設計移除電話號碼以保護隱私 -->
@@ -173,7 +170,7 @@
         <div class="kpi-card glass-panel rounded-lg p-4 text-center"><div class="kpi-num text-2xl font-black text-brand-accent" data-i18n="kpi_2_num">6+ 年</div><div class="text-xs text-stone-400 mt-1" data-i18n="kpi_2_lbl">帶領 4–12 人跨國團隊</div></div>
         <div class="kpi-card glass-panel rounded-lg p-4 text-center"><div class="kpi-num text-2xl font-black text-white" data-i18n="kpi_3_num">5 國足跡</div><div class="text-xs text-stone-400 mt-1" data-i18n="kpi_3_lbl">台・泰・越・美・墨實戰</div></div>
         <div class="kpi-card glass-panel rounded-lg p-4 text-center"><div class="kpi-num text-2xl font-black text-red-400" data-i18n="kpi_4_num">&gt;97%</div><div class="text-xs text-stone-400 mt-1" data-i18n="kpi_4_lbl">迪芬妮 Amazon 產線直通率</div></div>
-        <div class="kpi-card glass-panel rounded-lg p-4 text-center"><div class="kpi-num text-2xl font-black text-brand-accent" data-i18n="kpi_5_num">↓60%</div><div class="text-xs text-stone-400 mt-1" data-i18n="kpi_5_lbl">恩泰 IDC MTTR</div></div>
+        <div class="kpi-card glass-panel rounded-lg p-4 text-center"><div class="kpi-num text-2xl font-black text-brand-accent" data-i18n="kpi_5_num">↓60%</div><div class="text-xs text-stone-400 mt-1" data-i18n="kpi_5_lbl">原本沒有 EIP 後的 MTTR</div></div>
       </section>
 
       <!-- Main Grid -->
@@ -187,9 +184,10 @@
             </h3>
             <div data-i18n="about_desc">
           <ul class="space-y-2.5 text-stone-300 text-sm leading-relaxed list-none">
-            <li class="flex gap-2.5"><span class="text-brand-primary font-bold mt-0.5">▪</span><span><strong>製造系統架構：</strong>超過 10 年工廠資訊系統實戰，專精 <strong class="text-brand-primary">C#、ASP.NET / .NET 8、SQL Server</strong>，整合 Oracle、MySQL 與 MES / SFC / ERP / WMS。</span></li>
+            <li class="flex gap-2.5"><span class="text-brand-primary font-bold mt-0.5">▪</span><span><strong>製造系統架構：</strong>超過 10 年工廠資訊系統實戰，專精 <strong class="text-brand-primary">C#、ASP.NET / .NET、SQL Server</strong>，整合 Oracle、MySQL 與 MES / SFC / ERP / WMS。</span></li>
             <li class="flex gap-2.5"><span class="text-brand-primary font-bold mt-0.5">▪</span><span><strong>跨國團隊領導：</strong>累計逾 6 年管理 <strong class="text-white">4–12 人</strong> IT、MES、EQ 與測試工程團隊，足跡涵蓋台灣、泰國、越南、美國與墨西哥。</span></li>
-            <li class="flex gap-2.5"><span class="text-brand-primary font-bold mt-0.5">▪</span><span><strong>端到端交付：</strong>現任帆宣集團子公司宜眾資訊主任系統分析師，獨立涵蓋需求訪談、SA/SD 規格、開發、資料核對至正式上線。</span></li>
+            <li class="flex gap-2.5"><span class="text-brand-primary font-bold mt-0.5">▪</span><span><strong>現職交付：</strong>現任帆宣集團子公司宜眾資訊主任工程師，專職程式開發，兼任系統分析。手邊專案為宜眾資訊的 DGPM、PGM 與 MES MA。</span></li>
+            <li class="flex gap-2.5"><span class="text-brand-primary font-bold mt-0.5">▪</span><span><strong>職涯路徑：</strong>先做產測開發，再到 MES 軟體開發，再到 IT 主管；其後職稱由資訊處經理、專案課長轉為現職主任工程師。</span></li>
             <li class="flex gap-2.5"><span class="text-brand-primary font-bold mt-0.5">▪</span><span><strong>在地橋樑優勢：</strong>母語中文、商務英語、工作級泰語（曾長期派駐泰國春武里／是拉差），擅長銜接總部與海外廠區營運。</span></li>
           </ul>
         </div>
@@ -260,10 +258,10 @@
           <div class='skill-card bg-stone-900/60 p-4 rounded-lg border border-stone-700/80 hover:border-brand-primary/50 transition'>
             <h4 class='text-white font-medium mb-3 flex items-center'><i class='fa-solid fa-code text-brand-primary mr-2'></i> 軟體與 API 整合</h4>
             <div class='flex flex-wrap gap-2 text-xs'>
-              <span class='tag'>C# / .NET 8</span>
+              <span class='tag'>C# / .NET</span>
               <span class='tag'>ASP.NET / WinForms</span>
               <span class='tag'>RESTful WebAPI / JWT</span>
-              <span class='tag'>SQL Server / Oracle</span>
+              <span class='tag'>SQL Server / Oracle / MySQL</span>
               <span class='tag'>Idempotency / HTTP 202</span>
             </div>
           </div>
@@ -329,6 +327,7 @@
           <div class="w-3 h-3 diamond-shape bg-brand-primary mr-4"></div>
           <span data-i18n="exp_title">實戰經歷 (Professional Experience)</span>
         </h3>
+        <p class="text-stone-400 text-sm mb-6" data-i18n="exp_career">職涯路徑為先做產測開發，再到 MES 軟體開發，再到 IT 主管；其後職稱由資訊處經理、專案課長轉為現職主任工程師。</p>
         <div class="relative md:pl-6 space-y-5">
           <div id="timeline-line" class="timeline-line absolute left-[1px] top-6 bottom-6 w-0.5 bg-brand-primary/25 hidden md:block"></div>
           <div id="exp-list" class="space-y-5">
@@ -338,13 +337,13 @@
           <div class="md:w-1/3 flex flex-col border-b md:border-b-0 md:border-r border-stone-700/80 pb-4 md:pb-0 md:pr-6 shrink-0">
             <div class="flex flex-wrap items-center gap-2 mb-2">
               <span class="text-red-400 font-bold text-sm tracking-wide">2026/06 – Present</span>
-              <span class="text-[11px] bg-stone-800 border border-stone-600/80 text-stone-200 px-2 py-0.5 rounded-sm">端到端 SA/SD & 開發</span>
+              <span class="text-[11px] bg-stone-800 border border-stone-600/80 text-stone-200 px-2 py-0.5 rounded-sm">專職開發，兼任分析</span>
             </div>
-            <h4 class="text-lg font-black text-white mb-1.5 leading-snug">主任系統分析師 (Senior Systems Analyst)</h4>
+            <h4 class="text-lg font-black text-white mb-1.5 leading-snug">主任工程師 (Senior Engineer)</h4>
             <p class="text-stone-400 text-xs md:text-sm flex items-start gap-2"><i class="fa-regular fa-building mt-0.5 shrink-0"></i><span>宜眾資訊股份有限公司（帆宣集團 6196 子公司）· 台北, 台灣</span></p>
           </div>
           <div class="md:w-2/3">
-            <ul class="list-disc list-outside ml-4 text-stone-300 space-y-2 text-sm leading-relaxed"><li><strong>全週期交付：</strong>主導使用者需求訪談、SA/SD 規格撰寫、C# / SQL Server 程式修改至正式上線。</li><li><strong>Dealer KPI 平台：</strong>建置主檔管理、每月 Excel 目標與實績匯入及分權審核／解鎖機制；串接 Qlik Cloud 僅讀取已審核數據。</li><li><strong>客戶 MES 維運：</strong>支援工單、製程途程、批號、IPQC/FQC、治具與倉儲模組；改寫月品質彙整報表並於上線前完成舊版筆數核對。</li></ul>
+            <ul class="list-disc list-outside ml-4 text-stone-300 space-y-2 text-sm leading-relaxed"><li><strong>現職定位：</strong>主任工程師，專職程式開發，兼任系統分析。手邊專案為宜眾資訊的 DGPM、PGM 與 MES MA。</li><li><strong>DGPM／Dealer Management：</strong>宜眾資訊專案。Dealer Management 就是 DGPM。DGPM 使用 PGM 的人員權限。</li><li><strong>PGM：</strong>宜眾資訊專案。PGM 是人員權限模組，之後可以掛到其他專案。</li><li><strong>MES MA：</strong>這是 CPC 中國生產力開發的 MES。帆宣 M7 廠購買之後，接手後續 MA。大大小小的狀況都要 debug 與解決。</li></ul>
           </div>
         </div>
 
@@ -376,7 +375,7 @@
             <p class="text-stone-400 text-xs md:text-sm flex items-start gap-2"><i class="fa-regular fa-building mt-0.5 shrink-0"></i><span>恩泰實業（泰國）有限公司 · 春武里, 泰國</span></p>
           </div>
           <div class="md:w-2/3">
-            <ul class="list-disc list-outside ml-4 text-stone-300 space-y-2 text-sm leading-relaxed"><li><strong>雙重領導角色：</strong>帶領 5–8 人泰國 IT 團隊並導入 ARCI 分工；上半年推動 16 項專案（交付 10 項、平均進度 79%、KPI 78/100）。</li><li><strong>ERP/SAP 跨國整合：</strong>打通中國 SAP 與泰國 TIPTOP ERP 拋轉，資料一致性 ↑40%、人工時間 ↓30%；完成 MES 前期廠商評估與預算規劃。</li><li><strong>自研數位平台：</strong>打造 IT WorkPlant（含 LINE API 通知）與 Oracle 戰情室，IT 處理時間 ↓40%、問題可視化 ↑70%、行政 ↓50%、紙本 ↓80%；船運單自動轉換錯誤 ↓60%、效率 ↑40%。</li><li><strong>機房與資安升級：</strong>建置集團共用防火牆策略、集中防毒與 EPMS 機房監控，事故風險 ↓40%、異常反應 ↓30%、MTTR ↓60%，迴避約 200 萬泰銖潛在損失。</li></ul>
+            <ul class="list-disc list-outside ml-4 text-stone-300 space-y-2 text-sm leading-relaxed"><li><strong>雙重領導角色：</strong>帶領 5–8 人泰國 IT 團隊並導入 ARCI 分工；上半年推動 16 項專案（交付 10 項、平均進度 79%、KPI 78/100）。</li><li><strong>ERP/SAP 跨國整合：</strong>打通中國 SAP 與泰國 TIPTOP ERP 拋轉，資料一致性 ↑40%、人工時間 ↓30%；完成 MES 前期廠商評估與預算規劃。</li><li><strong>自研數位平台：</strong>打造 IT WorkPlant（含 LINE API 通知）與 Oracle 戰情室，IT 處理時間 ↓40%、問題可視化 ↑70%、行政 ↓50%、紙本 ↓80%；船運單自動轉換錯誤 ↓60%、效率 ↑40%。</li><li><strong>機房與資安升級：</strong>到職時原本沒有 EIP 系統，因此才有後續改善。其後建置集團共用防火牆策略、集中防毒與 EPMS 機房監控。期間發生中毒事件，潛在損失約 200 萬泰銖，已即時處理。在原本沒有 EIP 的前提下，改善後事故風險 ↓40%、異常反應 ↓30%、MTTR ↓60%。</li></ul>
           </div>
         </div>
 

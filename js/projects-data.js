@@ -14,18 +14,18 @@ window.RESUME_PROJECTS = {
           {
             icon: "fa-user-shield",
             tone: "brand-accent",
-            title: "PGM 權限平台",
+            title: "PGM 人員權限模組",
             meta: "宜眾資訊 · 2026/06 起",
-            desc: "PGM 負責帳號、角色與功能授權。.NET 10 Clean Architecture。簡報說明它如何與 DGPM 拆開。",
+            desc: "宜眾資訊專案。PGM 是人員權限模組，負責帳號、角色與功能授權，之後可以掛到其他專案。DGPM（Dealer Management）使用 PGM 的權限。.NET 10 Clean Architecture。",
             tags: [".NET 10", "Clean Architecture", "JWT"],
             video: "media/dgpm-pgm.mp4"
           },
           {
             icon: "fa-diagram-project",
             tone: "brand-primary",
-            title: "DGPM 專案系統",
+            title: "DGPM／Dealer Management",
             meta: "宜眾資訊 · 2026/06 起",
-            desc: "DGPM 以 JWT 接入 PGM 的帳號與授權。.NET 10 Clean Architecture。簡報說明兩套系統如何拆開。",
+            desc: "宜眾資訊專案。Dealer Management 就是 DGPM。DGPM 使用 PGM 的人員權限。.NET 10 Clean Architecture。",
             tags: [".NET 10", "Clean Architecture", "JWT"],
             video: "media/dgpm-pgm.mp4"
           }
@@ -153,8 +153,8 @@ window.RESUME_PROJECTS = {
             tone: "brand-primary",
             title: "機房整合／IDC 基礎架構升級",
             meta: "恩泰實業（泰國）· 2024/07–2025/10",
-            desc: "改造電源與冷卻配置、導入 EPMS 監控與集中防毒，並建置集團共用防火牆策略。",
-            points: ["MTTR ↓60% · 事故風險 ↓40% · 異常反應 ↓30%", "迴避約 200 萬泰銖潛在損失"]
+            desc: "到職時原本沒有 EIP 系統，因此才進行後續改善。改造電源與冷卻配置、導入 EPMS 監控與集中防毒，並建置集團共用防火牆策略。",
+            points: ["原本沒有 EIP；其後事故風險 ↓40% · 異常反應 ↓30% · MTTR ↓60%", "中毒事件潛在損失約 200 萬泰銖，已即時處理"]
           },
           {
             icon: "fa-right-left",
@@ -197,18 +197,18 @@ window.RESUME_PROJECTS = {
           {
             icon: "fa-user-shield",
             tone: "brand-accent",
-            title: "PGM Permission Platform",
+            title: "PGM Personnel Permission Module",
             meta: "宜眾資訊 · 2026/06–Present",
-            desc: "PGM owns accounts, roles, and function grants. Built with .NET 10 Clean Architecture. The briefing shows how it is separated from DGPM.",
+            desc: "An eZoom project. PGM is the personnel permission module for accounts, roles, and function grants, and can later be attached to other projects. DGPM (Dealer Management) uses PGM permissions. Built with .NET 10 Clean Architecture.",
             tags: [".NET 10", "Clean Architecture", "JWT"],
             video: "media/dgpm-pgm.mp4"
           },
           {
             icon: "fa-diagram-project",
             tone: "brand-primary",
-            title: "DGPM Project System",
+            title: "DGPM / Dealer Management",
             meta: "宜眾資訊 · 2026/06–Present",
-            desc: "DGPM connects to PGM accounts and grants with JWT. Built with .NET 10 Clean Architecture. The briefing shows how the two systems are separated.",
+            desc: "An eZoom project. Dealer Management is DGPM. DGPM uses PGM personnel permissions. Built with .NET 10 Clean Architecture.",
             tags: [".NET 10", "Clean Architecture", "JWT"],
             video: "media/dgpm-pgm.mp4"
           }
@@ -336,8 +336,8 @@ window.RESUME_PROJECTS = {
             tone: "brand-primary",
             title: "Server-room Integration and IDC Upgrade",
             meta: "Enrich Industrial (Thailand) · 2024/07–2025/10",
-            desc: "Redesigned power and cooling, added EPMS monitoring and centralized antivirus, and set group-reused firewall rules.",
-            points: ["MTTR -60% · Incident risk -40% · Response -30%", "Averted about 2 million THB in potential loss"]
+            desc: "Enrich originally had no EIP system, so later improvements were needed. Redesigned power and cooling, added EPMS monitoring and centralized antivirus, and set group-reused firewall rules.",
+            points: ["Originally no EIP; later incident risk -40% · response -30% · MTTR -60%", "Malware incident carried about 2 million THB potential loss and was resolved in real time"]
           },
           {
             icon: "fa-right-left",
@@ -380,18 +380,18 @@ window.RESUME_PROJECTS = {
           {
             icon: "fa-user-shield",
             tone: "brand-accent",
-            title: "PGM 権限基盤",
+            title: "PGM 人員権限モジュール",
             meta: "宜眾資訊 · 2026/06 起",
-            desc: "PGM がアカウント・ロール・機能権限を担う。.NET 10 の Clean Architecture。説明資料は DGPM との分け方を示す。",
+            desc: "宜衆資訊の案件。PGM は人員権限モジュールで、アカウント・ロール・機能権限を担い、後から他案件にも載せられる。DGPM（Dealer Management）は PGM の権限を使う。.NET 10 の Clean Architecture。",
             tags: [".NET 10", "Clean Architecture", "JWT"],
             video: "media/dgpm-pgm.mp4"
           },
           {
             icon: "fa-diagram-project",
             tone: "brand-primary",
-            title: "DGPM 案件システム",
+            title: "DGPM／Dealer Management",
             meta: "宜眾資訊 · 2026/06 起",
-            desc: "DGPM は JWT で PGM のアカウントと権限に接続する。.NET 10 の Clean Architecture。説明資料は二つのシステムをどう分けたかを示す。",
+            desc: "宜衆資訊の案件。Dealer Management が DGPM。DGPM は PGM の人員権限を使う。.NET 10 の Clean Architecture。",
             tags: [".NET 10", "Clean Architecture", "JWT"],
             video: "media/dgpm-pgm.mp4"
           }
@@ -519,8 +519,8 @@ window.RESUME_PROJECTS = {
             tone: "brand-primary",
             title: "サーバールーム統合／IDC 改修",
             meta: "恩泰実業（タイ）· 2024/07–2025/10",
-            desc: "電源・冷却を見直し、EPMS 監視と集中ウイルス対策を導入し、グループ共用のファイアウォール方針を整備した。",
-            points: ["MTTR 60%減 · 障害リスク 40%減 · 異常対応 30%減", "約200万バーツの潜在損失を回避"]
+            desc: "着任時はもともと EIP がなく、そのため後続の改善を行った。電源・冷却を見直し、EPMS 監視と集中ウイルス対策を導入し、グループ共用のファイアウォール方針を整備した。",
+            points: ["もともと EIP なし。その後 障害リスク 40%減 · 異常対応 30%減 · MTTR 60%減", "マルウェア事案で約200万バーツの潜在損失。即時に解決"]
           },
           {
             icon: "fa-right-left",
@@ -563,18 +563,18 @@ window.RESUME_PROJECTS = {
           {
             icon: "fa-user-shield",
             tone: "brand-accent",
-            title: "แพลตฟอร์มสิทธิ์ PGM",
+            title: "โมดูลสิทธิ์บุคลากร PGM",
             meta: "宜眾資訊 · 2026/06 起",
-            desc: "PGM ดูแลบัญชี บทบาท และสิทธิ์ ใช้ .NET 10 แบบ Clean Architecture คลิปอธิบายว่าแยกจาก DGPM อย่างไร",
+            desc: "โครงการของ eZoom PGM เป็นโมดูลสิทธิ์บุคลากร ดูแลบัญชี บทบาท และสิทธิ์ และต่อยอดไปโครงการอื่นได้ DGPM (Dealer Management) ใช้สิทธิ์ของ PGM ใช้ .NET 10 แบบ Clean Architecture",
             tags: [".NET 10", "Clean Architecture", "JWT"],
             video: "media/dgpm-pgm.mp4"
           },
           {
             icon: "fa-diagram-project",
             tone: "brand-primary",
-            title: "ระบบโครงการ DGPM",
+            title: "DGPM / Dealer Management",
             meta: "宜眾資訊 · 2026/06 起",
-            desc: "DGPM เชื่อมบัญชีและสิทธิ์ของ PGM ด้วย JWT ใช้ .NET 10 แบบ Clean Architecture คลิปอธิบายการแยกระบบทั้งสอง",
+            desc: "โครงการของ eZoom Dealer Management คือ DGPM และ DGPM ใช้สิทธิ์บุคลากรของ PGM ใช้ .NET 10 แบบ Clean Architecture",
             tags: [".NET 10", "Clean Architecture", "JWT"],
             video: "media/dgpm-pgm.mp4"
           }
@@ -702,8 +702,8 @@ window.RESUME_PROJECTS = {
             tone: "brand-primary",
             title: "บูรณาการห้องเซิร์ฟเวอร์และอัปเกรด IDC",
             meta: "Enrich Industrial (ไทย) · 2024/07–2025/10",
-            desc: "ปรับปรุงระบบไฟและทำความเย็น ติดตั้ง EPMS และแอนติไวรัสกลาง พร้อมนโยบายไฟร์วอลล์ใช้ร่วมทั้งกลุ่ม",
-            points: ["MTTR ลด 60% · ความเสี่ยงเหตุ ลด 40% · การตอบสนอง ลด 30%", "เลี่ยงความเสียหายที่อาจเกิดประมาณ 2 ล้านบาท"]
+            desc: "ตอนเริ่มงานยังไม่มีระบบ EIP จึงปรับปรุงต่อมา ทั้งระบบไฟและทำความเย็น EPMS แอนติไวรัสกลาง และนโยบายไฟร์วอลล์ใช้ร่วมทั้งกลุ่ม",
+            points: ["เดิมไม่มี EIP หลังปรับปรุง ความเสี่ยงเหตุ ลด 40% · การตอบสนอง ลด 30% · MTTR ลด 60%", "เหตุติดมัลแวร์ ความเสียหายที่อาจเกิดประมาณ 2 ล้านบาท และแก้ได้ทันที"]
           },
           {
             icon: "fa-right-left",
@@ -746,18 +746,18 @@ window.RESUME_PROJECTS = {
           {
             icon: "fa-user-shield",
             tone: "brand-accent",
-            title: "Plataforma de permisos PGM",
+            title: "Módulo de permisos de personal PGM",
             meta: "宜眾資訊 · 2026/06–Presente",
-            desc: "PGM gestiona cuentas, roles y permisos. Usa .NET 10 con Clean Architecture. La presentación muestra cómo se separa de DGPM.",
+            desc: "Proyecto de eZoom. PGM es el módulo de permisos de personal: cuentas, roles y permisos, y luego puede acoplarse a otros proyectos. DGPM (Dealer Management) usa los permisos de PGM. Usa .NET 10 con Clean Architecture.",
             tags: [".NET 10", "Clean Architecture", "JWT"],
             video: "media/dgpm-pgm.mp4"
           },
           {
             icon: "fa-diagram-project",
             tone: "brand-primary",
-            title: "Sistema de proyectos DGPM",
+            title: "DGPM / Dealer Management",
             meta: "宜眾資訊 · 2026/06–Presente",
-            desc: "DGPM entra a las cuentas y permisos de PGM con JWT. Usa .NET 10 con Clean Architecture. La presentación muestra cómo se separan ambos sistemas.",
+            desc: "Proyecto de eZoom. Dealer Management es DGPM. DGPM usa los permisos de personal de PGM. Usa .NET 10 con Clean Architecture.",
             tags: [".NET 10", "Clean Architecture", "JWT"],
             video: "media/dgpm-pgm.mp4"
           }
@@ -885,8 +885,8 @@ window.RESUME_PROJECTS = {
             tone: "brand-primary",
             title: "Integración de sala y actualización IDC",
             meta: "Enrich Industrial (Tailandia) · 2024/07–2025/10",
-            desc: "Se rediseñó energía y refrigeración, se añadió monitoreo EPMS y antivirus centralizado, y se definieron reglas de firewall reutilizadas por el grupo.",
-            points: ["MTTR -60% · Riesgo de incidente -40% · Respuesta -30%", "Se evitó una pérdida potencial de unos 2 millones de THB"]
+            desc: "Al llegar no había ningún sistema EIP, por eso hicieron falta las mejoras posteriores. Se rediseñó energía y refrigeración, se añadió monitoreo EPMS y antivirus centralizado, y se definieron reglas de firewall reutilizadas por el grupo.",
+            points: ["Sin EIP original; luego riesgo de incidente -40% · respuesta -30% · MTTR -60%", "Un incidente de malware implicó una pérdida potencial de unos 2 millones de THB y se resolvió de inmediato"]
           },
           {
             icon: "fa-right-left",
