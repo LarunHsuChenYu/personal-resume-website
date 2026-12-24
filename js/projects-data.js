@@ -43,7 +43,8 @@ window.RESUME_PROJECTS = {
             meta: "個人獨立開發",
             desc: "用個人化空耳與助記記單字的學習 App。MAUI Android 用戶端搭配 .NET API，可依詞義、讀音產出 2 至 3 組空耳。",
             tags: ["MAUI", ".NET API"],
-            repo: "https://github.com/LarunHsuChenYu/APP-Soraeru"
+            repo: "https://github.com/LarunHsuChenYu/APP-Soraeru",
+            video: "media/soraeru-mvp.mp4"
           },
           {
             icon: "fa-object-group",
@@ -229,7 +230,8 @@ window.RESUME_PROJECTS = {
             meta: "Independent personal work",
             desc: "A vocabulary app that uses personal sound-alike mnemonics. A MAUI Android client talks to a .NET API and returns meaning, reading, and 2 to 3 sound-alike hints.",
             tags: ["MAUI", ".NET API"],
-            repo: "https://github.com/LarunHsuChenYu/APP-Soraeru"
+            repo: "https://github.com/LarunHsuChenYu/APP-Soraeru",
+            video: "media/soraeru-mvp.mp4"
           },
           {
             icon: "fa-object-group",
@@ -415,7 +417,8 @@ window.RESUME_PROJECTS = {
             meta: "個人独立開発",
             desc: "個人化した空耳と記憶法で単語を覚える学習アプリ。MAUI Android と .NET API で、語義・読み・空耳を 2〜3 件出す。",
             tags: ["MAUI", ".NET API"],
-            repo: "https://github.com/LarunHsuChenYu/APP-Soraeru"
+            repo: "https://github.com/LarunHsuChenYu/APP-Soraeru",
+            video: "media/soraeru-mvp.mp4"
           },
           {
             icon: "fa-object-group",
@@ -601,7 +604,8 @@ window.RESUME_PROJECTS = {
             meta: "พัฒนาอิสระส่วนตัว",
             desc: "แอปท่องศัพท์ด้วยคำอ่านใกล้เสียง ใช้ MAUI Android กับ .NET API และให้ความหมาย คำอ่าน และคำใบ้ 2 ถึง 3 ชุด",
             tags: ["MAUI", ".NET API"],
-            repo: "https://github.com/LarunHsuChenYu/APP-Soraeru"
+            repo: "https://github.com/LarunHsuChenYu/APP-Soraeru",
+            video: "media/soraeru-mvp.mp4"
           },
           {
             icon: "fa-object-group",
@@ -787,7 +791,8 @@ window.RESUME_PROJECTS = {
             meta: "Desarrollo personal independiente",
             desc: "App de vocabulario con mnemotecnia fonética personal. El cliente MAUI Android habla con una API .NET y devuelve significado, lectura y 2 o 3 pistas fonéticas.",
             tags: ["MAUI", ".NET API"],
-            repo: "https://github.com/LarunHsuChenYu/APP-Soraeru"
+            repo: "https://github.com/LarunHsuChenYu/APP-Soraeru",
+            video: "media/soraeru-mvp.mp4"
           },
           {
             icon: "fa-object-group",
