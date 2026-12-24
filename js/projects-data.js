@@ -12,64 +12,29 @@ window.RESUME_PROJECTS = {
         title: "宜眾資訊｜2026/06 起",
         items: [
           {
+            icon: "fa-diagram-project",
+            tone: "brand-primary",
+            title: "DGPM 經銷管理系統",
+            meta: "宜眾資訊 · 2026/06 起",
+            desc: "問題：經銷作業需要獨立的管理系統。作法：建置 DGPM 經銷管理系統，人員權限沿用同公司的 PGM 模組。成果：經銷流程與帳號授權分開維護。以 .NET 10 Clean Architecture 開發。",
+            tags: [".NET 10", "Clean Architecture", "JWT"],
+            video: "media/dgpm-pgm.mp4"
+          },
+          {
             icon: "fa-user-shield",
             tone: "brand-accent",
             title: "PGM 人員權限模組",
             meta: "宜眾資訊 · 2026/06 起",
-            desc: "宜眾資訊專案。PGM 是人員權限模組，負責帳號、角色與功能授權，之後可以掛到其他專案。DGPM（Dealer Management）使用 PGM 的權限。.NET 10 Clean Architecture。",
+            desc: "問題：多個專案需要一致的帳號、角色與功能授權。作法：建置可掛到其他專案的 PGM 人員權限模組。成果：DGPM 使用這套權限。以 .NET 10 Clean Architecture 開發。",
             tags: [".NET 10", "Clean Architecture", "JWT"],
             video: "media/dgpm-pgm.mp4"
           },
           {
-            icon: "fa-diagram-project",
-            tone: "brand-primary",
-            title: "DGPM／Dealer Management",
-            meta: "宜眾資訊 · 2026/06 起",
-            desc: "宜眾資訊專案。Dealer Management 就是 DGPM。DGPM 使用 PGM 的人員權限。.NET 10 Clean Architecture。",
-            tags: [".NET 10", "Clean Architecture", "JWT"],
-            video: "media/dgpm-pgm.mp4"
-          }
-        ]
-      },
-      {
-        id: "independent",
-        title: "個人獨立開發",
-        items: [
-          {
-            icon: "fa-language",
-            tone: "brand-primary",
-            title: "Soraeru（空耳聯合國）",
-            meta: "個人獨立開發",
-            desc: "用個人化空耳與助記記單字的學習 App。MAUI Android 用戶端搭配 .NET API，可依詞義、讀音產出 2 至 3 組空耳。",
-            tags: ["MAUI", ".NET API"],
-            video: "media/soraeru-mvp.mp4"
-          },
-          {
-            icon: "fa-object-group",
-            tone: "brand-accent",
-            title: "NestPCB",
-            meta: "個人獨立開發",
-            desc: "PCB 工作板合拼排樣評估平台。可在工作台畫布放置零件、設定製程規格，並比對方案與 CAM 座標。前端以 React、Vite 與 shadcn/ui 組成，後端為 ASP.NET Core 10，並可用 Docker 部署到 Railway。",
-            tags: ["ASP.NET Core 10", "React", "Vite", "shadcn/ui", "Docker", "Railway"],
-            points: ["工作台畫布", "製程規格設定", "方案比對與 CAM 座標"],
-            site: "https://smartpcb.ash-ben.com/"
-          },
-          {
-            icon: "fa-file-lines",
+            icon: "fa-screwdriver-wrench",
             tone: "yellow-500",
-            title: "OfficeLegacyConverter",
-            meta: "個人獨立開發",
-            desc: "Windows 桌面工具：舊版 Word、Excel、PowerPoint 格式升級、Office 轉 PDF、PDF 合併，以及 Office／PDF／Outlook .msg 轉 Markdown。",
-            tags: ["C#", "Markdown"],
-          },
-          {
-            icon: "fa-scale-balanced",
-            tone: "brand-primary",
-            title: "Ash & Ben 財務系統",
-            meta: "個人獨立開發",
-            desc: "財務決策戰情中心。可看銀行帳面存量與現金水位、累計營運花費與營運跑道、股東個人代墊與應退款，以及專案總資金池。支援創辦人 50/50 實質投入對等平衡、實金入帳與平準、多維度花費雷達、SaaS 訂閱與網域，以及企業會計總帳。資金入帳與 50/50 平準操作台專門處理股東入帳、出資落差平準、雙人同步注資；含個人代墊款轉列股東往來入帳（Debt-to-Equity）、銀行活存與正式注資對照、股東未結代墊、創辦人廣義總投入池、出資落差提醒與補齊注資、代墊全轉注資、銀行撥款還清，以及三秒閃電注資面板。多維度花費雷達與閃電記帳可做 COGS/OPEX 結構拆解、供應商燒錢排行、股東雙人簽核審批、待簽核與審核軌跡、職責分離，並可新增花費。SaaS 訂閱與網域到期監控可分開看每月固定雲端成本與變動用量，追蹤 AI Token 消耗，並做網域防斷線預警、網域與規費到期提醒；訂閱明細含計費週期、會計科目、自動續約與到期日。企業會計總帳與試算平衡表採嚴格複式簿記，含借貸自動平衡檢核、全科目分錄流水與期末結算、資產／負債／權益／成本費用分開呈現、會計恆等式檢核、科目試算平衡表，以及傳票分錄流水帳。左側功能含財務總覽、入帳、花費跟進、訂閱、廠商維運、總帳、個人設定。",
-            tags: [".NET 10 Blazor", "MudBlazor", "SQL Server", "Dapper"],
-            points: ["財務決策戰情中心", "50/50 平準與花費雷達簽核", "總帳、訂閱與網域到期監控"]
+            title: "MES MA 維護",
+            meta: "宜眾資訊 · 2026/06 起",
+            desc: "問題：帆宣 M7 廠購買 CPC 中國生產力開發的 MES 後，需要後續維護。作法：接手維護、排查與修正。成果：持續處理現場系統異常。"
           }
         ]
       },
@@ -82,15 +47,15 @@ window.RESUME_PROJECTS = {
             tone: "brand-accent",
             title: "MES–SAP WebAPI V2.6",
             meta: "貝爾威勒電子 · 2025/11–2026/05",
-            desc: "設計 JWT 認證、JSON 轉 SAP RFC/BAPI、HTTP 202 非同步任務、入站確認、工單 BOM、同步收發料與 5 分鐘冪等性鍵值。結案 79 項 SAP 需求（MM/PP/SD/FI 及越南廠權限，配合 ISO/IPO 稽核）。",
-            points: ["WebAPI V2.6 · JWT / RFC/BAPI / HTTP 202", "結案 79 項 SAP 需求（ISO/IPO 稽核）"],
+            desc: "問題：MES 與 SAP 需要穩定的跨系統介面。作法：設計 JWT 認證、JSON 轉 SAP RFC/BAPI、HTTP 202 非同步任務、入站確認、工單 BOM、同步收發料與 5 分鐘冪等性鍵值。成果：結案 79 項 SAP 需求（MM/PP/SD/FI 及越南廠權限，配合 ISO/IPO 稽核）。",
+            points: ["WebAPI V2.6 · JWT / RFC/BAPI / HTTP 202", "結案 79 項 SAP 需求（ISO/IPO 稽核）"]
           },
           {
             icon: "fa-boxes-stacked",
             tone: "brand-primary",
             title: "ITAM 資產管理",
             meta: "貝爾威勒電子 · 2025/11–2026/05",
-            desc: "管理 8 據點共 438 項 IT 資產。入口頁集中新增與編輯、資產轉移、盤點與稽核日誌，並支援中、英、泰、越四語。",
+            desc: "問題：多據點 IT 資產需要集中管理。作法：建置入口頁，處理新增、編輯、轉移、盤點與稽核日誌。成果：管理 8 據點共 438 項 IT 資產，並支援中、英、泰、越四語。",
             points: ["8 據點 · 438 項 IT 資產", "轉移單號可追蹤", "中／英／泰／越四語介面"]
           },
           {
@@ -98,7 +63,7 @@ window.RESUME_PROJECTS = {
             tone: "brand-accent",
             title: "電子發票主機監控 Turnkey Monitor",
             meta: "貝爾威勒電子 · 2025/11–2026/05",
-            desc: "以 .NET 8 建置電子發票主機監控。服務與觀測網頁分開，每 5 秒同步狀態；異常時寄送 Email 並送出 Webhook。",
+            desc: "問題：電子發票主機狀態需要持續掌握。作法：以 .NET 8 建置監控，服務與觀測網頁分開，每 5 秒同步狀態。成果：異常時寄送 Email 並送出 Webhook。",
             points: ["每 5 秒巡檢主機與服務", "Email 與 Webhook 雙通道警報"],
             tags: [".NET 8", "每 5 秒"]
           },
@@ -107,7 +72,7 @@ window.RESUME_PROJECTS = {
             tone: "yellow-500",
             title: "設施巡檢與機房出入",
             meta: "貝爾威勒電子 · 2025/11–2026/05",
-            desc: "把形象館巡檢、機房環境檢查與機房出入登記做成電子表單，並可產出月報。巡檢異常時必須填寫說明。",
+            desc: "問題：巡檢與出入登記原本不易彙整。作法：把形象館巡檢、機房環境檢查與機房出入登記做成電子表單。成果：可產出月報，巡檢異常時必須填寫說明。",
             points: ["形象館巡檢：感應開關、IoT 螢幕、大電視與機器人", "機房溫度 18–27°C、濕度 30–80%", "出入登記含進出時間、事由與陪同人員"]
           },
           {
@@ -115,24 +80,24 @@ window.RESUME_PROJECTS = {
             tone: "yellow-500",
             title: "4 廠區會議室系統",
             meta: "貝爾威勒電子 · 2025/11–2026/05",
-            desc: "建置 4 廠區會議室預約系統，提升行政作業效率。",
-            points: ["會議室系統提升行政效率 40%"]
+            desc: "問題：多廠區會議室預約需要統一入口。作法：建置 4 廠區會議室預約系統。成果：會議室預約改由系統處理。",
+            points: ["4 廠區會議室預約系統"]
           },
           {
             icon: "fa-laptop",
             tone: "brand-accent",
             title: "平鎮電腦採購驗收報告生成器",
             meta: "貝爾威勒電子 · 2025/11–2026/05",
-            desc: "平鎮電腦採購驗收報告工具，用來縮短新機交付時間。",
-            points: ["新機交付時間 ↓30%"]
+            desc: "問題：新機驗收報告需要重複整理。作法：建置平鎮電腦採購驗收報告工具。成果：驗收報告改由工具產出。",
+            points: ["平鎮電腦採購驗收報告工具"]
           },
           {
             icon: "fa-gears",
             tone: "red-500",
             title: "MM 產線反光標識與 AGV 評估",
             meta: "貝爾威勒電子 · 2025/11–2026/05",
-            desc: "調優 MM 產線 Robot 反光標籤識別，並完成 AGV 供應商 SWOT 評估。同時主導致茂 MES 跨系統串接介面與 PDA／網路佈建。",
-            points: ["反光標籤識別成功率 >95%", "AGV 供應商 SWOT 評估"]
+            desc: "問題：產線反光標籤識別與搬運方案需要評估。作法：調優 MM 產線 Robot 反光標籤識別，並完成 AGV 供應商 SWOT 評估。成果：完成識別調優與供應商評估；另主導致茂 MES 跨系統串接介面與 PDA／網路佈建。",
+            points: ["調優反光標籤識別", "AGV 供應商 SWOT 評估"]
           }
         ]
       },
@@ -143,26 +108,26 @@ window.RESUME_PROJECTS = {
           {
             icon: "fa-file-invoice",
             tone: "yellow-500",
-            title: "IT WorkPlant 與 Oracle 戰情室",
+            title: "IT WorkPlant 與 Oracle 營運看板",
             meta: "恩泰實業（泰國）· 2024/07–2025/10",
-            desc: "自研 IT WorkPlant（含 LINE API 通知）與 Oracle 戰情室，並做船運單自動轉換。",
-            points: ["IT 處理時間 ↓40% · 問題可視化 ↑70%", "行政 ↓50% · 紙本 ↓80%", "船運單錯誤 ↓60% · 效率 ↑40%"]
+            desc: "問題：IT 案件與現場資訊需要集中處理。作法：自研 IT WorkPlant（含 LINE API 通知）與 Oracle 營運看板，並做船運單自動轉換。成果：案件、看板與船運單轉換改由系統處理。",
+            points: ["IT WorkPlant 與 LINE API 通知", "Oracle 營運看板", "船運單自動轉換"]
           },
           {
             icon: "fa-server",
             tone: "brand-primary",
             title: "機房整合／IDC 基礎架構升級",
             meta: "恩泰實業（泰國）· 2024/07–2025/10",
-            desc: "到職時原本沒有 EIP 系統，因此才進行後續改善。改造電源與冷卻配置、導入 EPMS 監控與集中防毒，並建置集團共用防火牆策略。",
-            points: ["原本沒有 EIP；其後事故風險 ↓40% · 異常反應 ↓30% · MTTR ↓60%", "中毒事件潛在損失約 200 萬泰銖，已即時處理"]
+            desc: "問題：機房電源、冷卻與監控需要重整。作法：改造電源與冷卻配置、導入 EPMS 監控與集中防毒，並建置集團共用防火牆策略。成果：機房監控、防毒與防火牆策略完成上線。",
+            points: ["電源與冷卻配置改造", "EPMS 監控與集中防毒", "集團共用防火牆策略"]
           },
           {
             icon: "fa-right-left",
             tone: "brand-primary",
             title: "中國 SAP 與泰國 TIPTOP 串接",
             meta: "恩泰實業（泰國）· 2024/07–2025/10",
-            desc: "打通中國 SAP 與泰國 TIPTOP ERP 拋轉，並完成 MES 前期廠商評估與預算規劃。",
-            points: ["資料一致性 ↑40%", "人工時間 ↓30%"]
+            desc: "問題：中國 SAP 與泰國 TIPTOP 需要互通。作法：打通兩套 ERP 的資料拋轉，並完成 MES 前期廠商評估與預算規劃。成果：跨國 ERP 資料可以拋轉，MES 前期評估完成。",
+            points: ["SAP 與 TIPTOP 資料拋轉", "MES 前期廠商評估與預算規劃"]
           }
         ]
       },
@@ -175,8 +140,50 @@ window.RESUME_PROJECTS = {
             tone: "red-500",
             title: "Delta 3D Robot 運動學與 3D 模擬",
             meta: "越南清祿鞋業 · 2018/01–2018/12",
-            desc: "建置 Delta 3D Robot 單元，完成運動學控制與 3D 模擬。",
-            tags: ["C# / OpenGL", "Kinematics"],
+            desc: "問題：產線需要可驗證的機器人單元。作法：建置 Delta 3D Robot 單元，完成運動學控制與 3D 模擬。成果：機器人單元可做運動控制與模擬回放。",
+            tags: ["C# / OpenGL", "Kinematics"]
+          }
+        ]
+      },
+      {
+        id: "independent",
+        title: "個人獨立開發",
+        items: [
+          {
+            icon: "fa-language",
+            tone: "brand-primary",
+            title: "Soraeru（空耳聯合國）",
+            meta: "個人獨立開發",
+            desc: "問題：單字難記。作法：用個人化空耳與助記學習，MAUI Android 用戶端搭配 .NET API。成果：可依詞義、讀音產出 2 至 3 組空耳。仍在評估上線。",
+            tags: ["MAUI", ".NET API"],
+            video: "media/soraeru-mvp.mp4"
+          },
+          {
+            icon: "fa-object-group",
+            tone: "brand-accent",
+            title: "NestPCB",
+            meta: "個人獨立開發",
+            desc: "問題：PCB 工作板合拼需要先評估排樣。作法：在畫布放置零件、設定製程規格，並比對方案與 CAM 座標。成果：可在公開作品網站操作評估流程。",
+            tags: ["ASP.NET Core 10", "React", "Vite"],
+            points: ["工作台畫布", "製程規格設定", "方案比對與 CAM 座標"],
+            site: "https://smartpcb.ash-ben.com/"
+          },
+          {
+            icon: "fa-file-lines",
+            tone: "yellow-500",
+            title: "OfficeLegacyConverter",
+            meta: "個人獨立開發",
+            desc: "問題：舊版 Office 檔案不易沿用。作法：做成 Windows 桌面工具。成果：可升級舊版 Word、Excel、PowerPoint，並支援 Office 轉 PDF、PDF 合併，以及轉成 Markdown。",
+            tags: ["C#", "Markdown"]
+          },
+          {
+            icon: "fa-scale-balanced",
+            tone: "brand-primary",
+            title: "Ash & Ben 財務系統",
+            meta: "個人獨立開發",
+            desc: "個人財務工具，用來查看財務總覽、處理入帳，並監控訂閱狀態。",
+            tags: [".NET 10 Blazor", "MudBlazor", "SQL Server"],
+            points: ["財務總覽", "入帳", "訂閱監控"]
           }
         ]
       }
@@ -195,64 +202,29 @@ window.RESUME_PROJECTS = {
         title: "宜眾資訊｜2026/06–Present",
         items: [
           {
+            icon: "fa-diagram-project",
+            tone: "brand-primary",
+            title: "DGPM Dealer Management System",
+            meta: "宜眾資訊 · 2026/06–Present",
+            desc: "Problem: dealer operations needed a dedicated management system. Approach: built the DGPM dealer management system and reused the in-house PGM permission module. Result: dealer workflows and account grants are maintained separately. Built with .NET 10 Clean Architecture.",
+            tags: [".NET 10", "Clean Architecture", "JWT"],
+            video: "media/dgpm-pgm.mp4"
+          },
+          {
             icon: "fa-user-shield",
             tone: "brand-accent",
             title: "PGM Personnel Permission Module",
             meta: "宜眾資訊 · 2026/06–Present",
-            desc: "An eZoom project. PGM is the personnel permission module for accounts, roles, and function grants, and can later be attached to other projects. DGPM (Dealer Management) uses PGM permissions. Built with .NET 10 Clean Architecture.",
+            desc: "Problem: several projects needed consistent accounts, roles, and function grants. Approach: built the PGM personnel permission module so it can later attach to other projects. Result: DGPM uses this permission set. Built with .NET 10 Clean Architecture.",
             tags: [".NET 10", "Clean Architecture", "JWT"],
             video: "media/dgpm-pgm.mp4"
           },
           {
-            icon: "fa-diagram-project",
-            tone: "brand-primary",
-            title: "DGPM / Dealer Management",
-            meta: "宜眾資訊 · 2026/06–Present",
-            desc: "An eZoom project. Dealer Management is DGPM. DGPM uses PGM personnel permissions. Built with .NET 10 Clean Architecture.",
-            tags: [".NET 10", "Clean Architecture", "JWT"],
-            video: "media/dgpm-pgm.mp4"
-          }
-        ]
-      },
-      {
-        id: "independent",
-        title: "Independent personal work",
-        items: [
-          {
-            icon: "fa-language",
-            tone: "brand-primary",
-            title: "Soraeru (Sound-alike Language Notes)",
-            meta: "Independent personal work",
-            desc: "A vocabulary app that uses personal sound-alike mnemonics. A MAUI Android client talks to a .NET API and returns meaning, reading, and 2 to 3 sound-alike hints.",
-            tags: ["MAUI", ".NET API"],
-            video: "media/soraeru-mvp.mp4"
-          },
-          {
-            icon: "fa-object-group",
-            tone: "brand-accent",
-            title: "NestPCB",
-            meta: "Independent personal work",
-            desc: "A PCB working-panel nesting evaluation platform. Place parts on the canvas, set process rules, then compare layouts and CAM coordinates. The UI uses React, Vite, and shadcn/ui; the backend is ASP.NET Core 10, with Docker packaging for Railway.",
-            tags: ["ASP.NET Core 10", "React", "Vite", "shadcn/ui", "Docker", "Railway"],
-            points: ["Workbench canvas", "Process-rule settings", "Layout comparison and CAM coordinates"],
-            site: "https://smartpcb.ash-ben.com/"
-          },
-          {
-            icon: "fa-file-lines",
+            icon: "fa-screwdriver-wrench",
             tone: "yellow-500",
-            title: "OfficeLegacyConverter",
-            meta: "Independent personal work",
-            desc: "Windows desktop tool for upgrading legacy Word, Excel, and PowerPoint files, converting Office files to PDF, merging PDFs, and turning Office, PDF, or Outlook .msg files into Markdown.",
-            tags: ["C#", "Markdown"],
-          },
-          {
-            icon: "fa-scale-balanced",
-            tone: "brand-primary",
-            title: "Ash & Ben Finance System",
-            meta: "Independent personal work",
-            desc: "A finance decision center. It covers bank book stock and cash level, cumulative operating spend and runway, partner advances and reimbursements, and the project capital pool. It supports 50/50 founder contribution parity, cash posting and leveling, a multi-dimension spend radar, SaaS subscriptions and domains, and the company general ledger. The capital posting and 50/50 leveling desk handles partner deposits, contribution-gap leveling, and paired capital calls. It also covers converting personal advances into shareholder current accounts (Debt-to-Equity), checking demand deposits against formal capital, open partner advances, the founders' combined contribution pool, gap reminders and top-up calls, converting all advances into capital, clearing them with a bank transfer, and a three-second capital panel. The spend radar and quick expense entry cover COGS/OPEX breakdown, vendor burn ranking, two-partner approval, pending items and audit trail, segregation of duties, and adding a new expense. SaaS subscription and domain expiry monitoring separates fixed monthly cloud cost from variable usage, tracks AI token consumption, warns before domain drop, and reminds domain and fee due dates. Subscription details include billing cycle, account, auto-renew, and expiry. The company ledger and trial balance use strict double-entry bookkeeping, with automatic debit-credit balance checks, full account journals and period close, separate asset, liability, equity, and cost-expense views, accounting-equation checks, a trial balance, and voucher journal lines. The left menu includes overview, posting, spend follow-up, subscriptions, vendor operations, ledger, and personal settings.",
-            tags: [".NET 10 Blazor", "MudBlazor", "SQL Server", "Dapper"],
-            points: ["Finance decision center", "50/50 leveling and spend-radar approval", "Ledger, SaaS, and domain monitoring"]
+            title: "MES MA Maintenance",
+            meta: "宜眾資訊 · 2026/06–Present",
+            desc: "Problem: after the Marketech M7 plant purchased the MES developed by CPC China Productivity, the system needed ongoing care. Approach: took over maintenance, troubleshooting, and fixes. Result: plant issues continue to be handled."
           }
         ]
       },
@@ -265,15 +237,15 @@ window.RESUME_PROJECTS = {
             tone: "brand-accent",
             title: "MES–SAP WebAPI V2.6",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "Built JWT auth, JSON-to-SAP RFC/BAPI mapping, HTTP 202 async jobs, inbound acknowledgement, work-order BOM, sync goods receipt/issue, and 5-minute idempotency keys. Closed 79 SAP requests covering MM/PP/SD/FI and Vietnam plant permissions for ISO/IPO audits.",
-            points: ["WebAPI V2.6 · JWT / RFC/BAPI / HTTP 202", "79 SAP requests closed (ISO/IPO audits)"],
+            desc: "Problem: MES and SAP needed a stable cross-system interface. Approach: built JWT auth, JSON-to-SAP RFC/BAPI mapping, HTTP 202 async jobs, inbound acknowledgement, work-order BOM, sync goods receipt/issue, and 5-minute idempotency keys. Result: closed 79 SAP requests covering MM/PP/SD/FI and Vietnam plant permissions for ISO/IPO audits.",
+            points: ["WebAPI V2.6 · JWT / RFC/BAPI / HTTP 202", "79 SAP requests closed (ISO/IPO audits)"]
           },
           {
             icon: "fa-boxes-stacked",
             tone: "brand-primary",
             title: "ITAM Asset Management",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "Managed 438 IT assets across 8 sites. The portal covers create/edit, transfer, inventory, and audit logs, with Chinese, English, Thai, and Vietnamese UI.",
+            desc: "Problem: IT assets across sites needed one place to manage. Approach: built a portal for create/edit, transfer, inventory, and audit logs. Result: managed 438 IT assets across 8 sites, with Chinese, English, Thai, and Vietnamese UI.",
             points: ["8 sites · 438 IT assets", "Transfer tickets can be tracked", "Chinese, English, Thai, and Vietnamese UI"]
           },
           {
@@ -281,7 +253,7 @@ window.RESUME_PROJECTS = {
             tone: "brand-accent",
             title: "E-invoice Host Monitor (Turnkey Monitor)",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "Built a .NET 8 e-invoice host monitor. The Windows service and the watch page stay separate, status syncs every 5 seconds, and alerts go out by email and webhook.",
+            desc: "Problem: e-invoice host status needed continuous watch. Approach: built a .NET 8 monitor with a separate Windows service and watch page, syncing every 5 seconds. Result: alerts go out by email and webhook.",
             points: ["Host and service check every 5 seconds", "Email and webhook alerts"],
             tags: [".NET 8", "Every 5 seconds"]
           },
@@ -290,7 +262,7 @@ window.RESUME_PROJECTS = {
             tone: "yellow-500",
             title: "Facility Inspection and Server-room Access",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "Digitized showroom inspection, server-room environment checks, and server-room access logs, with monthly reports. Abnormal findings require a written note.",
+            desc: "Problem: inspection and access records were hard to consolidate. Approach: digitized showroom inspection, server-room environment checks, and access logs. Result: monthly reports are available, and abnormal findings require a written note.",
             points: ["Showroom checks for switches, IoT screens, TVs, and robots", "Server room 18–27°C and 30–80% humidity", "Access log records time, reason, and escort"]
           },
           {
@@ -298,24 +270,24 @@ window.RESUME_PROJECTS = {
             tone: "yellow-500",
             title: "Four-plant Meeting-room System",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "Delivered a four-plant meeting-room booking system that raised administrative efficiency.",
-            points: ["Meeting-room system raised admin efficiency 40%"]
+            desc: "Problem: meeting rooms across plants needed one booking path. Approach: delivered a four-plant meeting-room booking system. Result: room booking is handled in the system.",
+            points: ["Four-plant meeting-room booking"]
           },
           {
             icon: "fa-laptop",
             tone: "brand-accent",
             title: "Pingzhen PC Procurement Acceptance Report Generator",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "Pingzhen PC procurement acceptance report tool used to shorten new-PC delivery.",
-            points: ["New-PC delivery time -30%"]
+            desc: "Problem: new-PC acceptance reports had to be assembled by hand. Approach: built a Pingzhen PC procurement acceptance report tool. Result: acceptance reports are generated by the tool.",
+            points: ["Pingzhen PC acceptance report tool"]
           },
           {
             icon: "fa-gears",
             tone: "red-500",
             title: "MM-line Reflective Labels and AGV Review",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "Tuned MM-line robot reflective-label recognition and completed an AGV vendor SWOT review. Also led Chroma MES interface design and PDA/network rollout.",
-            points: ["Label recognition success >95%", "AGV vendor SWOT evaluation"]
+            desc: "Problem: line label recognition and transport options needed review. Approach: tuned MM-line robot reflective-label recognition and completed an AGV vendor SWOT review. Result: recognition tuning and vendor review were completed; also led Chroma MES interface design and PDA/network rollout.",
+            points: ["Tuned reflective-label recognition", "AGV vendor SWOT evaluation"]
           }
         ]
       },
@@ -326,26 +298,26 @@ window.RESUME_PROJECTS = {
           {
             icon: "fa-file-invoice",
             tone: "yellow-500",
-            title: "IT WorkPlant and Oracle War Room",
+            title: "IT WorkPlant and Oracle Operations Board",
             meta: "Enrich Industrial (Thailand) · 2024/07–2025/10",
-            desc: "Built IT WorkPlant with LINE API notices and Oracle War Room boards, plus packing-list conversion.",
-            points: ["IT handling time -40% · Visibility +70%", "Admin time -50% · Paper -80%", "Packing-list errors -60% · Efficiency +40%"]
+            desc: "Problem: IT cases and plant information needed a shared place. Approach: built IT WorkPlant with LINE API notices, Oracle operations boards, and packing-list conversion. Result: tickets, boards, and packing-list conversion run in the system.",
+            points: ["IT WorkPlant with LINE API notices", "Oracle operations board", "Packing-list conversion"]
           },
           {
             icon: "fa-server",
             tone: "brand-primary",
             title: "Server-room Integration and IDC Upgrade",
             meta: "Enrich Industrial (Thailand) · 2024/07–2025/10",
-            desc: "Enrich originally had no EIP system, so later improvements were needed. Redesigned power and cooling, added EPMS monitoring and centralized antivirus, and set group-reused firewall rules.",
-            points: ["Originally no EIP; later incident risk -40% · response -30% · MTTR -60%", "Malware incident carried about 2 million THB potential loss and was resolved in real time"]
+            desc: "Problem: server-room power, cooling, and monitoring needed a rebuild. Approach: redesigned power and cooling, added EPMS monitoring and centralized antivirus, and set group-reused firewall rules. Result: monitoring, antivirus, and firewall rules were put in place.",
+            points: ["Power and cooling redesign", "EPMS monitoring and centralized antivirus", "Group-reused firewall rules"]
           },
           {
             icon: "fa-right-left",
             tone: "brand-primary",
             title: "China SAP to Thailand TIPTOP Sync",
             meta: "Enrich Industrial (Thailand) · 2024/07–2025/10",
-            desc: "Integrated China SAP with Thailand TIPTOP ERP, and completed early-stage MES vendor evaluation and budgeting.",
-            points: ["Data consistency +40%", "Manual time -30%"]
+            desc: "Problem: China SAP and Thailand TIPTOP needed to exchange data. Approach: integrated the two ERP systems and completed early-stage MES vendor evaluation and budgeting. Result: ERP data can be transferred, and the early MES review is complete.",
+            points: ["SAP and TIPTOP data transfer", "Early MES vendor evaluation and budgeting"]
           }
         ]
       },
@@ -358,8 +330,50 @@ window.RESUME_PROJECTS = {
             tone: "red-500",
             title: "Delta 3D Robot Kinematics and 3D Simulation",
             meta: "Vietnam Ching Luh Shoe · 2018/01–2018/12",
-            desc: "Built a Delta 3D robot cell with kinematics control and 3D simulation.",
-            tags: ["C# / OpenGL", "Kinematics"],
+            desc: "Problem: the line needed a robot cell that could be verified. Approach: built a Delta 3D robot cell with kinematics control and 3D simulation. Result: the cell supports motion control and simulation playback.",
+            tags: ["C# / OpenGL", "Kinematics"]
+          }
+        ]
+      },
+      {
+        id: "independent",
+        title: "Independent personal work",
+        items: [
+          {
+            icon: "fa-language",
+            tone: "brand-primary",
+            title: "Soraeru (Sound-alike Language Notes)",
+            meta: "Independent personal work",
+            desc: "Problem: vocabulary is hard to retain. Approach: a MAUI Android client talks to a .NET API and builds personal sound-alike mnemonics. Result: it returns meaning, reading, and 2 to 3 sound-alike hints. Still evaluating launch.",
+            tags: ["MAUI", ".NET API"],
+            video: "media/soraeru-mvp.mp4"
+          },
+          {
+            icon: "fa-object-group",
+            tone: "brand-accent",
+            title: "NestPCB",
+            meta: "Independent personal work",
+            desc: "Problem: PCB working-panel nesting needs an evaluation step. Approach: place parts on the canvas, set process rules, then compare layouts and CAM coordinates. Result: the evaluation flow is available on the public project site.",
+            tags: ["ASP.NET Core 10", "React", "Vite"],
+            points: ["Workbench canvas", "Process-rule settings", "Layout comparison and CAM coordinates"],
+            site: "https://smartpcb.ash-ben.com/"
+          },
+          {
+            icon: "fa-file-lines",
+            tone: "yellow-500",
+            title: "OfficeLegacyConverter",
+            meta: "Independent personal work",
+            desc: "Problem: legacy Office files are hard to reuse. Approach: built a Windows desktop tool. Result: it upgrades legacy Word, Excel, and PowerPoint files, converts Office files to PDF, merges PDFs, and turns files into Markdown.",
+            tags: ["C#", "Markdown"]
+          },
+          {
+            icon: "fa-scale-balanced",
+            tone: "brand-primary",
+            title: "Ash & Ben Finance System",
+            meta: "Independent personal work",
+            desc: "A personal finance tool for viewing the financial overview, recording postings, and monitoring subscriptions.",
+            tags: [".NET 10 Blazor", "MudBlazor", "SQL Server"],
+            points: ["Financial overview", "Posting", "Subscription monitoring"]
           }
         ]
       }
@@ -375,67 +389,32 @@ window.RESUME_PROJECTS = {
     groups: [
       {
         id: "ezoom",
-        title: "宜眾資訊｜2026/06 起",
+        title: "宜衆資訊｜2026/06〜現在",
         items: [
+          {
+            icon: "fa-diagram-project",
+            tone: "brand-primary",
+            title: "DGPM ディーラー管理システム",
+            meta: "宜衆資訊 · 2026/06〜現在",
+            desc: "課題：ディーラー業務には専用の管理システムが必要だった。対応：DGPM ディーラー管理システムを構築し、人員権限は同じ会社の PGM モジュールを使う。成果：ディーラー業務とアカウント権限を分けて保守できる。.NET 10 の Clean Architecture。",
+            tags: [".NET 10", "Clean Architecture", "JWT"],
+            video: "media/dgpm-pgm.mp4"
+          },
           {
             icon: "fa-user-shield",
             tone: "brand-accent",
             title: "PGM 人員権限モジュール",
-            meta: "宜眾資訊 · 2026/06 起",
-            desc: "宜衆資訊の案件。PGM は人員権限モジュールで、アカウント・ロール・機能権限を担い、後から他案件にも載せられる。DGPM（Dealer Management）は PGM の権限を使う。.NET 10 の Clean Architecture。",
+            meta: "宜衆資訊 · 2026/06〜現在",
+            desc: "課題：複数案件でアカウント、ロール、機能権限を揃える必要があった。対応：後から他案件にも載せられる PGM 人員権限モジュールを構築した。成果：DGPM はこの権限を使う。.NET 10 の Clean Architecture。",
             tags: [".NET 10", "Clean Architecture", "JWT"],
             video: "media/dgpm-pgm.mp4"
           },
           {
-            icon: "fa-diagram-project",
-            tone: "brand-primary",
-            title: "DGPM／Dealer Management",
-            meta: "宜眾資訊 · 2026/06 起",
-            desc: "宜衆資訊の案件。Dealer Management が DGPM。DGPM は PGM の人員権限を使う。.NET 10 の Clean Architecture。",
-            tags: [".NET 10", "Clean Architecture", "JWT"],
-            video: "media/dgpm-pgm.mp4"
-          }
-        ]
-      },
-      {
-        id: "independent",
-        title: "個人独立開発",
-        items: [
-          {
-            icon: "fa-language",
-            tone: "brand-primary",
-            title: "Soraeru（空耳聯合國）",
-            meta: "個人独立開発",
-            desc: "個人化した空耳と記憶法で単語を覚える学習アプリ。MAUI Android と .NET API で、語義・読み・空耳を 2〜3 件出す。",
-            tags: ["MAUI", ".NET API"],
-            video: "media/soraeru-mvp.mp4"
-          },
-          {
-            icon: "fa-object-group",
-            tone: "brand-accent",
-            title: "NestPCB",
-            meta: "個人独立開発",
-            desc: "PCB 作業パネルの合拼ネスティング評価。作業台キャンバスで部品を置き、工程仕様を設定し、案の比較と CAM 座標を確認する。画面は React、Vite、shadcn/ui、背面は ASP.NET Core 10。Docker で Railway に載せられる。",
-            tags: ["ASP.NET Core 10", "React", "Vite", "shadcn/ui", "Docker", "Railway"],
-            points: ["作業台キャンバス", "工程仕様の設定", "案の比較と CAM 座標"],
-            site: "https://smartpcb.ash-ben.com/"
-          },
-          {
-            icon: "fa-file-lines",
+            icon: "fa-screwdriver-wrench",
             tone: "yellow-500",
-            title: "OfficeLegacyConverter",
-            meta: "個人独立開発",
-            desc: "旧 Word／Excel／PowerPoint の形式更新、Office の PDF 化、PDF 結合、Office／PDF／Outlook .msg の Markdown 化を行う Windows ツール。",
-            tags: ["C#", "Markdown"],
-          },
-          {
-            icon: "fa-scale-balanced",
-            tone: "brand-primary",
-            title: "Ash & Ben 財務システム",
-            meta: "個人独立開発",
-            desc: "財務意思決定の戦情センター。銀行帳面残高と現金水準、累計運営費用と運営ランウェイ、株主の個人立替と返金、案件の総資金プールを見る。創業者 50/50 の実質拠出均衡、実金入金と平準、多次元の費用レーダー、SaaS 購読とドメイン、企業会計総勘定元帳に対応する。資金入金と 50/50 平準操作台は株主入金、出資差の平準、二人同時の増資を扱う。個人立替の株主往来への振替（Debt-to-Equity）、銀行普通預金と正式増資の対照、株主の未精算立替、創業者の広義総投入プール、出資差の通知と追加入資、立替の全額増資化、銀行振込での精算、三秒の増資パネルも含む。多次元の費用レーダーと即時記帳は COGS/OPEX の分解、仕入先の消費順位、株主二人の承認、未承認と監査軌跡、職務分掌、費用の追加に対応する。SaaS 購読とドメイン期限監視は毎月の固定クラウド費用と変動利用を分けて見られ、AI Token 消費を追い、ドメイン切断予兆とドメイン／手数料の期限を知らせる。購読明細は請求周期、勘定科目、自動更新、期限を含む。企業会計総勘定元帳と試算表は厳密な複式簿記で、貸借の自動均衡確認、全科目の仕訳流水と期末締め、資産・負債・純資産・費用の分けて表示、会計等式の確認、科目試算表、伝票仕訳帳を扱う。左メニューは財務概要、入金、費用フォロー、購読、ベンダー運用、総勘定、個人設定。",
-            tags: [".NET 10 Blazor", "MudBlazor", "SQL Server", "Dapper"],
-            points: ["財務意思決定センター", "50/50 平準と費用レーダー承認", "総勘定・購読・ドメイン期限監視"]
+            title: "MES MA 保守",
+            meta: "宜衆資訊 · 2026/06〜現在",
+            desc: "課題：帆宣 M7 工場が CPC 中国生産力の開発した MES を購入した後、継続保守が必要だった。対応：保守、原因調査、修正を引き継いだ。成果：現場のシステム異常への対応を続けている。"
           }
         ]
       },
@@ -448,15 +427,15 @@ window.RESUME_PROJECTS = {
             tone: "brand-accent",
             title: "MES–SAP WebAPI V2.6",
             meta: "ベルウェザー電子 · 2025/11–2026/05",
-            desc: "JWT 認証、JSON から SAP RFC/BAPI への変換、HTTP 202 非同期、入庫確認、製造指図 BOM、同期入出庫、5分の冪等キーを設計。MM/PP/SD/FI およびベトナム工場権限を含む SAP 要望 79 件を ISO/IPO 監査に合わせて完了。",
-            points: ["WebAPI V2.6 · JWT / RFC/BAPI / HTTP 202", "SAP要望 79件完了（ISO/IPO監査）"],
+            desc: "課題：MES と SAP の間に安定した連携が必要だった。対応：JWT 認証、JSON から SAP RFC/BAPI への変換、HTTP 202 非同期、入庫確認、製造指図 BOM、同期入出庫、5分の冪等キーを設計した。成果：MM/PP/SD/FI およびベトナム工場権限を含む SAP 要望 79 件を ISO/IPO 監査に合わせて完了。",
+            points: ["WebAPI V2.6 · JWT / RFC/BAPI / HTTP 202", "SAP要望 79件完了（ISO/IPO監査）"]
           },
           {
             icon: "fa-boxes-stacked",
             tone: "brand-primary",
             title: "ITAM 資産管理",
             meta: "ベルウェザー電子 · 2025/11–2026/05",
-            desc: "8拠点、438件の IT 資産を管理。入口画面で追加・編集、資産移管、棚卸、監査ログを扱い、中国語・英語・タイ語・ベトナム語に対応。",
+            desc: "課題：複数拠点の IT 資産を一か所で管理する必要があった。対応：追加・編集、資産移管、棚卸、監査ログを扱う入口画面を構築した。成果：8拠点、438件の IT 資産を管理し、中国語・英語・タイ語・ベトナム語に対応。",
             points: ["8拠点 · IT資産 438件", "移管番号で追跡できる", "中国語／英語／タイ語／ベトナム語"]
           },
           {
@@ -464,7 +443,7 @@ window.RESUME_PROJECTS = {
             tone: "brand-accent",
             title: "電子インボイス主機監視 Turnkey Monitor",
             meta: "ベルウェザー電子 · 2025/11–2026/05",
-            desc: ".NET 8 で電子インボイス主機監視を構築。サービスと監視画面を分け、5秒ごとに状態を同期。異常時はメールと Webhook で通知。",
+            desc: "課題：電子インボイス主機の状態を継続して把握する必要があった。対応：.NET 8 で監視を構築し、サービスと監視画面を分け、5秒ごとに状態を同期した。成果：異常時はメールと Webhook で通知する。",
             points: ["5秒ごとに主機とサービスを点検", "メールと Webhook の二重警報"],
             tags: [".NET 8", "5秒ごと"]
           },
@@ -473,7 +452,7 @@ window.RESUME_PROJECTS = {
             tone: "yellow-500",
             title: "設備巡回とサーバルーム入退室",
             meta: "ベルウェザー電子 · 2025/11–2026/05",
-            desc: "ショールーム巡回、サーバルーム環境点検、入退室記録を電子化し、月報を出せるようにした。異常時は説明の記入が必須。",
+            desc: "課題：巡回と入退室の記録をまとめにくかった。対応：ショールーム巡回、サーバルーム環境点検、入退室記録を電子化した。成果：月報を出せるようにし、異常時は説明の記入を必須にした。",
             points: ["ショールーム：センサー、IoT 画面、大型テレビ、ロボット", "室温 18–27°C、湿度 30–80%", "入退室の時刻・事由・同伴者を記録"]
           },
           {
@@ -481,24 +460,24 @@ window.RESUME_PROJECTS = {
             tone: "yellow-500",
             title: "4工場の会議室システム",
             meta: "ベルウェザー電子 · 2025/11–2026/05",
-            desc: "4工場の会議室予約システムを整備し、事務効率を上げた。",
-            points: ["会議室システムで行政効率 40%向上"]
+            desc: "課題：複数工場の会議室予約を一つの入口で扱う必要があった。対応：4工場の会議室予約システムを整備した。成果：会議室予約をシステムで処理する。",
+            points: ["4工場の会議室予約システム"]
           },
           {
             icon: "fa-laptop",
             tone: "brand-accent",
             title: "平鎮 PC 調達検収レポート生成",
             meta: "ベルウェザー電子 · 2025/11–2026/05",
-            desc: "平鎮の PC 調達検収レポートツール。新機納期の短縮に用いた。",
-            points: ["新機納期 -30%"]
+            desc: "課題：新機の検収レポートを手作業でまとめていた。対応：平鎮の PC 調達検収レポートツールを構築した。成果：検収レポートをツールで出力する。",
+            points: ["平鎮 PC 調達検収レポートツール"]
           },
           {
             icon: "fa-gears",
             tone: "red-500",
             title: "MM ライン反射ラベルと AGV 評価",
             meta: "ベルウェザー電子 · 2025/11–2026/05",
-            desc: "MM ライン Robot の反射ラベル認識を調整し、AGV ベンダーの SWOT 評価を完了。致茂 MES の連携仕様と PDA／ネットワーク敷設も主導。",
-            points: ["反射ラベル認識成功率 >95%", "AGVベンダー SWOT 評価"]
+            desc: "課題：ラインの反射ラベル認識と搬送案の評価が必要だった。対応：MM ライン Robot の反射ラベル認識を調整し、AGV ベンダーの SWOT 評価を完了した。成果：認識調整とベンダー評価を完了。致茂 MES の連携仕様と PDA／ネットワーク敷設も主導。",
+            points: ["反射ラベル認識を調整", "AGVベンダー SWOT 評価"]
           }
         ]
       },
@@ -509,26 +488,26 @@ window.RESUME_PROJECTS = {
           {
             icon: "fa-file-invoice",
             tone: "yellow-500",
-            title: "IT WorkPlant と Oracle 戦情室",
+            title: "IT WorkPlant と Oracle 運用ボード",
             meta: "恩泰実業（タイ）· 2024/07–2025/10",
-            desc: "LINE API 通知付きの IT WorkPlant と Oracle 戦情室を自社開発し、船積書類の自動変換も行った。",
-            points: ["IT処理時間 -40% · 可視化 +70%", "事務 -50% · 紙 -80%", "船積エラー -60% · 効率 +40%"]
+            desc: "課題：IT 案件と現場情報をまとめて扱う必要があった。対応：LINE API 通知付きの IT WorkPlant と Oracle 運用ボードを自社開発し、船積書類の自動変換も行った。成果：案件、ボード、船積書類の変換をシステムで処理する。",
+            points: ["IT WorkPlant と LINE API 通知", "Oracle 運用ボード", "船積書類の自動変換"]
           },
           {
             icon: "fa-server",
             tone: "brand-primary",
             title: "サーバールーム統合／IDC 改修",
             meta: "恩泰実業（タイ）· 2024/07–2025/10",
-            desc: "着任時はもともと EIP がなく、そのため後続の改善を行った。電源・冷却を見直し、EPMS 監視と集中ウイルス対策を導入し、グループ共用のファイアウォール方針を整備した。",
-            points: ["もともと EIP なし。その後 障害リスク 40%減 · 異常対応 30%減 · MTTR 60%減", "マルウェア事案で約200万バーツの潜在損失。即時に解決"]
+            desc: "課題：サーバールームの電源、冷却、監視を見直す必要があった。対応：電源・冷却を見直し、EPMS 監視と集中ウイルス対策を導入し、グループ共用のファイアウォール方針を整備した。成果：監視、ウイルス対策、ファイアウォール方針を稼働させた。",
+            points: ["電源と冷却の見直し", "EPMS 監視と集中ウイルス対策", "グループ共用ファイアウォール方針"]
           },
           {
             icon: "fa-right-left",
             tone: "brand-primary",
             title: "中国 SAP とタイ TIPTOP 連携",
             meta: "恩泰実業（タイ）· 2024/07–2025/10",
-            desc: "中国 SAP とタイ TIPTOP ERP の拋転を通し、MES 前期のベンダー評価と予算計画を実施。",
-            points: ["データ整合性 +40%", "人手時間 -30%"]
+            desc: "課題：中国 SAP とタイ TIPTOP のデータをつなぐ必要があった。対応：両 ERP のデータ連携を通し、MES 前期のベンダー評価と予算計画を実施した。成果：ERP データを連携でき、MES 前期評価を完了した。",
+            points: ["SAP と TIPTOP のデータ連携", "MES 前期のベンダー評価と予算計画"]
           }
         ]
       },
@@ -541,8 +520,50 @@ window.RESUME_PROJECTS = {
             tone: "red-500",
             title: "Delta 3D Robot の運動学と 3D シミュレーション",
             meta: "ベトナム清祿靴業 · 2018/01–2018/12",
-            desc: "Delta 3D Robot セルを構築し、運動学制御と 3D シミュレーションを完成させた。",
-            tags: ["C# / OpenGL", "Kinematics"],
+            desc: "課題：検証できるロボットセルが必要だった。対応：Delta 3D Robot セルを構築し、運動学制御と 3D シミュレーションを完成させた。成果：運動制御とシミュレーション再生ができる。",
+            tags: ["C# / OpenGL", "Kinematics"]
+          }
+        ]
+      },
+      {
+        id: "independent",
+        title: "個人独立開発",
+        items: [
+          {
+            icon: "fa-language",
+            tone: "brand-primary",
+            title: "Soraeru（語呂合わせ単語帳）",
+            meta: "個人独立開発",
+            desc: "課題：単語が覚えにくい。対応：MAUI Android と .NET API で、個人化した語呂合わせと記憶法を出す。成果：語義・読み・語呂を 2〜3 件出す。公開はまだ検討中。",
+            tags: ["MAUI", ".NET API"],
+            video: "media/soraeru-mvp.mp4"
+          },
+          {
+            icon: "fa-object-group",
+            tone: "brand-accent",
+            title: "NestPCB",
+            meta: "個人独立開発",
+            desc: "課題：PCB 作業パネルの面付けは事前評価が必要。対応：作業台キャンバスで部品を置き、工程仕様を設定し、案の比較と CAM 座標を確認する。成果：公開サイトで評価の流れを操作できる。",
+            tags: ["ASP.NET Core 10", "React", "Vite"],
+            points: ["作業台キャンバス", "工程仕様の設定", "案の比較と CAM 座標"],
+            site: "https://smartpcb.ash-ben.com/"
+          },
+          {
+            icon: "fa-file-lines",
+            tone: "yellow-500",
+            title: "OfficeLegacyConverter",
+            meta: "個人独立開発",
+            desc: "課題：旧 Office ファイルを再利用しにくい。対応：Windows デスクトップツールにした。成果：旧 Word／Excel／PowerPoint の形式更新、Office の PDF 化、PDF 結合、Markdown 化ができる。",
+            tags: ["C#", "Markdown"]
+          },
+          {
+            icon: "fa-scale-balanced",
+            tone: "brand-primary",
+            title: "Ash & Ben 財務システム",
+            meta: "個人独立開発",
+            desc: "財務概要の確認、入金処理、購読状況の監視を行う個人向け財務ツール。",
+            tags: [".NET 10 Blazor", "MudBlazor", "SQL Server"],
+            points: ["財務概要", "入金", "購読監視"]
           }
         ]
       }
@@ -558,67 +579,32 @@ window.RESUME_PROJECTS = {
     groups: [
       {
         id: "ezoom",
-        title: "宜眾資訊｜2026/06 起",
+        title: "อีซูม อินฟอร์เมชัน｜ตั้งแต่ 2026/06",
         items: [
+          {
+            icon: "fa-diagram-project",
+            tone: "brand-primary",
+            title: "ระบบจัดการตัวแทนจำหน่าย DGPM",
+            meta: "อีซูม อินฟอร์เมชัน · ตั้งแต่ 2026/06",
+            desc: "ปัญหา: งานตัวแทนจำหน่ายต้องการระบบจัดการของตัวเอง วิธีทำ: สร้างระบบจัดการตัวแทนจำหน่าย DGPM และใช้สิทธิ์จากโมดูล PGM ของบริษัทเดียวกัน ผลลัพธ์: แยกงานตัวแทนจำหน่ายออกจากสิทธิ์บัญชีได้ ใช้ .NET 10 แบบ Clean Architecture",
+            tags: [".NET 10", "Clean Architecture", "JWT"],
+            video: "media/dgpm-pgm.mp4"
+          },
           {
             icon: "fa-user-shield",
             tone: "brand-accent",
             title: "โมดูลสิทธิ์บุคลากร PGM",
-            meta: "宜眾資訊 · 2026/06 起",
-            desc: "โครงการของ eZoom PGM เป็นโมดูลสิทธิ์บุคลากร ดูแลบัญชี บทบาท และสิทธิ์ และต่อยอดไปโครงการอื่นได้ DGPM (Dealer Management) ใช้สิทธิ์ของ PGM ใช้ .NET 10 แบบ Clean Architecture",
+            meta: "อีซูม อินฟอร์เมชัน · ตั้งแต่ 2026/06",
+            desc: "ปัญหา: หลายโครงการต้องการบัญชี บทบาท และสิทธิ์ที่สอดคล้องกัน วิธีทำ: สร้างโมดูลสิทธิ์บุคลากร PGM ที่ต่อยอดไปโครงการอื่นได้ ผลลัพธ์: DGPM ใช้สิทธิ์ชุดนี้ ใช้ .NET 10 แบบ Clean Architecture",
             tags: [".NET 10", "Clean Architecture", "JWT"],
             video: "media/dgpm-pgm.mp4"
           },
           {
-            icon: "fa-diagram-project",
-            tone: "brand-primary",
-            title: "DGPM / Dealer Management",
-            meta: "宜眾資訊 · 2026/06 起",
-            desc: "โครงการของ eZoom Dealer Management คือ DGPM และ DGPM ใช้สิทธิ์บุคลากรของ PGM ใช้ .NET 10 แบบ Clean Architecture",
-            tags: [".NET 10", "Clean Architecture", "JWT"],
-            video: "media/dgpm-pgm.mp4"
-          }
-        ]
-      },
-      {
-        id: "independent",
-        title: "พัฒนาอิสระส่วนตัว",
-        items: [
-          {
-            icon: "fa-language",
-            tone: "brand-primary",
-            title: "Soraeru (สมุดศัพท์คำอ่านใกล้เสียง)",
-            meta: "พัฒนาอิสระส่วนตัว",
-            desc: "แอปท่องศัพท์ด้วยคำอ่านใกล้เสียง ใช้ MAUI Android กับ .NET API และให้ความหมาย คำอ่าน และคำใบ้ 2 ถึง 3 ชุด",
-            tags: ["MAUI", ".NET API"],
-            video: "media/soraeru-mvp.mp4"
-          },
-          {
-            icon: "fa-object-group",
-            tone: "brand-accent",
-            title: "NestPCB",
-            meta: "พัฒนาอิสระส่วนตัว",
-            desc: "แพลตฟอร์มประเมินการจัดวางแผงงาน PCB วางชิ้นส่วนบนแคนวาส ตั้งค่าสเปกกระบวนการ แล้วเทียบแบบและพิกัด CAM หน้าจอใช้ React, Vite และ shadcn/ui ส่วนหลังบ้านเป็น ASP.NET Core 10 และแพ็กด้วย Docker เพื่อขึ้น Railway",
-            tags: ["ASP.NET Core 10", "React", "Vite", "shadcn/ui", "Docker", "Railway"],
-            points: ["แคนวาสโต๊ะทำงาน", "ตั้งค่าสเปกกระบวนการ", "เทียบแบบและพิกัด CAM"],
-            site: "https://smartpcb.ash-ben.com/"
-          },
-          {
-            icon: "fa-file-lines",
+            icon: "fa-screwdriver-wrench",
             tone: "yellow-500",
-            title: "OfficeLegacyConverter",
-            meta: "พัฒนาอิสระส่วนตัว",
-            desc: "เครื่องมือ Windows สำหรับอัปเกรดไฟล์ Word, Excel, PowerPoint รุ่นเก่า แปลง Office เป็น PDF รวม PDF และแปลง Office, PDF หรือ Outlook .msg เป็น Markdown",
-            tags: ["C#", "Markdown"],
-          },
-          {
-            icon: "fa-scale-balanced",
-            tone: "brand-primary",
-            title: "ระบบการเงิน Ash & Ben",
-            meta: "พัฒนาอิสระส่วนตัว",
-            desc: "ศูนย์ตัดสินใจด้านการเงิน ดูยอดบัญชีธนาคารและระดับเงินสด ค่าใช้จ่ายดำเนินงานสะสมและระยะวิ่ง เงินทดรองและเงินคืนของผู้ถือหุ้น และกองทุนโครงการ รองรับสมดุลการลงทุนจริง 50/50 ของผู้ก่อตั้ง การลงบัญชีเงินจริงและการปรับสมดุล เรดาร์ค่าใช้จ่ายหลายมิติ การสมัคร SaaS และโดเมน รวมถึงบัญชีแยกประเภทของกิจการ แท่นลงบัญชีเงินทุนและปรับสมดุล 50/50 จัดการการลงบัญชีผู้ถือหุ้น การปรับช่องว่างการลงทุน และการเพิ่มทุนพร้อมกันสองคน รวมถึงแปลงเงินทดรองส่วนตัวเป็นบัญชีผู้ถือหุ้น (Debt-to-Equity) เทียบเงินฝากกระแสรายวันกับการเพิ่มทุนอย่างเป็นทางการ เงินทดรองค้าง แหล่งเงินทุนรวมของผู้ก่อตั้ง การเตือนช่องว่างและการเติมทุน แปลงเงินทดรองทั้งหมดเป็นทุน ชำระด้วยการโอนธนาคาร และแผงเพิ่มทุนสามวินาที เรดาร์ค่าใช้จ่ายและการบันทึกด่วนแยกโครงสร้าง COGS/OPEX จัดอันดับการใช้จ่ายของผู้ขาย อนุมัติสองผู้ถือหุ้น รายการรออนุมัติและร่องรอยการตรวจ การแยกหน้าที่ และเพิ่มค่าใช้จ่าย การติดตามการสมัคร SaaS และวันหมดอายุโดเมนแยกต้นทุนคลาวด์รายเดือนคงที่กับปริมาณใช้ผันแปร ติดตามการใช้ AI Token เตือนก่อนโดเมนหลุด และเตือนค่าธรรมเนียมโดเมน รายละเอียดการสมัครมีรอบบิล บัญชี ค่าต่ออายุอัตโนมัติ และวันหมดอายุ บัญชีแยกประเภทและงบทดลองใช้บัญชีคู่แบบเข้มงวด มีการตรวจสมดุลเดบิตเครดิตอัตโนมัติ สมุดรายวันทุกบัญชีและการปิดงวด แยกสินทรัพย์ หนี้สิน ส่วนของเจ้าของ และต้นทุนค่าใช้จ่าย ตรวจสมการบัญชี งบทดลองรายบัญชี และสมุดรายวันใบสำคัญ เมนูซ้ายมีภาพรวมการเงิน การลงบัญชี ติดตามค่าใช้จ่าย การสมัคร บำรุงรักษาผู้ขาย บัญชีแยกประเภท และการตั้งค่าส่วนตัว",
-            tags: [".NET 10 Blazor", "MudBlazor", "SQL Server", "Dapper"],
-            points: ["ศูนย์ตัดสินใจด้านการเงิน", "ปรับสมดุล 50/50 และอนุมัติเรดาร์ค่าใช้จ่าย", "บัญชีแยกประเภท SaaS และวันหมดอายุโดเมน"]
+            title: "การบำรุงรักษา MES MA",
+            meta: "อีซูม อินฟอร์เมชัน · ตั้งแต่ 2026/06",
+            desc: "ปัญหา: หลังโรงงาน Marketech M7 ซื้อ MES ที่ CPC จีนผลิตภาพพัฒนา ระบบต้องการการดูแลต่อ วิธีทำ: รับช่วงบำรุงรักษา ตรวจสอบสาเหตุ และแก้ไข ผลลัพธ์: ยังดูแลความผิดปกติของระบบหน้างานต่อเนื่อง"
           }
         ]
       },
@@ -631,15 +617,15 @@ window.RESUME_PROJECTS = {
             tone: "brand-accent",
             title: "MES–SAP WebAPI V2.6",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "ออกแบบ JWT, แปลง JSON เป็น SAP RFC/BAPI, งานอะซิงก์ HTTP 202, ยืนยันรับเข้า, BOM ใบสั่งผลิต, รับ-จ่ายของแบบซิงก์ และคีย์กันซ้ำ 5 นาที ปิดคำขอ SAP 79 รายการ ครอบคลุม MM/PP/SD/FI และสิทธิ์โรงงานเวียดนาม ตามการตรวจ ISO/IPO",
-            points: ["WebAPI V2.6 · JWT / RFC/BAPI / HTTP 202", "ปิดคำขอ SAP 79 รายการ (ตรวจ ISO/IPO)"],
+            desc: "ปัญหา: MES กับ SAP ต้องการส่วนเชื่อมที่เสถียร วิธีทำ: ออกแบบ JWT, แปลง JSON เป็น SAP RFC/BAPI, งานอะซิงก์ HTTP 202, ยืนยันรับเข้า, BOM ใบสั่งผลิต, รับ-จ่ายของแบบซิงก์ และคีย์กันซ้ำ 5 นาที ผลลัพธ์: ปิดคำขอ SAP 79 รายการ ครอบคลุม MM/PP/SD/FI และสิทธิ์โรงงานเวียดนาม ตามการตรวจ ISO/IPO",
+            points: ["WebAPI V2.6 · JWT / RFC/BAPI / HTTP 202", "ปิดคำขอ SAP 79 รายการ (ตรวจ ISO/IPO)"]
           },
           {
             icon: "fa-boxes-stacked",
             tone: "brand-primary",
             title: "การจัดการทรัพย์สิน ITAM",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "ดูแลทรัพย์สิน IT 438 รายการ ใน 8 แห่ง หน้าหลักรวมการเพิ่ม แก้ไข โอน ตรวจนับ และบันทึกตรวจสอบ รองรับจีน อังกฤษ ไทย และเวียดนาม",
+            desc: "ปัญหา: ทรัพย์สิน IT หลายแห่งต้องมีที่จัดการร่วม วิธีทำ: สร้างหน้าหลักสำหรับเพิ่ม แก้ไข โอน ตรวจนับ และบันทึกตรวจสอบ ผลลัพธ์: ดูแลทรัพย์สิน IT 438 รายการ ใน 8 แห่ง และรองรับจีน อังกฤษ ไทย และเวียดนาม",
             points: ["8 แห่ง · ทรัพย์สิน IT 438 รายการ", "ติดตามใบโอนได้", "หน้าจอจีน อังกฤษ ไทย และเวียดนาม"]
           },
           {
@@ -647,7 +633,7 @@ window.RESUME_PROJECTS = {
             tone: "brand-accent",
             title: "ระบบเฝ้าดูเครื่องใบกำกับภาษีอิเล็กทรอนิกส์ Turnkey Monitor",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "สร้างระบบเฝ้าดูเครื่องใบกำกับภาษีอิเล็กทรอนิกส์ด้วย .NET 8 แยกบริการกับหน้าเฝ้าดู อัปเดตทุก 5 วินาที และแจ้งเตือนด้วยอีเมลกับ Webhook",
+            desc: "ปัญหา: ต้องติดตามสถานะเครื่องใบกำกับภาษีอิเล็กทรอนิกส์ต่อเนื่อง วิธีทำ: สร้างระบบเฝ้าดูด้วย .NET 8 แยกบริการกับหน้าเฝ้าดู และอัปเดตทุก 5 วินาที ผลลัพธ์: แจ้งเตือนด้วยอีเมลกับ Webhook เมื่อผิดปกติ",
             points: ["ตรวจเครื่องและบริการทุก 5 วินาที", "แจ้งเตือนอีเมลและ Webhook"],
             tags: [".NET 8", "ทุก 5 วินาที"]
           },
@@ -656,7 +642,7 @@ window.RESUME_PROJECTS = {
             tone: "yellow-500",
             title: "ตรวจสิ่งอำนวยความสะดวกและเข้า-ออกห้องเซิร์ฟเวอร์",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "แปลงการตรวจโชว์รูม การตรวจสภาพห้องเซิร์ฟเวอร์ และการบันทึกเข้า-ออกเป็นแบบอิเล็กทรอนิกส์ พร้อมรายงานรายเดือน หากผิดปกติต้องเขียนคำอธิบาย",
+            desc: "ปัญหา: บันทึกการตรวจและการเข้า-ออกสรุปได้ยาก วิธีทำ: แปลงการตรวจโชว์รูม การตรวจสภาพห้องเซิร์ฟเวอร์ และการบันทึกเข้า-ออกเป็นแบบอิเล็กทรอนิกส์ ผลลัพธ์: ออกรายงานรายเดือนได้ และหากผิดปกติต้องเขียนคำอธิบาย",
             points: ["ตรวจโชว์รูม: สวิตช์ หน้าจอ IoT ทีวี และหุ่นยนต์", "อุณหภูมิห้อง 18–27°C ความชื้น 30–80%", "บันทึกเวลา เหตุผล และผู้ติดตาม"]
           },
           {
@@ -664,24 +650,24 @@ window.RESUME_PROJECTS = {
             tone: "yellow-500",
             title: "ระบบห้องประชุม 4 โรงงาน",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "ทำระบบจองห้องประชุม 4 โรงงาน เพื่อเพิ่มประสิทธิภาพงานธุรการ",
-            points: ["ระบบห้องประชุมเพิ่มประสิทธิภาพงานธุรการ 40%"]
+            desc: "ปัญหา: การจองห้องประชุมหลายโรงงานต้องการทางเข้าเดียว วิธีทำ: ทำระบบจองห้องประชุม 4 โรงงาน ผลลัพธ์: การจองห้องประชุมทำในระบบ",
+            points: ["ระบบจองห้องประชุม 4 โรงงาน"]
           },
           {
             icon: "fa-laptop",
             tone: "brand-accent",
             title: "ตัวสร้างรายงานตรวจรับจัดซื้อคอมพิวเตอร์ผิงเจิ้น",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "เครื่องมือรายงานตรวจรับจัดซื้อคอมพิวเตอร์ที่ผิงเจิ้น ใช้ลดเวลาส่งมอบเครื่องใหม่",
-            points: ["เวลาส่งมอบเครื่องใหม่ -30%"]
+            desc: "ปัญหา: รายงานตรวจรับเครื่องใหม่ต้องรวบรวมด้วยมือ วิธีทำ: สร้างเครื่องมือรายงานตรวจรับจัดซื้อคอมพิวเตอร์ที่ผิงเจิ้น ผลลัพธ์: รายงานตรวจรับออกจากเครื่องมือ",
+            points: ["เครื่องมือรายงานตรวจรับคอมพิวเตอร์ที่ผิงเจิ้น"]
           },
           {
             icon: "fa-gears",
             tone: "red-500",
             title: "ป้ายสะท้อนแสงไลน์ MM และการประเมิน AGV",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "ปรับการอ่านป้ายสะท้อนแสงของหุ่นยนต์ไลน์ MM และประเมิน SWOT ผู้ขาย AGV รวมถึงนำการเชื่อมต่อ MES ของ Chroma และการวาง PDA/เครือข่าย",
-            points: ["อัตราอ่านป้ายสำเร็จ >95%", "ประเมิน SWOT ผู้ขาย AGV"]
+            desc: "ปัญหา: ต้องปรับการอ่านป้ายและประเมินทางเลือกการขนย้าย วิธีทำ: ปรับการอ่านป้ายสะท้อนแสงของหุ่นยนต์ไลน์ MM และประเมิน SWOT ผู้ขาย AGV ผลลัพธ์: ปรับการอ่านป้ายและประเมินผู้ขายเสร็จ รวมถึงนำการเชื่อมต่อ MES ของ Chroma และการวาง PDA/เครือข่าย",
+            points: ["ปรับการอ่านป้ายสะท้อนแสง", "ประเมิน SWOT ผู้ขาย AGV"]
           }
         ]
       },
@@ -692,26 +678,26 @@ window.RESUME_PROJECTS = {
           {
             icon: "fa-file-invoice",
             tone: "yellow-500",
-            title: "IT WorkPlant และห้องสถานการณ์ Oracle",
+            title: "IT WorkPlant และบอร์ดปฏิบัติการ Oracle",
             meta: "Enrich Industrial (ไทย) · 2024/07–2025/10",
-            desc: "สร้าง IT WorkPlant พร้อมแจ้งเตือน LINE API และบอร์ด Oracle War Room รวมถึงแปลงใบขนส่งอัตโนมัติ",
-            points: ["เวลาประมวลผล IT -40% · การมองเห็นปัญหา +70%", "งานธุรการ -50% · กระดาษ -80%", "ข้อผิดพลาดใบขนส่ง -60% · ประสิทธิภาพ +40%"]
+            desc: "ปัญหา: งาน IT และข้อมูลหน้างานต้องมีที่รวม วิธีทำ: สร้าง IT WorkPlant พร้อมแจ้งเตือน LINE API และบอร์ดปฏิบัติการ Oracle รวมถึงแปลงใบขนส่งอัตโนมัติ ผลลัพธ์: งาน บอร์ด และการแปลงใบขนส่งทำในระบบ",
+            points: ["IT WorkPlant และแจ้งเตือน LINE API", "บอร์ดปฏิบัติการ Oracle", "แปลงใบขนส่งอัตโนมัติ"]
           },
           {
             icon: "fa-server",
             tone: "brand-primary",
             title: "บูรณาการห้องเซิร์ฟเวอร์และอัปเกรด IDC",
             meta: "Enrich Industrial (ไทย) · 2024/07–2025/10",
-            desc: "ตอนเริ่มงานยังไม่มีระบบ EIP จึงปรับปรุงต่อมา ทั้งระบบไฟและทำความเย็น EPMS แอนติไวรัสกลาง และนโยบายไฟร์วอลล์ใช้ร่วมทั้งกลุ่ม",
-            points: ["เดิมไม่มี EIP หลังปรับปรุง ความเสี่ยงเหตุ ลด 40% · การตอบสนอง ลด 30% · MTTR ลด 60%", "เหตุติดมัลแวร์ ความเสียหายที่อาจเกิดประมาณ 2 ล้านบาท และแก้ได้ทันที"]
+            desc: "ปัญหา: ระบบไฟ การทำความเย็น และการเฝ้าดูห้องเซิร์ฟเวอร์ต้องจัดใหม่ วิธีทำ: ปรับระบบไฟและทำความเย็น เพิ่ม EPMS แอนติไวรัสกลาง และนโยบายไฟร์วอลล์ใช้ร่วมทั้งกลุ่ม ผลลัพธ์: ระบบเฝ้าดู แอนติไวรัส และนโยบายไฟร์วอลล์ใช้งานได้",
+            points: ["ปรับระบบไฟและทำความเย็น", "EPMS และแอนติไวรัสกลาง", "นโยบายไฟร์วอลล์ใช้ร่วมทั้งกลุ่ม"]
           },
           {
             icon: "fa-right-left",
             tone: "brand-primary",
             title: "เชื่อม SAP จีน กับ TIPTOP ไทย",
             meta: "Enrich Industrial (ไทย) · 2024/07–2025/10",
-            desc: "เชื่อมการส่งข้อมูลระหว่าง SAP จีน กับ TIPTOP ERP ไทย และประเมินผู้ขาย MES ช่วงต้นพร้อมวางงบ",
-            points: ["ความสอดคล้องของข้อมูล +40%", "เวลาทำงานมือ -30%"]
+            desc: "ปัญหา: SAP จีน กับ TIPTOP ไทย ต้องส่งข้อมูลถึงกัน วิธีทำ: เชื่อมการส่งข้อมูลระหว่างสองระบบ และประเมินผู้ขาย MES ช่วงต้นพร้อมวางงบ ผลลัพธ์: ส่งข้อมูล ERP ได้ และการประเมิน MES ช่วงต้นเสร็จ",
+            points: ["ส่งข้อมูล SAP กับ TIPTOP", "ประเมินผู้ขาย MES ช่วงต้นและวางงบ"]
           }
         ]
       },
@@ -724,8 +710,50 @@ window.RESUME_PROJECTS = {
             tone: "red-500",
             title: "จลนศาสตร์และจำลอง 3D ของ Delta 3D Robot",
             meta: "Vietnam Ching Luh Shoe · 2018/01–2018/12",
-            desc: "สร้างเซลล์ Delta 3D Robot พร้อมควบคุมจลนศาสตร์และจำลอง 3D",
-            tags: ["C# / OpenGL", "Kinematics"],
+            desc: "ปัญหา: สายผลิตต้องการเซลล์หุ่นยนต์ที่ตรวจสอบได้ วิธีทำ: สร้างเซลล์ Delta 3D Robot พร้อมควบคุมจลนศาสตร์และจำลอง 3D ผลลัพธ์: ควบคุมการเคลื่อนที่และเล่นภาพจำลองได้",
+            tags: ["C# / OpenGL", "Kinematics"]
+          }
+        ]
+      },
+      {
+        id: "independent",
+        title: "พัฒนาอิสระส่วนตัว",
+        items: [
+          {
+            icon: "fa-language",
+            tone: "brand-primary",
+            title: "Soraeru (สมุดศัพท์คำอ่านใกล้เสียง)",
+            meta: "พัฒนาอิสระส่วนตัว",
+            desc: "ปัญหา: คำศัพท์จำยาก วิธีทำ: ใช้ MAUI Android กับ .NET API สร้างคำอ่านใกล้เสียงส่วนตัว ผลลัพธ์: ให้ความหมาย คำอ่าน และคำใบ้ 2 ถึง 3 ชุด ยังอยู่ระหว่างประเมินการเปิดใช้",
+            tags: ["MAUI", ".NET API"],
+            video: "media/soraeru-mvp.mp4"
+          },
+          {
+            icon: "fa-object-group",
+            tone: "brand-accent",
+            title: "NestPCB",
+            meta: "พัฒนาอิสระส่วนตัว",
+            desc: "ปัญหา: การจัดวางแผงงาน PCB ต้องประเมินก่อน วิธีทำ: วางชิ้นส่วนบนแคนวาส ตั้งค่าสเปกกระบวนการ แล้วเทียบแบบและพิกัด CAM ผลลัพธ์: ใช้ขั้นตอนประเมินได้บนเว็บไซต์ผลงานสาธารณะ",
+            tags: ["ASP.NET Core 10", "React", "Vite"],
+            points: ["แคนวาสโต๊ะทำงาน", "ตั้งค่าสเปกกระบวนการ", "เทียบแบบและพิกัด CAM"],
+            site: "https://smartpcb.ash-ben.com/"
+          },
+          {
+            icon: "fa-file-lines",
+            tone: "yellow-500",
+            title: "OfficeLegacyConverter",
+            meta: "พัฒนาอิสระส่วนตัว",
+            desc: "ปัญหา: ไฟล์ Office รุ่นเก่านำกลับมาใช้ยาก วิธีทำ: ทำเป็นเครื่องมือ Windows ผลลัพธ์: อัปเกรดไฟล์ Word, Excel, PowerPoint รุ่นเก่า แปลง Office เป็น PDF รวม PDF และแปลงเป็น Markdown ได้",
+            tags: ["C#", "Markdown"]
+          },
+          {
+            icon: "fa-scale-balanced",
+            tone: "brand-primary",
+            title: "ระบบการเงิน Ash & Ben",
+            meta: "พัฒนาอิสระส่วนตัว",
+            desc: "เครื่องมือการเงินส่วนตัว สำหรับดูภาพรวมการเงิน ลงบัญชี และติดตามการสมัครสมาชิก",
+            tags: [".NET 10 Blazor", "MudBlazor", "SQL Server"],
+            points: ["ภาพรวมการเงิน", "การลงบัญชี", "ติดตามการสมัครสมาชิก"]
           }
         ]
       }
@@ -744,64 +772,29 @@ window.RESUME_PROJECTS = {
         title: "宜眾資訊｜2026/06–Presente",
         items: [
           {
+            icon: "fa-diagram-project",
+            tone: "brand-primary",
+            title: "Sistema de gestión de distribuidores DGPM",
+            meta: "宜眾資訊 · 2026/06–Presente",
+            desc: "Problema: las operaciones de distribuidores necesitaban un sistema propio. Enfoque: se construyó el sistema de gestión de distribuidores DGPM y se reutilizó el módulo de permisos PGM de la misma empresa. Resultado: el flujo de distribuidores y los permisos de cuenta se mantienen por separado. Usa .NET 10 con Clean Architecture.",
+            tags: [".NET 10", "Clean Architecture", "JWT"],
+            video: "media/dgpm-pgm.mp4"
+          },
+          {
             icon: "fa-user-shield",
             tone: "brand-accent",
             title: "Módulo de permisos de personal PGM",
             meta: "宜眾資訊 · 2026/06–Presente",
-            desc: "Proyecto de eZoom. PGM es el módulo de permisos de personal: cuentas, roles y permisos, y luego puede acoplarse a otros proyectos. DGPM (Dealer Management) usa los permisos de PGM. Usa .NET 10 con Clean Architecture.",
+            desc: "Problema: varios proyectos necesitaban cuentas, roles y permisos consistentes. Enfoque: se construyó el módulo de permisos de personal PGM para poder acoplarlo después a otros proyectos. Resultado: DGPM usa este conjunto de permisos. Usa .NET 10 con Clean Architecture.",
             tags: [".NET 10", "Clean Architecture", "JWT"],
             video: "media/dgpm-pgm.mp4"
           },
           {
-            icon: "fa-diagram-project",
-            tone: "brand-primary",
-            title: "DGPM / Dealer Management",
-            meta: "宜眾資訊 · 2026/06–Presente",
-            desc: "Proyecto de eZoom. Dealer Management es DGPM. DGPM usa los permisos de personal de PGM. Usa .NET 10 con Clean Architecture.",
-            tags: [".NET 10", "Clean Architecture", "JWT"],
-            video: "media/dgpm-pgm.mp4"
-          }
-        ]
-      },
-      {
-        id: "independent",
-        title: "Desarrollo personal independiente",
-        items: [
-          {
-            icon: "fa-language",
-            tone: "brand-primary",
-            title: "Soraeru (notas fonéticas de idiomas)",
-            meta: "Desarrollo personal independiente",
-            desc: "App de vocabulario con mnemotecnia fonética personal. El cliente MAUI Android habla con una API .NET y devuelve significado, lectura y 2 o 3 pistas fonéticas.",
-            tags: ["MAUI", ".NET API"],
-            video: "media/soraeru-mvp.mp4"
-          },
-          {
-            icon: "fa-object-group",
-            tone: "brand-accent",
-            title: "NestPCB",
-            meta: "Desarrollo personal independiente",
-            desc: "Plataforma para evaluar el anidado de paneles de trabajo PCB. Coloca piezas en el lienzo, define reglas de proceso y compara propuestas con coordenadas CAM. La interfaz usa React, Vite y shadcn/ui; el backend es ASP.NET Core 10 y se empaqueta con Docker para Railway.",
-            tags: ["ASP.NET Core 10", "React", "Vite", "shadcn/ui", "Docker", "Railway"],
-            points: ["Lienzo de trabajo", "Ajustes de proceso", "Comparación y coordenadas CAM"],
-            site: "https://smartpcb.ash-ben.com/"
-          },
-          {
-            icon: "fa-file-lines",
+            icon: "fa-screwdriver-wrench",
             tone: "yellow-500",
-            title: "OfficeLegacyConverter",
-            meta: "Desarrollo personal independiente",
-            desc: "Herramienta de Windows para actualizar Word, Excel y PowerPoint antiguos, convertir Office a PDF, unir PDF y pasar Office, PDF u Outlook .msg a Markdown.",
-            tags: ["C#", "Markdown"],
-          },
-          {
-            icon: "fa-scale-balanced",
-            tone: "brand-primary",
-            title: "Sistema financiero Ash & Ben",
-            meta: "Desarrollo personal independiente",
-            desc: "Centro de decisión financiera. Muestra el saldo bancario y el nivel de caja, el gasto operativo acumulado y la pista de caja, los adelantos y reembolsos de socios, y el fondo total del proyecto. Cubre la paridad 50/50 de aportes reales de los fundadores, el asiento y nivelación de caja, el radar multidimensional de gastos, las suscripciones SaaS y dominios, y el libro mayor. El puesto de asiento de capital y nivelación 50/50 trata depósitos de socios, nivelación de brechas de aporte y llamadas de capital en pareja. También cubre pasar adelantos personales a cuentas corrientes de socios (Debt-to-Equity), contrastar depósitos a la vista con capital formal, adelantos abiertos, el fondo combinado de los fundadores, avisos de brecha y aportes de cobertura, convertir todos los adelantos en capital, liquidarlos con transferencia bancaria y un panel de capital de tres segundos. El radar de gastos y el alta rápida cubren el desglose COGS/OPEX, el ranking de consumo por proveedor, la aprobación de dos socios, pendientes y rastro de revisión, segregación de funciones y alta de gasto. El seguimiento de suscripciones SaaS y vencimiento de dominios separa el costo fijo mensual de nube del uso variable, sigue el consumo de tokens de IA, avisa antes de la caída del dominio y recuerda vencimientos de dominio y tasas. El detalle incluye ciclo de cobro, cuenta, renovación automática y vencimiento. El libro mayor y el balance de comprobación usan partida doble estricta, con control automático de debe y haber, diario de todas las cuentas y cierre de periodo, vistas separadas de activo, pasivo, patrimonio y costos, control de la ecuación contable, balance de comprobación por cuenta y diario de comprobantes. El menú izquierdo incluye resumen, asientos, seguimiento de gastos, suscripciones, mantenimiento de proveedores, mayor y ajustes personales.",
-            tags: [".NET 10 Blazor", "MudBlazor", "SQL Server", "Dapper"],
-            points: ["Centro de decisión financiera", "Nivelación 50/50 y aprobación del radar", "Mayor, SaaS y vencimiento de dominio"]
+            title: "Mantenimiento MES MA",
+            meta: "宜眾資訊 · 2026/06–Presente",
+            desc: "Problema: después de que la planta Marketech M7 compró el MES desarrollado por CPC Productividad de China, el sistema necesitaba cuidado continuo. Enfoque: se asumió el mantenimiento, el diagnóstico y la corrección. Resultado: se siguen atendiendo las incidencias de planta."
           }
         ]
       },
@@ -814,15 +807,15 @@ window.RESUME_PROJECTS = {
             tone: "brand-accent",
             title: "MES–SAP WebAPI V2.6",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "Se diseñó autenticación JWT, conversión de JSON a SAP RFC/BAPI, trabajos asíncronos HTTP 202, acuse de entrada, BOM de orden, recepción y salida sincronizadas, y claves de idempotencia de 5 minutos. Se cerraron 79 solicitudes SAP de MM/PP/SD/FI y permisos de la planta de Vietnam para auditorías ISO/IPO.",
-            points: ["WebAPI V2.6 · JWT / RFC/BAPI / HTTP 202", "79 solicitudes SAP cerradas (auditorías ISO/IPO)"],
+            desc: "Problema: MES y SAP necesitaban una interfaz estable. Enfoque: se diseñó autenticación JWT, conversión de JSON a SAP RFC/BAPI, trabajos asíncronos HTTP 202, acuse de entrada, BOM de orden, recepción y salida sincronizadas, y claves de idempotencia de 5 minutos. Resultado: se cerraron 79 solicitudes SAP de MM/PP/SD/FI y permisos de la planta de Vietnam para auditorías ISO/IPO.",
+            points: ["WebAPI V2.6 · JWT / RFC/BAPI / HTTP 202", "79 solicitudes SAP cerradas (auditorías ISO/IPO)"]
           },
           {
             icon: "fa-boxes-stacked",
             tone: "brand-primary",
             title: "Gestión de activos ITAM",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "Se gestionaron 438 activos de TI en 8 sedes. El portal cubre alta, transferencia, inventario y auditoría, con interfaz en chino, inglés, tailandés y vietnamita.",
+            desc: "Problema: los activos de TI de varias sedes necesitaban un solo lugar. Enfoque: se construyó un portal de alta, transferencia, inventario y auditoría. Resultado: se gestionaron 438 activos de TI en 8 sedes, con interfaz en chino, inglés, tailandés y vietnamita.",
             points: ["8 sedes · 438 activos de TI", "Se puede seguir el ticket de transferencia", "Interfaz en chino, inglés, tailandés y vietnamita"]
           },
           {
@@ -830,7 +823,7 @@ window.RESUME_PROJECTS = {
             tone: "brand-accent",
             title: "Monitor de host de factura electrónica Turnkey Monitor",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "Se construyó un monitor .NET 8 del host de factura electrónica. El servicio y la página de vigilancia van separados, el estado se sincroniza cada 5 segundos y las alertas salen por correo y webhook.",
+            desc: "Problema: el estado del host de factura electrónica necesitaba vigilancia continua. Enfoque: se construyó un monitor .NET 8 con servicio y página separados, sincronizando cada 5 segundos. Resultado: las alertas salen por correo y webhook.",
             points: ["Revisión de host y servicio cada 5 segundos", "Alertas por correo y webhook"],
             tags: [".NET 8", "Cada 5 segundos"]
           },
@@ -839,7 +832,7 @@ window.RESUME_PROJECTS = {
             tone: "yellow-500",
             title: "Inspección de instalaciones y acceso a sala de servidores",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "Se digitalizaron la inspección del showroom, el control ambiental de la sala y el registro de acceso, con informes mensuales. Un hallazgo anormal exige una nota.",
+            desc: "Problema: las inspecciones y los accesos eran difíciles de consolidar. Enfoque: se digitalizaron la inspección del showroom, el control ambiental de la sala y el registro de acceso. Resultado: hay informes mensuales y un hallazgo anormal exige una nota.",
             points: ["Showroom: interruptores, pantallas IoT, televisores y robots", "Sala a 18–27°C y humedad 30–80%", "El acceso registra hora, motivo y acompañante"]
           },
           {
@@ -847,24 +840,24 @@ window.RESUME_PROJECTS = {
             tone: "yellow-500",
             title: "Sistema de salas de 4 plantas",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "Se implantó el sistema de reserva de salas de 4 plantas para subir la eficiencia administrativa.",
-            points: ["El sistema de salas elevó la eficiencia administrativa 40%"]
+            desc: "Problema: las salas de varias plantas necesitaban una sola vía de reserva. Enfoque: se implantó el sistema de reserva de salas de 4 plantas. Resultado: la reserva de salas se hace en el sistema.",
+            points: ["Reserva de salas de 4 plantas"]
           },
           {
             icon: "fa-laptop",
             tone: "brand-accent",
             title: "Generador de informes de aceptación de compra de PC en Pingzhen",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "Herramienta de informe de aceptación de compra de PC en Pingzhen, usada para acortar la entrega de equipos nuevos.",
-            points: ["Tiempo de entrega de PC nuevos -30%"]
+            desc: "Problema: los informes de aceptación de equipos nuevos se armaban a mano. Enfoque: se construyó la herramienta de informe de aceptación de compra de PC en Pingzhen. Resultado: el informe de aceptación sale de la herramienta.",
+            points: ["Herramienta de informe de aceptación de PC en Pingzhen"]
           },
           {
             icon: "fa-gears",
             tone: "red-500",
             title: "Etiquetas reflectantes de línea MM y evaluación AGV",
             meta: "Bellwether Electronic · 2025/11–2026/05",
-            desc: "Se ajustó el reconocimiento de etiquetas reflectantes del robot de línea MM y se completó la evaluación SWOT de proveedores AGV. También se lideró la interfaz MES de Chroma y el despliegue de PDA y red.",
-            points: ["Éxito de reconocimiento >95%", "Evaluación SWOT de proveedores AGV"]
+            desc: "Problema: había que ajustar el reconocimiento de etiquetas y evaluar el transporte. Enfoque: se ajustó el reconocimiento de etiquetas reflectantes del robot de línea MM y se completó la evaluación SWOT de proveedores AGV. Resultado: el ajuste y la evaluación quedaron hechos; también se lideró la interfaz MES de Chroma y el despliegue de PDA y red.",
+            points: ["Ajuste del reconocimiento de etiquetas", "Evaluación SWOT de proveedores AGV"]
           }
         ]
       },
@@ -875,26 +868,26 @@ window.RESUME_PROJECTS = {
           {
             icon: "fa-file-invoice",
             tone: "yellow-500",
-            title: "IT WorkPlant y sala de control Oracle",
+            title: "IT WorkPlant y tablero operativo Oracle",
             meta: "Enrich Industrial (Tailandia) · 2024/07–2025/10",
-            desc: "Se construyó IT WorkPlant con avisos LINE API y tableros Oracle War Room, además de la conversión automática de packing lists.",
-            points: ["Tiempo de atención TI -40% · Visibilidad +70%", "Tiempo administrativo -50% · Papel -80%", "Errores de packing list -60% · Eficiencia +40%"]
+            desc: "Problema: los casos de TI y la información de planta necesitaban un lugar común. Enfoque: se construyó IT WorkPlant con avisos LINE API, tableros operativos Oracle y conversión automática de packing lists. Resultado: tickets, tableros y conversión de packing lists corren en el sistema.",
+            points: ["IT WorkPlant con avisos LINE API", "Tablero operativo Oracle", "Conversión automática de packing lists"]
           },
           {
             icon: "fa-server",
             tone: "brand-primary",
             title: "Integración de sala y actualización IDC",
             meta: "Enrich Industrial (Tailandia) · 2024/07–2025/10",
-            desc: "Al llegar no había ningún sistema EIP, por eso hicieron falta las mejoras posteriores. Se rediseñó energía y refrigeración, se añadió monitoreo EPMS y antivirus centralizado, y se definieron reglas de firewall reutilizadas por el grupo.",
-            points: ["Sin EIP original; luego riesgo de incidente -40% · respuesta -30% · MTTR -60%", "Un incidente de malware implicó una pérdida potencial de unos 2 millones de THB y se resolvió de inmediato"]
+            desc: "Problema: energía, refrigeración y monitoreo de la sala necesitaban un rediseño. Enfoque: se rediseñó energía y refrigeración, se añadió monitoreo EPMS y antivirus centralizado, y se definieron reglas de firewall reutilizadas por el grupo. Resultado: monitoreo, antivirus y reglas de firewall quedaron en operación.",
+            points: ["Rediseño de energía y refrigeración", "Monitoreo EPMS y antivirus centralizado", "Reglas de firewall reutilizadas por el grupo"]
           },
           {
             icon: "fa-right-left",
             tone: "brand-primary",
             title: "Sincronización SAP China y TIPTOP Tailandia",
             meta: "Enrich Industrial (Tailandia) · 2024/07–2025/10",
-            desc: "Se integró SAP de China con TIPTOP ERP de Tailandia, y se completó la evaluación temprana de proveedores MES y el presupuesto.",
-            points: ["Consistencia de datos +40%", "Tiempo manual -30%"]
+            desc: "Problema: SAP de China y TIPTOP de Tailandia necesitaban intercambiar datos. Enfoque: se integraron ambos ERP y se completó la evaluación temprana de proveedores MES y el presupuesto. Resultado: los datos ERP se pueden transferir y la revisión temprana de MES quedó cerrada.",
+            points: ["Transferencia de datos SAP y TIPTOP", "Evaluación temprana de proveedores MES y presupuesto"]
           }
         ]
       },
@@ -907,8 +900,50 @@ window.RESUME_PROJECTS = {
             tone: "red-500",
             title: "Cinemática y simulación 3D de Delta 3D Robot",
             meta: "Vietnam Ching Luh Shoe · 2018/01–2018/12",
-            desc: "Se construyó una celda Delta 3D Robot con control cinemático y simulación 3D.",
-            tags: ["C# / OpenGL", "Kinematics"],
+            desc: "Problema: la línea necesitaba una celda de robot verificable. Enfoque: se construyó una celda Delta 3D Robot con control cinemático y simulación 3D. Resultado: la celda permite control de movimiento y reproducción de la simulación.",
+            tags: ["C# / OpenGL", "Kinematics"]
+          }
+        ]
+      },
+      {
+        id: "independent",
+        title: "Desarrollo personal independiente",
+        items: [
+          {
+            icon: "fa-language",
+            tone: "brand-primary",
+            title: "Soraeru (notas fonéticas de idiomas)",
+            meta: "Desarrollo personal independiente",
+            desc: "Problema: el vocabulario cuesta retener. Enfoque: un cliente MAUI Android habla con una API .NET y arma mnemotecnia fonética personal. Resultado: devuelve significado, lectura y 2 o 3 pistas fonéticas. Sigue en evaluación de lanzamiento.",
+            tags: ["MAUI", ".NET API"],
+            video: "media/soraeru-mvp.mp4"
+          },
+          {
+            icon: "fa-object-group",
+            tone: "brand-accent",
+            title: "NestPCB",
+            meta: "Desarrollo personal independiente",
+            desc: "Problema: el anidado de paneles PCB necesita una evaluación previa. Enfoque: coloca piezas en el lienzo, define reglas de proceso y compara propuestas con coordenadas CAM. Resultado: el flujo de evaluación está en el sitio público del proyecto.",
+            tags: ["ASP.NET Core 10", "React", "Vite"],
+            points: ["Lienzo de trabajo", "Ajustes de proceso", "Comparación y coordenadas CAM"],
+            site: "https://smartpcb.ash-ben.com/"
+          },
+          {
+            icon: "fa-file-lines",
+            tone: "yellow-500",
+            title: "OfficeLegacyConverter",
+            meta: "Desarrollo personal independiente",
+            desc: "Problema: los archivos antiguos de Office cuestan reutilizar. Enfoque: se hizo una herramienta de escritorio para Windows. Resultado: actualiza Word, Excel y PowerPoint antiguos, convierte Office a PDF, une PDF y pasa archivos a Markdown.",
+            tags: ["C#", "Markdown"]
+          },
+          {
+            icon: "fa-scale-balanced",
+            tone: "brand-primary",
+            title: "Sistema financiero Ash & Ben",
+            meta: "Desarrollo personal independiente",
+            desc: "Herramienta financiera personal para ver el resumen financiero, registrar asientos y vigilar las suscripciones.",
+            tags: [".NET 10 Blazor", "MudBlazor", "SQL Server"],
+            points: ["Resumen financiero", "Asientos", "Vigilancia de suscripciones"]
           }
         ]
       }
