@@ -1,7 +1,6 @@
 window.RESUME_PROJECTS = {
   zh: {
     watch: "觀看作品簡報",
-    repo: "GitHub 原始碼",
     site: "作品網站",
     prev: "上一張",
     next: "下一張",
@@ -43,7 +42,6 @@ window.RESUME_PROJECTS = {
             meta: "個人獨立開發",
             desc: "用個人化空耳與助記記單字的學習 App。MAUI Android 用戶端搭配 .NET API，可依詞義、讀音產出 2 至 3 組空耳。",
             tags: ["MAUI", ".NET API"],
-            repo: "https://github.com/LarunHsuChenYu/APP-Soraeru",
             video: "media/soraeru-mvp.mp4"
           },
           {
@@ -63,7 +61,6 @@ window.RESUME_PROJECTS = {
             meta: "個人獨立開發",
             desc: "Windows 桌面工具：舊版 Word、Excel、PowerPoint 格式升級、Office 轉 PDF、PDF 合併，以及 Office／PDF／Outlook .msg 轉 Markdown。",
             tags: ["C#", "Markdown"],
-            repo: "https://github.com/LarunHsuChenYu/OfficeLegacyConverter"
           },
           {
             icon: "fa-scale-balanced",
@@ -180,7 +177,6 @@ window.RESUME_PROJECTS = {
             meta: "越南清祿鞋業 · 2018/01–2018/12",
             desc: "建置 Delta 3D Robot 單元，完成運動學控制與 3D 模擬。",
             tags: ["C# / OpenGL", "Kinematics"],
-            repo: "https://github.com/LarunHsuChenYu/Delta-3D-Robot"
           }
         ]
       }
@@ -188,7 +184,6 @@ window.RESUME_PROJECTS = {
   },
   en: {
     watch: "Watch portfolio briefing",
-    repo: "GitHub source",
     site: "Project site",
     prev: "Previous",
     next: "Next",
@@ -230,7 +225,6 @@ window.RESUME_PROJECTS = {
             meta: "Independent personal work",
             desc: "A vocabulary app that uses personal sound-alike mnemonics. A MAUI Android client talks to a .NET API and returns meaning, reading, and 2 to 3 sound-alike hints.",
             tags: ["MAUI", ".NET API"],
-            repo: "https://github.com/LarunHsuChenYu/APP-Soraeru",
             video: "media/soraeru-mvp.mp4"
           },
           {
@@ -250,7 +244,6 @@ window.RESUME_PROJECTS = {
             meta: "Independent personal work",
             desc: "Windows desktop tool for upgrading legacy Word, Excel, and PowerPoint files, converting Office files to PDF, merging PDFs, and turning Office, PDF, or Outlook .msg files into Markdown.",
             tags: ["C#", "Markdown"],
-            repo: "https://github.com/LarunHsuChenYu/OfficeLegacyConverter"
           },
           {
             icon: "fa-scale-balanced",
@@ -367,7 +360,6 @@ window.RESUME_PROJECTS = {
             meta: "Vietnam Ching Luh Shoe · 2018/01–2018/12",
             desc: "Built a Delta 3D robot cell with kinematics control and 3D simulation.",
             tags: ["C# / OpenGL", "Kinematics"],
-            repo: "https://github.com/LarunHsuChenYu/Delta-3D-Robot"
           }
         ]
       }
@@ -375,7 +367,6 @@ window.RESUME_PROJECTS = {
   },
   jp: {
     watch: "作品説明を見る",
-    repo: "GitHub ソース",
     site: "作品サイト",
     prev: "前へ",
     next: "次へ",
@@ -417,7 +408,6 @@ window.RESUME_PROJECTS = {
             meta: "個人独立開発",
             desc: "個人化した空耳と記憶法で単語を覚える学習アプリ。MAUI Android と .NET API で、語義・読み・空耳を 2〜3 件出す。",
             tags: ["MAUI", ".NET API"],
-            repo: "https://github.com/LarunHsuChenYu/APP-Soraeru",
             video: "media/soraeru-mvp.mp4"
           },
           {
@@ -437,7 +427,6 @@ window.RESUME_PROJECTS = {
             meta: "個人独立開発",
             desc: "旧 Word／Excel／PowerPoint の形式更新、Office の PDF 化、PDF 結合、Office／PDF／Outlook .msg の Markdown 化を行う Windows ツール。",
             tags: ["C#", "Markdown"],
-            repo: "https://github.com/LarunHsuChenYu/OfficeLegacyConverter"
           },
           {
             icon: "fa-scale-balanced",
@@ -554,7 +543,6 @@ window.RESUME_PROJECTS = {
             meta: "ベトナム清祿靴業 · 2018/01–2018/12",
             desc: "Delta 3D Robot セルを構築し、運動学制御と 3D シミュレーションを完成させた。",
             tags: ["C# / OpenGL", "Kinematics"],
-            repo: "https://github.com/LarunHsuChenYu/Delta-3D-Robot"
           }
         ]
       }
@@ -562,7 +550,6 @@ window.RESUME_PROJECTS = {
   },
   th: {
     watch: "ดูคลิปผลงาน",
-    repo: "ซอร์ส GitHub",
     site: "เว็บไซต์ผลงาน",
     prev: "ก่อนหน้า",
     next: "ถัดไป",
@@ -604,7 +591,6 @@ window.RESUME_PROJECTS = {
             meta: "พัฒนาอิสระส่วนตัว",
             desc: "แอปท่องศัพท์ด้วยคำอ่านใกล้เสียง ใช้ MAUI Android กับ .NET API และให้ความหมาย คำอ่าน และคำใบ้ 2 ถึง 3 ชุด",
             tags: ["MAUI", ".NET API"],
-            repo: "https://github.com/LarunHsuChenYu/APP-Soraeru",
             video: "media/soraeru-mvp.mp4"
           },
           {
@@ -624,7 +610,6 @@ window.RESUME_PROJECTS = {
             meta: "พัฒนาอิสระส่วนตัว",
             desc: "เครื่องมือ Windows สำหรับอัปเกรดไฟล์ Word, Excel, PowerPoint รุ่นเก่า แปลง Office เป็น PDF รวม PDF และแปลง Office, PDF หรือ Outlook .msg เป็น Markdown",
             tags: ["C#", "Markdown"],
-            repo: "https://github.com/LarunHsuChenYu/OfficeLegacyConverter"
           },
           {
             icon: "fa-scale-balanced",
@@ -741,7 +726,6 @@ window.RESUME_PROJECTS = {
             meta: "Vietnam Ching Luh Shoe · 2018/01–2018/12",
             desc: "สร้างเซลล์ Delta 3D Robot พร้อมควบคุมจลนศาสตร์และจำลอง 3D",
             tags: ["C# / OpenGL", "Kinematics"],
-            repo: "https://github.com/LarunHsuChenYu/Delta-3D-Robot"
           }
         ]
       }
@@ -749,7 +733,6 @@ window.RESUME_PROJECTS = {
   },
   es: {
     watch: "Ver presentación del portafolio",
-    repo: "Código en GitHub",
     site: "Sitio del proyecto",
     prev: "Anterior",
     next: "Siguiente",
@@ -791,7 +774,6 @@ window.RESUME_PROJECTS = {
             meta: "Desarrollo personal independiente",
             desc: "App de vocabulario con mnemotecnia fonética personal. El cliente MAUI Android habla con una API .NET y devuelve significado, lectura y 2 o 3 pistas fonéticas.",
             tags: ["MAUI", ".NET API"],
-            repo: "https://github.com/LarunHsuChenYu/APP-Soraeru",
             video: "media/soraeru-mvp.mp4"
           },
           {
@@ -811,7 +793,6 @@ window.RESUME_PROJECTS = {
             meta: "Desarrollo personal independiente",
             desc: "Herramienta de Windows para actualizar Word, Excel y PowerPoint antiguos, convertir Office a PDF, unir PDF y pasar Office, PDF u Outlook .msg a Markdown.",
             tags: ["C#", "Markdown"],
-            repo: "https://github.com/LarunHsuChenYu/OfficeLegacyConverter"
           },
           {
             icon: "fa-scale-balanced",
@@ -928,7 +909,6 @@ window.RESUME_PROJECTS = {
             meta: "Vietnam Ching Luh Shoe · 2018/01–2018/12",
             desc: "Se construyó una celda Delta 3D Robot con control cinemático y simulación 3D.",
             tags: ["C# / OpenGL", "Kinematics"],
-            repo: "https://github.com/LarunHsuChenYu/Delta-3D-Robot"
           }
         ]
       }

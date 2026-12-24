@@ -151,9 +151,6 @@
     if (item.video) {
       links.push("<a class='project-link' href='" + escapeHtml(item.video) + "' target='_blank' rel='noopener'>" + escapeHtml(pack.watch) + "</a>");
     }
-    if (item.repo) {
-      links.push("<a class='project-link' href='" + escapeHtml(item.repo) + "' target='_blank' rel='noopener'>" + escapeHtml(pack.repo) + "</a>");
-    }
     if (item.site) {
       links.push("<a class='project-link' href='" + escapeHtml(item.site) + "' target='_blank' rel='noopener'>" + escapeHtml(pack.site) + "</a>");
     }
