@@ -154,8 +154,8 @@ window.RESUME_PROJECTS = {
             tone: "brand-primary",
             title: "Soraeru（空耳聯合國）",
             meta: "個人獨立開發",
-            desc: "問題：單字難記。作法：用個人化空耳與助記學習，MAUI Android 用戶端搭配 .NET API。成果：可依詞義、讀音產出 2 至 3 組空耳。仍在評估上線。",
-            tags: ["MAUI", ".NET API"],
+            desc: "問題：單字難記。作法：MAUI Android 搭配 .NET API，由 Gemini 依詞義與讀音產出個人化空耳；Prompt 與結果格式由自己設計並檢查。成果：每次回傳詞義、讀音與 2 至 3 組空耳。仍在評估上線。",
+            tags: ["MAUI", ".NET API", "Gemini"],
             video: "media/soraeru-mvp.mp4"
           },
           {
@@ -344,8 +344,8 @@ window.RESUME_PROJECTS = {
             tone: "brand-primary",
             title: "Soraeru (Sound-alike Language Notes)",
             meta: "Independent personal work",
-            desc: "Problem: vocabulary is hard to retain. Approach: a MAUI Android client talks to a .NET API and builds personal sound-alike mnemonics. Result: it returns meaning, reading, and 2 to 3 sound-alike hints. Still evaluating launch.",
-            tags: ["MAUI", ".NET API"],
+            desc: "Problem: vocabulary is hard to retain. Approach: a MAUI Android client calls a .NET API, and Gemini returns personal sound-alike mnemonics. Prompt and output format are designed and checked by hand. Result: each request returns meaning, reading, and 2 to 3 sound-alike hints. Still evaluating launch.",
+            tags: ["MAUI", ".NET API", "Gemini"],
             video: "media/soraeru-mvp.mp4"
           },
           {
@@ -534,8 +534,8 @@ window.RESUME_PROJECTS = {
             tone: "brand-primary",
             title: "Soraeru（語呂合わせ単語帳）",
             meta: "個人独立開発",
-            desc: "課題：単語が覚えにくい。対応：MAUI Android と .NET API で、個人化した語呂合わせと記憶法を出す。成果：語義・読み・語呂を 2〜3 件出す。公開はまだ検討中。",
-            tags: ["MAUI", ".NET API"],
+            desc: "課題：単語が覚えにくい。対応：MAUI Android と .NET API を使い、Gemini が語義と読みに沿った個人化語呂を返す。Prompt と出力形式は自分で設計し確認する。成果：語義・読み・語呂を 2〜3 件返す。公開はまだ検討中。",
+            tags: ["MAUI", ".NET API", "Gemini"],
             video: "media/soraeru-mvp.mp4"
           },
           {
@@ -724,8 +724,8 @@ window.RESUME_PROJECTS = {
             tone: "brand-primary",
             title: "Soraeru (สมุดศัพท์คำอ่านใกล้เสียง)",
             meta: "พัฒนาอิสระส่วนตัว",
-            desc: "ปัญหา: คำศัพท์จำยาก วิธีทำ: ใช้ MAUI Android กับ .NET API สร้างคำอ่านใกล้เสียงส่วนตัว ผลลัพธ์: ให้ความหมาย คำอ่าน และคำใบ้ 2 ถึง 3 ชุด ยังอยู่ระหว่างประเมินการเปิดใช้",
-            tags: ["MAUI", ".NET API"],
+            desc: "ปัญหา: คำศัพท์จำยาก วิธีทำ: MAUI Android เรียก .NET API แล้วให้ Gemini คืนคำอ่านใกล้เสียงตามความหมายและคำอ่าน โดยออกแบบ Prompt และตรวจรูปแบบผลลัพธ์เอง ผลลัพธ์: คืนความหมาย คำอ่าน และคำใบ้ 2 ถึง 3 ชุด ยังอยู่ระหว่างประเมินการเปิดใช้",
+            tags: ["MAUI", ".NET API", "Gemini"],
             video: "media/soraeru-mvp.mp4"
           },
           {
@@ -914,8 +914,8 @@ window.RESUME_PROJECTS = {
             tone: "brand-primary",
             title: "Soraeru (notas fonéticas de idiomas)",
             meta: "Desarrollo personal independiente",
-            desc: "Problema: el vocabulario cuesta retener. Enfoque: un cliente MAUI Android habla con una API .NET y arma mnemotecnia fonética personal. Resultado: devuelve significado, lectura y 2 o 3 pistas fonéticas. Sigue en evaluación de lanzamiento.",
-            tags: ["MAUI", ".NET API"],
+            desc: "Problema: el vocabulario cuesta retener. Enfoque: un cliente MAUI Android llama a una API .NET, y Gemini devuelve mnemotecnia fonética personal. El prompt y el formato de salida se diseñan y revisan a mano. Resultado: cada consulta devuelve significado, lectura y 2 o 3 pistas fonéticas. Sigue en evaluación de lanzamiento.",
+            tags: ["MAUI", ".NET API", "Gemini"],
             video: "media/soraeru-mvp.mp4"
           },
           {
